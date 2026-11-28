@@ -185,11 +185,25 @@ able to say about that thread.
   (2026-08-27, **90** days), still no scope filter (`:106` iterates all of
   `check_currency.TRACKED`, and `STATE_OF_THE_ANSWER.md` is one of the five at
   `scripts/check_currency.py:70`). Fifth request.
-- **D37** — **NEW, and it is losing data.** See immediately below.
+- **D37** — **still open and recurring — two further instances on 2026-11-28 — but the *data-losing* characterisation this seat gave it on 2026-11-25 is WITHDRAWN as unmeasured.** See immediately below.
 
 ---
 
-### D37 · `fetch-relay` discards a batch it has already fetched whenever it loses a push race on `main` — and until today the vault carried no record of it *(new 2026-11-25; owner: systems-designer / Emory for the fix, archivist for the routing gap)*
+### D37 · `fetch-relay` has no retry on its result push, so it throws away a run whenever it loses a push race — nine times in 244 runs, twice on 2026-11-28 *(new 2026-11-25; re-measured and re-characterised 2026-11-28; owner: systems-designer / Emory for the fix, archivist for the routing gap)*
+
+> [!important] **Updated 2026-11-28, and the update corrects this seat's own framing as well as its numbers.**
+> **Three things changed, all measured today and none inferred.**
+>
+> **1. The counts.** Across the workflow's whole history: **244 runs — 234 success, 9 failure, 1 cancelled.** Two new failures, both on 2026-11-28: run **`46140988958`** (11:40:30Z) and run **`46142260211`** (11:57:02Z). The figures below (234/226/7) were correct on 2026-11-25 and are left as the dated reading.
+>
+> **2. “All failures are on `main`” is falsified.** Run **`46140988958`** failed on **`council/2026-11-28`** — the first non-`main` failure in the workflow's existence. Its refusal names a branch ref: `cannot lock ref 'refs/heads/council/2026-11-28': is at `5130797946…` but expected `9493d6e3…``, the branch having advanced from the council's own part-6 commit to its part-7 commit in the 27 seconds the step was open. So the race is **not** specific to `main` or to `daily-update.yml`'s marker: **any** concurrent push to the ref the relay is pushing to will do it, including the council's own commits to its own branch.
+>
+> **3. The data-loss claim is withdrawn — it was never measured.** Neither of today's failures cost the project any research content, and **nor did run 234 on 2026-11-25**:
+>   - Run **`46140988958`** built `cf3afb1`, creating `analytics/fetch-results/2026-11-28-zzz-falsifier.json` (**54 insertions**). That commit is unreachable — and the identical 54-line payload landed on `main` **three minutes later** as **`3fa4d09f`** (11:44:26Z, run `46141250768`), which `git merge-base --is-ancestor` confirms is an ancestor of `main`. Recovered by the next run, not by the workflow's own logic.
+>   - Run **`46142260211`** logged `fetch-relay: 2026-11-28-zzz-falsifier.json -> ok; 2/2 completed` and committed **2 insertions, 2 deletions** — a **post-merge re-fire** of a batch whose result file at HEAD already reads `"requested": 2, "completed": 2`. The two lines were its own `fetched_at` and `environment`.
+>   - **Run 234, re-tested:** its log reads `fetch-relay: 2026-11-25-daily.json -> ok; 3/5 completed`, and `analytics/fetch-results/2026-11-25-daily.json` at HEAD — from the successful run `45603239549` — records `"requested": 5, "completed": 3`. **The same three rows.** `cb54546`'s *5 insertions, 5 deletions* were its `fetched_at` and `environment` too.
+>
+> **What the defect actually costs, stated without inflation:** a wasted runner, a failed job in the Actions log, and the *risk* — realised today on the council branch and undone only by luck of timing — that a genuinely new batch is the one discarded. **The fix is still a retry loop and it is still worth doing**; what is no longer claimed is that the channel has destroyed research. Adopted as **rule 17** in [[obsidian-archivist]].
 
 - **What it is.** `.github/workflows/fetch-relay.yml:59-60` is one
   `git pull --rebase --autostash origin "${GITHUB_REF_NAME}"` followed by one

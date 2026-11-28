@@ -175,7 +175,7 @@ this seat's record paths.
 
 ### Adopted method rules — read the artefact, not the description of the artefact
 
-Fifteen rules this seat adopted from fifteen separate failures. The first three are one rule in three
+Seventeen rules this seat adopted from seventeen separate failures. The first three are one rule in three
 costumes, and each was learned only after the previous one failed to generalise; the fourth turns
 the same scepticism on this seat's own carried records, the fifth is the fourth again because it
 did not generalise either, the sixth is about attribution rather than about carried records, the
@@ -185,7 +185,23 @@ seat repeated for twelve weeks without ever running it against the vault, the el
 ninth's mirror image — a *closure* that reaches only a session record — the twelfth is about
 not taking a schedule's name for its behaviour, the thirteenth turns a falsified mechanism's
 census inward onto `agents/`, and the fourteenth is rule 10's lesson in a smaller syntax: a
-nonexistent note named in link syntax becomes another broken link. **The count was read back against the enumeration
+nonexistent note named in link syntax becomes another broken link. The fifteenth is about proving a
+sitting landed rather than asserting it, the sixteenth turns the census onto the council's own
+records, and the seventeenth is rule 1 turned on a run log: a failed job's log licenses only the
+loss the log actually measures. **The count was read back against the enumeration below on
+2026-11-28 before this paragraph was closed, and it reads seventeen.**
+
+> **Corrected 2026-11-28 — the fourth occurrence of this exact defect, and the third caused by
+> this seat's own sitting.** The lead sentence read *"Fifteen rules … from fifteen separate
+> failures"* for three days while the enumeration below held **sixteen** items: the 2026-11-25
+> sitting added **rule 16**, recorded doing so in [[Project Change Log]] and in
+> [[Workflow Threads]] (`758a73fd`), and never re-read the lead count against the list — the one
+> command this block insists separates performing the discipline from citing it. Found today by
+> counting the enumeration rather than trusting the sentence. The 2026-11-19 read-back preserved
+> below is **correct on its own date** and is not altered: the enumeration did hold fourteen
+> items on 2026-11-19.
+
+**The count was read back against the enumeration
 below on 2026-11-19 before this paragraph was closed**, per the council's binding discipline, and
 it reads **fourteen**. **Corrected 2026-11-19, and the correction is this seat's own discipline
 failing on this seat's own paragraph.** This sentence read *"twelve"* with a 2026-11-01 read-back
@@ -341,6 +357,22 @@ six to seven** — the discipline named in the block that follows, performed rat
    mode, in a rule adopted the same session. A warning this seat issues to itself and never executes against the vault
    is not a discipline, it is a slogan. ([[Workflow Threads]] **D32**.)
 
+   > **Amended 2026-11-28 — the conformance test stands, but it conflated two severities, and
+   > the difference was read at source rather than inferred.** `apply_block` at
+   > `scripts/build_graph.py:193-198` compiles the delimiter pattern **non-greedy** with
+   > `re.DOTALL` and calls `pat.sub(block, text)`, and `re.sub` replaces **every** non-overlapping
+   > match, not the first. So a note carrying two *properly alternating* pairs loses **no content**
+   > — both blocks are rewritten and the prose between them is outside both matches; it ends up
+   > with a duplicated footer, which is untidy and not destructive. The content-destroying case is
+   > a **non-alternating** sequence — `start … start … end` — where the non-greedy match runs
+   > from the first start to the first end and swallows the second start and everything between it.
+   > That, not the pair count, is the predicate that matches the 92 lines this seat's own note once
+   > lost. **Swept vault-wide today on the alternation predicate: 120 notes carry delimiters, all
+   > 120 alternate, zero gutting hazards**; the two notes rule 10 named in 2026-10-31,
+   > `analytics/daily-research/2026-08-05.md` and `2026-09-29.md`, still carry two pairs each
+   > (`SESE`) and are **duplicate-footer defects, not data-loss risks**. Keep running both tests;
+   > report them under different severities.
+
 11. **2026-11-01** — *Rule 9 in the other direction. A **closure** that reaches only a session
    record is as lost as a rule that does. Every row in [[Claim Map]] is re-read against the files
    it names on a stated cadence, and a row is not closed until this note says so.* Learned from
@@ -451,6 +483,36 @@ six to seven** — the discipline named in the block that follows, performed rat
    the council's records for the thread's own vocabulary, and open a thread for anything the
    council has diagnosed that the vault does not carry.** Opened as **D37** and entered in
    [[systems-designer]] in the same change set.
+
+   > **Amended 2026-11-28 — the grep set named in this rule misses the defect the rule was
+   > adopted to catch.** Git refuses a losing push in more than one register. Today's instance on
+   > `main` (run `46142260211`, 11:57:28Z) said **`! [rejected] HEAD -> main (fetch first)`** and
+   > `error: failed to push some refs`, and **none** of `push race`, `cannot lock ref`,
+   > `remote rejected` or `non-fast-forward` matches either string — tested, not assumed. A census
+   > predicate built from one sighting of a defect finds only that sighting. **The set is now
+   > `push race|cannot lock ref|remote rejected|non-fast-forward|fetch first|failed to push`**, and
+   > the lesson generalises: when a rule's own predicate is a literal list, re-derive it from each
+   > new instance instead of reusing the one that produced the rule.
+
+17. **2026-11-28** — *A failed job's run log licenses only the loss the log actually measures.
+   Before calling a discarded commit lost work, read the script's own completion line and compare
+   it with the state already on `main`. A re-fire of an already-complete batch discards nothing but
+   its own timestamp.* This is **rule 1 turned on a run log** instead of a guard, and it is here
+   because rule 1 did not generalise to this case on its own. On 2026-11-25 this seat opened
+   **D37** and wrote, of `fetch-relay` run **234**, *"The work is gone, and nothing anywhere says
+   so"* and *"it has cost two batches since"*
+   (`analytics/vault-sessions/2026-11-25.md`), carrying that characterisation into `HANDOFF.md`,
+   [[Workflow Threads]] **D37** and [[systems-designer]] in the same change set (`758a73fd`).
+   **The claim was not measured, and one command would have tested it.** Run 234's own log line
+   reads `fetch-relay: 2026-11-25-daily.json -> ok; 3/5 completed`, and
+   `analytics/fetch-results/2026-11-25-daily.json` at HEAD — written by the successful run
+   `45603239549` — records `"requested": 5, "completed": 3`. **The same three rows.** The discarded
+   commit `cb54546`'s *5 insertions, 5 deletions* were its own `fetched_at` and `environment`
+   fields: a post-merge re-fire of a batch that was already complete on `main`. The workflow defect
+   is real, unfixed and worth fixing; **the cost attributed to it was invented by inference from a
+   rejected push.** The distinction matters because it is the difference between *this channel is
+   destroying the council's research* and *this channel wastes a runner and writes a confusing
+   failure into the Actions log*. ([[Workflow Threads]] **D37**.)
 
 **Supersede, never overwrite.** A correction sits beside the original with the original wording
 preserved and dated; dated records are not rewritten to match a later fact. Live statements are

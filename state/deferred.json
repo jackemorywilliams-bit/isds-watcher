@@ -1,5 +1,19 @@
 {
   "gmail_scholar": {
+    "https://brill.com/view/journals/jwit/27/5/article-p743_2.xml": {
+      "attempts": 0,
+      "first_deferred": "2026-11-29T15:45:51.819699+00:00",
+      "intake": {
+        "at": "2026-11-29T15:45:51.819699+00:00",
+        "by": "scholar-intake",
+        "window_days": 3
+      },
+      "last_outcome": "intake",
+      "published": "2026-11-28T20:50:26+00:00",
+      "summary": "M Sornarajah\u00a0- The Journal of World Investment & Trade, 2026 \u2026 There was also the requirement that the conduct of the host state should amount to a denial of justice before liability could be found. Denial of justice required that recourse should be had to the local courts and its remedies exhausted. By no means\u00a0\u2026 Save",
+      "title": "The Primacy of Domestic Law in International Investment Arbitration : the Coming Triumph of Localisation",
+      "url": "https://brill.com/view/journals/jwit/27/5/article-p743_2.xml"
+    },
     "https://kluwerlawonline.com/journalarticle/Journal+of+International+Arbitration/43.6%20[pre-publication]/JOIA2026032": {
       "attempts": 0,
       "first_deferred": "2026-11-26T17:11:14.013465+00:00",

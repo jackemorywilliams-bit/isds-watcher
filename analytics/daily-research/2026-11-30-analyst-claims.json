@@ -1,0 +1,164 @@
+{
+ "candidate_claims": [
+  {
+   "claim_text": "ICSID Case No. ARB/20/21 is captioned 'AHG Industry GmbH & Co. KG v. Republic of Iraq' on italaw's case page for that matter, a caption this council already holds from ICSID's own served recency view.",
+   "source_url": "https://italaw.com/cases/9929",
+   "access_status": "unavailable",
+   "source_authority": "official_secondary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "AHG Industry GmbH & Co. KG v. Republic of Iraq, ICSID Case No. ARB/20/21",
+   "supporting_locator": "web-search result title, 2026-11-30; body not retrieved. Prior attestation of the same caption from ICSID's /cases/recent served view is at analytics/daily-research/2026-11-28.md:525."
+  },
+  {
+   "claim_text": "A Baker Botts news release of October 2022, whose URL path and result title were returned by web search on 2026-11-30, is titled 'Baker Botts Secures Major Victory for the Republic of Iraq in Early Dismissal of ICSID Claim'; the body was not read and this is respondent's counsel, not a neutral source.",
+   "source_url": "https://www.bakerbotts.com/News/2022/10/Baker-Botts-Secures-Major-Victory-for-the-Republic-of-Iraq-in-Early-Dismissal-of-ICSID-Claim",
+   "access_status": "unavailable",
+   "source_authority": "media",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": "Baker-Botts-Secures-Major-Victory-for-the-Republic-of-Iraq-in-Early-Dismissal-of-ICSID-Claim",
+   "supporting_locator": "URL path segment of a web-search result, 2026-11-30. Zero carriers in this repository before today (grep -rliF 'Baker-Botts-Secures-Major-Victory' --include='*.md' --include='*.jsonl' --include='*.json' . | wc -l -> 0). www.bakerbotts.com is not on ALLOWED_HOSTS (scripts/fetch_relay.py:47-67)."
+  },
+  {
+   "claim_text": "An Iraq Business News item dated 2022/10/13 is titled '$878m Arbitration Case against Iraqi Govt Dismissed'; it is a carrier for the smaller of the two quantum figures this council holds for ARB/20/21, and the body was not read.",
+   "source_url": "https://www.iraq-businessnews.com/2022/10/13/878m-arbitration-case-against-iraqi-govt-dismissed/",
+   "access_status": "unavailable",
+   "source_authority": "media",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": "$878m Arbitration Case against Iraqi Govt Dismissed",
+   "supporting_locator": "web-search result title and URL, 2026-11-30. The two quantum figures ($878m and $1bn) disagree and neither is adopted by this memo."
+  },
+  {
+   "claim_text": "An Al Tamimi practitioner item is titled 'ICSID Claim against Iraq Summarily Dismissed for Manifest Lack of Legal Merit'; the locator is prior art in this repository and the body was not read by any seat.",
+   "source_url": "https://turtl.tamimi.com/story/icsid-claim-against-iraq-summarily-dismissed-for-manifest-lack-of-legal-merit/page/1",
+   "access_status": "unavailable",
+   "source_authority": "media",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": "icsid-claim-against-iraq-summarily-dismissed-for-manifest-lack-of-legal-merit",
+   "supporting_locator": "URL path segment, 2026-11-30; prior art at analytics/daily-research/2026-11-27-analyst-memo.md:128."
+  },
+  {
+   "claim_text": "For ICSID Case No. ARB/20/21 the primary register records the annulment block's outcome as a Secretary-General's order of January 13, 2025 taking note of the discontinuance of the proceeding, while the only secondary characterisation of that ending available to this council comes from one party's counsel and has not been read by any seat; a discontinuance and a dismissal are not the same disposition.",
+   "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+   "access_status": "unavailable",
+   "source_authority": "primary",
+   "claim_type": "interpretive",
+   "assertion_status": "candidate",
+   "supporting_quote": "January 13, 2025 - The Secretary-General issues an order taking note of the discontinuance of the proceeding pursuant to ICSID Administrative and Financial Regulation 16(2)(c)",
+   "supporting_locator": "Register value carried from the chairman's attestation for this sitting and from the 2026-11-28 relay reduction (analytics/daily-research/2026-11-28.md:161-205, where the same field truncated at 'issues an ord'); NOT re-derived in this session. The party-counsel characterisation reaches this memo as engine prose over an unread body and is not asserted."
+  },
+  {
+   "claim_text": "No accessible source this council has reached ties ICSID Case No. ARB/20/21 to an intellectual-property asset: three web-search formulations on 2026-11-30, each using a different asset vocabulary, returned no result tying the matter to any intellectual-property right, so ring 1 is unestablished and expressly not absent.",
+   "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+   "access_status": "unavailable",
+   "source_authority": "primary",
+   "claim_type": "interpretive",
+   "assertion_status": "candidate",
+   "supporting_quote": null,
+   "supporting_locator": "The three query strings, 2026-11-30: (1) '\"AHG Industry\" Iraq ICSID Rule 41(5) award \"intellectual property\" OR \"know-how\" OR \"trade secret\" investment'; (2) '\"AHG Industry\" Iraq ICSID claim licence \"technology transfer\" OR trademark OR brand OR patent asset expropriated'; (3) '\"AHG Industry\" \"Iraq\" ICSID ARB/20/21 award annulment'. No supporting quote exists because the proposition is an absence across returns."
+  },
+  {
+   "claim_text": "A document in ICSID Case No. ARB/20/21 is titled, in the filename of an italaw case-document URL, 'Award on the Respondent's Application Under ICSID Rule 41(5)' and dated 2022-09-30; the locator reproduced on an independently formulated query on 2026-11-30 and the body remains unread by every seat.",
+   "source_url": "https://www.italaw.com/sites/default/files/case-html-files/italaw170761_Award-on-the-Respondent-s-Application-Under-ICSID-Rule-41-5_2022-09-30.html",
+   "access_status": "unavailable",
+   "source_authority": "primary",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": "italaw170761_Award-on-the-Respondent-s-Application-Under-ICSID-Rule-41-5_2022-09-30.html",
+   "supporting_locator": "web-search result URL path, 2026-11-30; prior art at analytics/daily-research/2026-11-28-analyst-claims.json. www.italaw.com is under this council's standing relay prohibition."
+  },
+  {
+   "claim_text": "An IISD investment-treaty awards listing names a judgment of the Court of Appeal of The Hague dated 24 March 2026 in WCV Capital Ventures Cyprus Limited and Channel Crossings Limited v. The Czech Republic (PCA Case No 2016-12), described as annulling intra-EU BIT awards and enjoining the investors from bringing new treaty claims; the listing and the judgment are unread and the matter has zero prior carriers in this repository.",
+   "source_url": "https://www.iisd.org/itn/awards/",
+   "access_status": "unavailable",
+   "source_authority": "official_secondary",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": "WCV Capital Ventures Cyprus Limited and Channel Crossings Limited v. The Czech Republic (PCA Case No 2016-12; Court of Appeal of The Hague, Judgment of 24 March 2026)",
+   "supporting_locator": "Quoted citation returned inside a web-search paraphrase of https://www.iisd.org/itn/awards/ on 2026-11-30; the listing page was NOT retrieved. Zero carriers: grep -rliF 'WCV Capital' / 'Channel Crossings' / 'PCA Case No 2016-12' --include='*.md' --include='*.jsonl' --include='*.json' . | wc -l -> 0 each. No IP nexus is claimed."
+  },
+  {
+   "claim_text": "The same IISD awards listing names a 2026 ICSID award in AS Windoor v. Kazakhstan described as concerning a commercial arbitral award as a protected investment; the listing and the award are unread, the matter has zero prior carriers in this repository, and an arbitral award is not an intellectual-property right.",
+   "source_url": "https://www.iisd.org/itn/awards/",
+   "access_status": "unavailable",
+   "source_authority": "official_secondary",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": "AS Windoor v. Kazakhstan",
+   "supporting_locator": "Returned inside a web-search paraphrase of https://www.iisd.org/itn/awards/ on 2026-11-30; page NOT retrieved. grep -rliF 'Windoor' --include='*.md' --include='*.jsonl' --include='*.json' . | wc -l -> 0. Proposed relay row Q1 at memo section 10 would turn this into a read body."
+  },
+  {
+   "claim_text": "The engine synthesis about the Qatar Pharma / Saudi Arabia matter that this council refused in full on 2026-11-22 was re-offered on 2026-11-30 as an OVERLAPPING rather than a nested set: three of the four refused propositions returned, at least four propositions with no carrier in this repository were added, and the ratione voluntatis framing carried four times by the 2026-11-22 record was absent from the later return.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/daily-research/2026-11-22.md",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "All four are synthesis over bodies I did not open, and all four are refused in full and adopted nowhere.",
+   "supporting_locator": "analytics/daily-research/2026-11-22.md:559, read in the local working tree on 2026-11-30 (the URL is that file's canonical address; the local file is what was read). Screens in the same file: grep -cF 'ratione voluntatis' -> 4; grep -cF '659473' -> 0; grep -cF '1:25-cv' -> 0; grep -cF 's.67' -> 0; grep -cF 'section 67' -> 1 at :474, inside that sitting's own query string. No proposition from either firing is adopted."
+  },
+  {
+   "claim_text": "This project's own screening store holds, at slug level with no body read by any seat, an IAReporter locator whose words name a tribunal majority declining jurisdiction over a multi-billion-dollar OIC Investment Agreement claim, captured at run 2026-09-28; no disposition is read from it and its join to the Qatar Pharma matter is refused as resting on two generic elements.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/daily-research/2026-11-22.md",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "/tribunal-majority-declines-jurisdiction-over-multi-billion-dollar-oic-investment-agreement-claim/",
+   "supporting_locator": "analytics/daily-research/2026-11-22.md:967, read in the local working tree 2026-11-30; the slug is also present in state/seen.json. grep -rlF on the full slug returns 3 files, two of which are this council's own records. A slug is not a holding (chairman's scope ruling, 2026-11-22)."
+  },
+  {
+   "claim_text": "The UNCTAD ISDS Navigator route that would answer ring 1 for the Iraq respondent listing was fired on 2026-11-25 and refused on both rows with HTTP 403 and no bytes, so it is not an available falsifier for any claim about ARB/20/21's pleaded asset.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/fetch-results/2026-11-25-daily.json",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "'outcome': 'refused', 'status': '403', 'bytes': None",
+   "supporting_locator": "analytics/fetch-results/2026-11-25-daily.json, the two records whose url is https://investmentpolicy.unctad.org/investment-dispute-settlement/country/99/iraq/respondent, with find values 'Iraq' and 'ICSID'; printed in session 2026-11-30. No body was obtained, so nothing may be read about that page or any ring."
+  },
+  {
+   "claim_text": "state/seen.json holds 640 rows across ten source buckets with a newest 'at' value of 2026-11-24T00:33:02.557321+00:00, reproducing the figure recorded on 2026-11-29; the iareporter_headlines bucket holds 244 rows, which is a different unit from the 233 distinct article locators recorded on 2026-11-22 and is not a correction of it.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/state/seen.json",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "2026-11-24T00:33:02.557321+00:00",
+   "supporting_locator": "python3 -c \"import json;d=json.load(open('state/seen.json'))['sources'];print(sum(len(v) for v in d.values()))\" -> 640, with the newest value taken by max over each row's 'at'; run in the local working tree 2026-11-30. The 233-locator figure was NOT re-derived."
+  },
+  {
+   "claim_text": "Across the 135 files present in analytics/fetch-results/ in this working tree, relay rows whose URL contains iisd.org stand at 2 ok/200 against 23 refused/403 over 25 rows, and https://www.iisd.org/itn/awards/ has zero prior rows, so that page is unmeasured rather than failing; the denominator is a floor because the working tree's relay results are an incomplete view of the committed corpus.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/fetch-results",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": null,
+   "supporting_locator": "python3 loop over analytics/fetch-results/*.json counting (outcome, status) for records whose 'url' contains 'iisd.org', run 2026-11-30: {('refused','403'): 23, ('ok','200'): 2}; 135 files scanned. Incompleteness of the working-tree corpus is established at analytics/insights.jsonl:338."
+  },
+  {
+   "claim_text": "A site-scoped web search for an EJIL:Talk post by Anthea Roberts dated November 2026 surfaced no post of any 2026 date, the newest dated item in the return being 2021; the author page was not opened, so this is a search-level negative and says nothing about the site.",
+   "source_url": "https://www.ejiltalk.org/author/aroberts/",
+   "access_status": "unavailable",
+   "source_authority": "academic_secondary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": null,
+   "supporting_locator": "Query 'Anthea Roberts EJIL:Talk November 2026', fired first in the sitting per prompts/research_analyst.txt; 10 returned rows, 2026-11-30. No body retrieved."
+  },
+  {
+   "claim_text": "Ten web-search calls on 2026-11-30, including two scoped to single authoritative secondary hosts, returned no ISDS matter dated inside November 2026 and no matter reaching all three of the project's rings, so the three-ring intersection is a measured null for this sitting.",
+   "source_url": "https://legalblogs.wolterskluwer.com/arbitration-blog/category/investment-arbitration/",
+   "access_status": "unavailable",
+   "source_authority": "media",
+   "claim_type": "interpretive",
+   "assertion_status": "candidate",
+   "supporting_quote": null,
+   "supporting_locator": "Ten calls, 2026-11-30, enumerated in the memo at sections 1-4 and 9; two were scoped by allowed_domains to iisd.org and to legalblogs.wolterskluwer.com respectively. No body was retrieved from any host. The null is a property of these ten returns and is never a statement that nothing exists."
+  }
+ ]
+}

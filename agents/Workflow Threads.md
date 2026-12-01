@@ -186,6 +186,8 @@ able to say about that thread.
   `check_currency.TRACKED`, and `STATE_OF_THE_ANSWER.md` is one of the five at
   `scripts/check_currency.py:70`). Fifth request.
 - **D37** — **still open and recurring — two further instances on 2026-11-28 — but the *data-losing* characterisation this seat gave it on 2026-11-25 is WITHDRAWN as unmeasured.** See immediately below.
+- **D39** — **NEW.** `fetch-relay` re-fired a completed batch onto an archivist branch and
+  re-dated its result file in place. See below.
 - **D38** — **NEW, and it is why the 2026-11-28 sitting vanished rather than merely waited.**
   See below.
 - **D24** — reproduced a **tenth** time, now **32** files; the added one is the 2026-12-01 weekly
@@ -196,6 +198,31 @@ able to say about that thread.
   **2**/0, digests carrying `per_source` **22**/11.
 
 ---
+
+### D39 · `fetch-relay` triggers on any push to any branch, so an unrelated session's commit re-fires a completed batch and overwrites its dated result file in place *(new 2026-12-01; owner: systems-designer / Emory)*
+
+- **The mirror image of D37, and not the same defect.** **D37** is `fetch-relay` *discarding* a run
+  when it loses a push race. **D39** is `fetch-relay` *re-running* one nobody asked for.
+  `.github/workflows/fetch-relay.yml` fires `on: push`, with no branch filter.
+- **Observed, not supposed.** The 2026-12-01 archivist push to `vault/archivist-2026-12-01` drew
+  commit `e2be55d`, which re-fired the **2026-11-29** daily batch and rewrote
+  `analytics/fetch-results/2026-11-29-daily.json` — **12 insertions, 12 deletions**: `fetched_at`
+  → `2026-12-01T15:30:26Z`, `environment` → run `46679762064`, and the `bytes` and `sha256` of all
+  five rows replaced with today's values. `find_matched` was `true` on every row before and after.
+  **Nothing was gained and a dated artefact was mutated.** Reverted by that sitting with
+  `git checkout origin/main -- <path>` before merging.
+- **Why it matters beyond tidiness.** Byte length and sha256 on those rows are evidence the council
+  reasons from — the batch's own note cites the *"identical-bytes / rotated-hash"* prior art at
+  `L328` and `L332`. A silent in-place re-dating of a retrieval record is the quietest possible
+  corruption of a dated source.
+- **The council already feels this and is paying for it by hand.** The 2026-11-29 batch note
+  records the adopted sequencing discipline *"this push is the session's LAST commit until the
+  result lands."* That is a per-session workaround, held manually and forever, and it **cannot**
+  protect a result file from a push on somebody else's branch.
+- **Next** — systems-designer or Emory: (i) do not re-fire a request whose result file already
+  exists and reports complete, and (ii) exclude `vault/*` from the workflow's push trigger. The
+  archivist's record commits have no business re-dating the council's retrieval evidence.
+
 
 ### D38 · An archivist record cannot reach Emory until it is merged, so a blocked merge is a silent one — the 2026-11-28 sitting was invisible for three days and nothing anywhere said so *(new 2026-12-01; owner: Emory for the merge route, systems-designer for the emailer)*
 

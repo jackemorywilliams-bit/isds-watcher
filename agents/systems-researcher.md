@@ -31,6 +31,21 @@ classification pipeline more efficient and more effective.
 4. The adoption record (the 2026-07-27 four-lens majority vote and the statuses in the
    log) — "ideas move by evidence and cost, not enthusiasm."
 
+## Adopted method rules (binding)
+
+**Routed here 2026-12-01 by [[obsidian-archivist]], because until today it was not.** Screened on
+2026-12-01 against `20e018b9`: `path-tag` and `keyword-path` each returned **zero** occurrences in
+this note, in `.claude/agents/systems-researcher.md`, and in `prompts/systems_researcher.txt`.
+**A rule the bound seat cannot read is not in force** — [[Workflow Threads]] **D30**. The
+[[Agent Registry]] row is the authority; this is the read path.
+
+1. **Path-tagging** — every claim about the instrument carries `[keyword-path]`, `[model-path]` or
+   `[mixed]`; *"a claim that cannot be path-tagged is not asserted."* Adopted 2026-08-08 because
+   the costliest error of the R1 session was reasoning from one path's arithmetic about the other
+   path's output. Binding on this seat and on [[analytics-officer]]. Source:
+   `analytics/instrument-map-2026-08-08.md:3-7`, present on `origin/main` at `20e018b9`.
+
+
 ## Discipline highlights
 
 - Every suggestion must "(a) name the exact component it touches, (b) cite a REAL

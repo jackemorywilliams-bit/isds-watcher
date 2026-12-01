@@ -8,9 +8,26 @@
   is commented out in `src/config.py` and can be restored).
 - **Threshold:** 40. **Default classifier:** Claude Haiku (`MODEL_PROVIDER=claude`).
 
-**Currency anchor.** *Audited against `a015ff2a`; paths: `.github/workflows/`, `src/config.py`,
-`scripts/`, `.claude/agents/`.* **Re-anchored 2026-11-25 by the archivist on a measurement, not a
-stamp:** `git log 1ca3e196..a015ff2a -- .github/workflows/ src/config.py scripts/
+> [!warning] A RECORD THAT IS NOT ON `main` NEVER REACHED EMORY — recorded 2026-12-01
+> `.github/workflows/vault-log.yml` emails the archivist's session records, and its
+> `actions/checkout@v4` step takes no `ref`, so it reads the **default branch**. A record sitting on
+> an unmerged pull request is therefore invisible to the emailer as well as to `main`: it cannot be
+> mailed until it is merged, and nobody learns it needs merging because it was not mailed.
+> **This happened.** The 2026-11-28 sitting's record sat on **PR #365** for three days with no
+> `analytics/vault-sessions/.sent/2026-11-28` marker, while `main` went on carrying a
+> characterisation that record had already withdrawn. **If you are looking for an archivist record
+> and it is not under `analytics/vault-sessions/`, check the open pull requests before concluding
+> the sitting did not happen.** Thread **D38**.
+
+**Currency anchor.** *Audited against `20e018b9`; paths: `.github/workflows/`, `src/config.py`,
+`scripts/`, `.claude/agents/`.* **Re-anchored 2026-12-01 by the archivist on a measurement, not a
+stamp:** `git log a015ff2a..20e018b9 -- .github/workflows/ src/config.py scripts/
+.claude/agents/` returns **no commit** across the **95**-commit window, so nothing this file
+declares has moved since 2026-11-25 and the content is true as written. **The 2026-11-28
+amendment to the `fetch-relay` callout below reached this file only on 2026-12-01**, because the
+sitting that wrote it could not merge — see the callout immediately below and
+`agents/Workflow Threads.md` **D38**. **Previously re-anchored 2026-11-25 by the archivist on a
+measurement, not a stamp:** `git log 1ca3e196..a015ff2a -- .github/workflows/ src/config.py scripts/
 .claude/agents/` returns **no commit** across the 67-commit window, so nothing this file declares
 has moved and the content is true as written. **One behaviour of a declared workflow is newly
 documented below** — `fetch-relay`'s write-back can silently discard a batch — which is a fact
@@ -94,7 +111,7 @@ than here: `aggregate` and `send-digest` (`workflow_dispatch` only), `claims-con
 `pull_request`), `fetch-relay` (`push`), `lit-review` (`pull_request`). Verified by reading every
 `on:` block at `f7e4bf5`; the schedules above are quoted from the `cron:` lines themselves.
 
-> [!warning] `fetch-relay` CAN DISCARD A BATCH IT HAS ALREADY FETCHED — recorded 2026-11-25
+> [!warning] `fetch-relay` CAN THROW AWAY A RUN IT HAS ALREADY COMPLETED — recorded 2026-11-25, **counts and characterisation corrected 2026-11-28 (read the amendment at the end of this callout before quoting any figure in it)**
 > **This is the only one of the event-driven workflows above with a known data-losing failure
 > mode, and the handbook should say so.** `.github/workflows/fetch-relay.yml:59-60` is one
 > `git pull --rebase --autostash` followed by one `git push`, with **no retry and no loop**. If any
@@ -117,6 +134,16 @@ than here: `aggregate` and `send-digest` (`workflow_dispatch` only), `claims-con
 > council on 2026-11-05 (`:845-860`), and `.github/workflows/fetch-relay.yml` has been edited
 > exactly once in its existence (`fe02f395`, 2026-08-03). **ACTION — Emory or the systems
 > designer: a retry loop on that push.** Thread **D37** in `agents/Workflow Threads.md`.
+>
+> ---
+>
+> **AMENDED 2026-11-28 — the defect is real and unfixed, two more runs failed today, and the *data loss* above is withdrawn as unmeasured.** The paragraphs above are left as the dated 2026-11-25 reading; where they conflict with this amendment, the amendment is current.
+>
+> - **Counts.** **244 runs — 234 success, 9 failure, 1 cancelled.** The new failures are `46140988958` (2026-11-28T11:40:30Z) and `46142260211` (11:57:02Z).
+> - **“All failures are on `main`” is false.** `46140988958` failed on **`council/2026-11-28`** — the first non-`main` failure in the workflow's history. Any concurrent writer to the ref being pushed to will cause this, including the council pushing to its own branch.
+> - **A second refusal string.** `46142260211` failed with `! [rejected] HEAD -> main (fetch first)`, not `cannot lock ref`. **If you are grepping for this defect, grep for both.**
+> - **No research content has been lost in any of the three instances examined.** Run 234's own log reads `fetch-relay: 2026-11-25-daily.json -> ok; 3/5 completed` and the file at HEAD, from the *successful* run `45603239549`, records `"requested": 5, "completed": 3` — the same three rows; `cb54546`'s 5 insertions / 5 deletions were its own `fetched_at` and `environment`. Today's `main` failure was a re-fire of a complete batch (`2/2 completed`). Today's council-branch failure did hold a real 54-line payload, which reached `main` three minutes later as `3fa4d09f` via the next run — not via any retry.
+> - **So the practical consequence for whoever reads this file changes.** A relay batch missing from `analytics/fetch-results/` is still **first** suspected to be a lost push race — that diagnostic rule stands. But a *failed* `fetch-relay` run is **not** by itself evidence that data was lost: read the run's `fetch-relay: … N/M completed` line and compare it with the result file at HEAD before saying anything was. One `gh run view` settles it. Rule **17** in `agents/obsidian-archivist.md`.
 
 ## Website stays in sync with source (guardrail)
 The website (`docs/`) is generated from source (`METHODOLOGY.md`, the digest folders, the

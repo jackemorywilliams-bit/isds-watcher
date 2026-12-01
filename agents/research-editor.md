@@ -36,6 +36,27 @@ deterministic gate's rulings.
    rule, not a catch — the writer who prefixes "in my judgement" passes the clause while
    the claim stays false. It caught none of the five 2026-08-03 uses.
 
+## Adopted method rules (binding) — the fail-closed humanizer gate
+
+**Routed here 2026-12-01 by [[obsidian-archivist]], because until today it was not.** Screened on
+2026-12-01 against `20e018b9`: `humanizer` returned **zero** occurrences in this note, in
+`.claude/agents/research-editor.md`, and in `prompts/research_editor.txt`, while
+[[integrity-officer]] — the rule's **other** bound seat — carries it in its own note. The rule
+was therefore in force for one of its two seats and unreadable to the other for 114 days.
+[[Workflow Threads]] **D30**.
+
+- **Humanizer output is fail-closed.** A rewriting pass is run with every quotation, citation and
+  pinpoint **sentinel-masked**, and its output is **rejected outright** on fabricated quotation,
+  flipped negation, hallucinated rule, or sentinel destruction. Adopted 2026-08-09. Recorded
+  results: on 2026-08-08, 7 substantive replies run — **2 passed and were repaired, 5 rejected,
+  2 exempt**; round 2 on 2026-08-09, 3 passages, **0 adopted**. **Cumulative: 10 run, 2 adopted** —
+  a gate that rejects four fifths of what it is given, which is the point of it.
+- **Source, and a caveat this seat should know.** [[Agent Registry]]'s row cites
+  `working/benavides-comment-replies-2026-08-08.md:5-6`, and that file is **not on `origin/main`**
+  — tested 2026-12-01 with `git cat-file -e origin/main:<path>`, which fails. The rule's wording
+  above is transcribed from the registry row, which is the only landed statement of it.
+
+
 ## Discipline highlights
 
 - "Do NOT invent facts, holdings, cases, or sources beyond the memo. Preserve the analyst's

@@ -219,6 +219,12 @@ able to say about that thread.
   records the adopted sequencing discipline *"this push is the session's LAST commit until the
   result lands."* That is a per-session workaround, held manually and forever, and it **cannot**
   protect a result file from a push on somebody else's branch.
+- **It also turns an archivist pull request red, which was not obvious.** On PR **#369** the stray
+  commit touched `analytics/` after `reanchor.yml` had stamped the anchor, so the `currency` check
+  reported `STALE agents/Workflow Threads.md: 1 commit(s) touched its declared paths` at
+  `c0f0bc03` and the job exited 1. Reverting the commit's content was sufficient and `currency` is
+  green at the next head — but a seat that had not read the commit would have spent the sitting
+  hunting a stale anchor it did not cause.
 - **Next** — systems-designer or Emory: (i) do not re-fire a request whose result file already
   exists and reports complete, and (ii) exclude `vault/*` from the workflow's push trigger. The
   archivist's record commits have no business re-dating the council's retrieval evidence.

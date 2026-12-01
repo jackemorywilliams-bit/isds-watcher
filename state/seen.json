@@ -664,6 +664,11 @@
         "outcome": "ok",
         "run": "2026-10-12"
       },
+      "https://brill.com/view/journals/jwit/27/5/article-p743_2.xml": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
       "https://content.ampp.org/coatingspro/magazine-article/16336/ChemQuest-Expands-Roster-with-Addition-of-Widenor": {
         "at": "2026-10-12T21:31:41.475357+00:00",
         "outcome": "ok",
@@ -688,6 +693,11 @@
         "at": "2026-09-14T13:57:16.666992+00:00",
         "outcome": "ok",
         "run": "2026-09-14"
+      },
+      "https://kluwerlawonline.com/journalarticle/Journal+of+International+Arbitration/43.6%20[pre-publication]/JOIA2026032": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
       },
       "https://law.stanford.edu/wp-content/uploads/2026/08/EU-Law-WP-141-Dubey.pdf": {
         "at": "2026-09-07T23:25:56.267336+00:00",
@@ -1074,6 +1084,11 @@
         "outcome": "ok",
         "run": "2026-09-14"
       },
+      "https://www.iareporter.com/articles/dubai-amends-diac-statute-giving-arbitral-tribunals-final-say-on-seat-of-arbitration-and-expanding-the-centers-arbitration-court/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
       "https://www.iareporter.com/articles/dutch-adviser-recommends-upholding-order-that-directed-investor-to-cooperate-in-terminating-intra-eu-arbitration-against-poland-opining-that-eu-law-prevails-over-new-york-convention/": {
         "at": "2026-11-02T22:04:33.480730+00:00",
         "outcome": "ok",
@@ -1137,6 +1152,11 @@
       "https://www.iareporter.com/articles/french-cour-de-cassation-rejects-shipyard-investors-bid-to-enforce-icc-award-against-assets-of-greeces-growthfund-finding-that-seizure-would-jeopardize-eu-measures-objectives/": {
         "at": "2026-06-22T17:28:18.632973+00:00",
         "outcome": "legacy"
+      },
+      "https://www.iareporter.com/articles/french-court-lifts-attachment-of-cameroons-diplomatic-funds-in-third-party-funders-bid-to-enforce-icc-award/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
       },
       "https://www.iareporter.com/articles/french-court-upholds-third-party-funders-right-to-enforce-icc-award-against-cameroon/": {
         "at": "2026-10-19T18:57:18.960908+00:00",
@@ -1337,6 +1357,11 @@
         "at": "2026-07-20T15:07:41.474925+00:00",
         "outcome": "legacy"
       },
+      "https://www.iareporter.com/articles/itlos-dismisses-argentinas-request-for-provisional-measures-in-offshore-oil-and-gas-dispute-with-the-uk-stressing-that-unclos-tribunal-prima-facie-lacks-jurisdiction-over-implied-territorial/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
       "https://www.iareporter.com/articles/kinnear-chaired-tribunal-hearing-australian-paper-investors-claim-against-the-philippines-bifurcates-treaty-interpretation-objection-but-joins-nine-other-objections-to-merits/": {
         "at": "2026-09-07T23:25:56.267336+00:00",
         "outcome": "ok",
@@ -1351,6 +1376,11 @@
         "at": "2026-10-26T18:59:56.731820+00:00",
         "outcome": "ok",
         "run": "2026-10-26"
+      },
+      "https://www.iareporter.com/articles/latvia-withdraws-from-energy-charter-treaty/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
       },
       "https://www.iareporter.com/articles/latvian-ministry-is-reportedly-involved-in-arbitration-with-spanish-engineering-consortium-over-high-speed-railway-project/": {
         "at": "2026-07-27T15:39:11.994974+00:00",
@@ -1398,10 +1428,25 @@
         "outcome": "ok",
         "run": "2026-10-26"
       },
+      "https://www.iareporter.com/articles/mexican-infrastructure-investor-discloses-icc-award-in-dispute-with-subsidiaries-of-italian-partially-state-owned-energy-company-enel-over-renewables-portfolio/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
+      "https://www.iareporter.com/articles/mining-dispute-involving-chinese-state-owned-company-sees-new-development-as-bvi-court-continues-receivership-to-recover-funds-removed-from-joint-venture-and-hkiac-tribunal-orders-provisional-measure/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
       "https://www.iareporter.com/articles/nafta-legacy-arbitration-brought-by-albertas-petroleum-marketing-commission-against-the-usa-over-cancellation-of-keystone-xl-pipeline-concludes-with-award/": {
         "at": "2026-11-02T22:04:33.480730+00:00",
         "outcome": "ok",
         "run": "2026-11-02"
+      },
+      "https://www.iareporter.com/articles/nord-stream-2-v-eu-tribunal-signals-readiness-to-resume-arbitration-following-dutch-assurances-over-application-of-eu-sanctions/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
       },
       "https://www.iareporter.com/articles/norwegian-authorities-seize-expeditions-vessel-owned-by-russia-in-execution-of-naftogaz-award/": {
         "at": "2026-09-07T23:25:56.267336+00:00",
@@ -1463,6 +1508,11 @@
         "at": "2026-08-03T15:40:23.447046+00:00",
         "outcome": "legacy"
       },
+      "https://www.iareporter.com/articles/public-hearing-to-be-held-in-unclos-dispute-between-russia-and-ukraine/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
       "https://www.iareporter.com/articles/public-remarks-by-mexican-president-claudia-sheinbaum-trigger-application-for-revision-of-es-holding-v-mexico-award-and-reveal-pending-negotiations-in-legacy-v-mexico-arbitration/": {
         "at": "2026-07-13T15:44:09.443682+00:00",
         "outcome": "legacy"
@@ -1519,6 +1569,11 @@
         "at": "2026-11-16T22:42:46.255534+00:00",
         "outcome": "ok",
         "run": "2026-11-16"
+      },
+      "https://www.iareporter.com/articles/revealed-uncitral-tribunal-finds-poland-liable-for-bit-breach-in-wind-energy-dispute/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
       },
       "https://www.iareporter.com/articles/russia-fails-to-dislodge-stephan-schill-from-uniper-v-russia-bit-arbitration-before-hong-kong-court-tribunals-hearing-twin-arbitrations-are-revealed/": {
         "at": "2026-10-26T18:59:56.731820+00:00",
@@ -1662,6 +1717,11 @@
       "https://www.iareporter.com/articles/swiss-investor-renews-arbitration-threat-against-czech-republic-in-dispute-linked-to-diag-human-arbitrations/": {
         "at": "2026-07-06T16:16:43.184529+00:00",
         "outcome": "legacy"
+      },
+      "https://www.iareporter.com/articles/tata-group-subsidiary-considers-option-of-treaty-arbitration-against-kenya-as-dispute-over-soda-ash-production-plant-remains-pending/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
       },
       "https://www.iareporter.com/articles/third-lithium-mining-arbitration-is-added-to-consolidation-proceedings-under-mexico-uk-bit/": {
         "at": "2026-09-28T19:57:56.186541+00:00",
@@ -1895,6 +1955,11 @@
         "at": "2026-11-09T22:50:55.507231+00:00",
         "outcome": "ok",
         "run": "2026-11-09"
+      },
+      "https://www.iareporter.com/articles/us-district-court-applies-doctrine-of-issue-preclusion-and-grants-enforcement-to-stabil-v-russia-award/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
       },
       "https://www.iareporter.com/articles/us-poultry-producer-lodges-usmca-claim-against-mexico-amid-tax-dispute/": {
         "at": "2026-11-24T00:33:02.557321+00:00",
@@ -2359,6 +2424,11 @@
         "outcome": "ok",
         "run": "2026-09-14"
       },
+      "https://www.italaw.com/cases/1158": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
       "https://www.italaw.com/cases/1175": {
         "at": "2026-09-21T18:26:17.549906+00:00",
         "outcome": "ok",
@@ -2627,6 +2697,11 @@
         "outcome": "ok",
         "run": "2026-09-21"
       },
+      "https://www.italaw.com/cases/documents/10906": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
       "https://www.italaw.com/cases/documents/11472": {
         "at": "2026-10-19T18:57:18.960908+00:00",
         "outcome": "ok",
@@ -2652,10 +2727,25 @@
         "outcome": "ok",
         "run": "2026-10-19"
       },
+      "https://www.italaw.com/cases/documents/1160": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
       "https://www.italaw.com/cases/documents/1271": {
         "at": "2026-10-19T18:57:18.960908+00:00",
         "outcome": "ok",
         "run": "2026-10-19"
+      },
+      "https://www.italaw.com/cases/documents/14706": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
+      "https://www.italaw.com/cases/documents/14709": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
       },
       "https://www.italaw.com/cases/documents/3804": {
         "at": "2026-10-19T18:57:18.960908+00:00",
@@ -2761,6 +2851,11 @@
         "at": "2026-06-16T21:59:27.957730+00:00",
         "outcome": "legacy"
       },
+      "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2024-03-ojsc-belaruskali-v-the-republic-of-lithuania-3/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
+      },
       "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2025-21-1-blue-gold-holdings-limited-united-kingdom-and-2-future-global-resources-limited-united-kingdom-v-the-republic-of-ghana/": {
         "at": "2026-06-16T21:59:27.957730+00:00",
         "outcome": "legacy"
@@ -2788,6 +2883,11 @@
         "at": "2026-11-24T00:33:02.557321+00:00",
         "outcome": "ok",
         "run": "2026-11-24"
+      },
+      "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand-6/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
       },
       "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand/": {
         "at": "2026-09-14T13:57:16.666992+00:00",
@@ -2830,6 +2930,11 @@
       "https://pca-cpa.org/en/news/pca-publishes-contribution-to-2026-report-of-united-nations-secretary-general-on-oceans-and-the-law-of-the-sea/": {
         "at": "2026-06-16T21:59:27.957730+00:00",
         "outcome": "legacy"
+      },
+      "https://pca-cpa.org/en/news/pca-to-host-vis-pre-moots-in-buenos-aires-24-25-february-2027-singapore-25-26-february-2027-and-the-hague-11-12-march-2027/": {
+        "at": "2026-12-01T03:29:37.531309+00:00",
+        "outcome": "ok",
+        "run": "2026-12-01"
       },
       "https://pca-cpa.org/en/news/pca-will-act-as-registry-and-appointing-authority-under-the-new-un-administrative-instruction-for-consultants-and-individual-contractors/": {
         "at": "2026-08-31T19:21:30.989947+00:00",

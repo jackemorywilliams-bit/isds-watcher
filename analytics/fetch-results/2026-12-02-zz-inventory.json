@@ -1,0 +1,80 @@
+{
+  "request": "2026-12-02-zz-inventory.json",
+  "note": "2026-12-02 SECOND BATCH -- THE BLOCK-INVENTORY ROWS, fired under the chairman's hand after the day's first batch landed and still BEFORE any seat was convened. PIN 2158cd8 (the relay's own result commit on this branch). WHY A SECOND BATCH: next step 5 of the 2026-11-29 record left the ARB/20/21 lettered-block inventory OPEN and set the design bar in terms -- 'a row that would close this needs a literal that does not depend on an unobservable rendering premise. Read L86 before designing it.' Batch 1 today cleared the first half of that bar and its excerpts handed me a strictly better route than the one I had planned, which is why this batch exists and was not foreseen when batch 1 fired. WHAT BATCH 1 ESTABLISHED, all on the field and all read in the excerpt rather than inferred: (i) the BY-NAME route works -- 'Annulment Proceeding' matched TRUE on this page and its window centres on '(b) Annulment Proceeding', so a block can be detected by NAME, with no parenthesis and no marker-adjacent space, which is exactly the premise L86 blocks; (ii) 'Revision Proceeding' matched FALSE, which excludes ONE named block type by that route and CLOSES NOTHING, because a resubmission, interpretation or rectification block would carry a different name; (iii) the page's chronology tables terminate at the literal 'Footer menu' -- observed twice today, on ARB/25/54 row 7 and UNCT/20/6 row 3, in both cases directly after the last chronology entry. THE DESIGN, AND WHY IT NEEDS NO RENDERING PREMISE AT ALL. The question is not how a hypothetical '(c)' marker renders. It is WHAT FOLLOWS THE (b) BLOCK. If what follows the (b) block's tail is the page footer, there is no third block, and that conclusion is independent of how any marker, entity or zero-width character would have rendered -- which is the defect that killed the 2026-11-29 '(c) ' row and the narrowness that killed today's row 6. This batch therefore anchors on the (b) block's tail TWICE, in two structurally different places, using the SAME SENTENCE distinguished only by its dash. THE DASH IS NOT A GUESS, it is attested in batch 1 today on a single sentence read in two places on one page: ARB/25/54's summary field rendered 'Latest Development: November 13, 2026 - The Claimant files a memorial on the merits.' WITH ' - ' (row 1 excerpt), and the same sentence in that page's chronology table rendered 'November 13, 2026 The Claimant files a memorial on the merits.' WITHOUT it (row 7 excerpt). Summary fields keep the dash; chronology cells do not. ROW 1 -- ARB/20/21, find 'January 13, 2025 - The Secretary-General issues an order' (WITH DASH). The (b) block's SUMMARY-FIELDS tail: the carried (b) outcome is 'January 13, 2025 - The Secretary-General issues an order taking note of the discontinuance of the proceeding pursuant to ICSID Administrative and Financial Regulation 16(2)(c)'. PRE-REGISTERED TRUE ON PRESENCE ONLY. Batch 1 row 4's excerpt shows the (a) summary block running straight into '(b) Annulment Proceeding', so the summary blocks are contiguous and a (c) summary block would follow this row's match. ROW 2 -- ARB/20/21, find 'January 13, 2025 The Secretary-General issues an order' (NO DASH). The (b) block's CHRONOLOGY tail, and on a two-block page the last chronology on the page. PRE-REGISTERED TRUE ON PRESENCE ONLY. PRE-REGISTRATION ON WHAT THE TWO WINDOWS CONTAIN IS DELIBERATELY NULL. I pre-register NO VALUE on the content of either excerpt, and I state the reading rules BEFORE the run so no outcome can be overclaimed. If a window shows the footer or a 'References' section following the (b) tail with no intervening lettered block, that is strong evidence AT THIS READING that the page carries no third block -- and it is evidence about THIS PAGE AT THIS READING ONLY, not about the matter's posture, not about any other date, and not about any other register. If a window shows a further lettered block, the inventory is not closed but EXTENDED, and the excerpt must be read before any name is attached to it. IF EITHER ROW IS FALSE the anchor is wrong rather than the page, the row says nothing about a third block, and the correct conclusion is about my literal and not about the case. A 400-character window is NOT an inventory; two windows are not an inventory either, and neither is asserted as one. ROW 3 -- ARB/20/21, find 'Status of Proceeding'. MANDATORY COMPANION CONTROL on this stream, PRE-REGISTERED TRUE, so a batch-level instrument failure cannot be read as information about any row above. L179 BINDS: a status read from one lettered block is NEVER the matter's status, and this row's first occurrence is the (a) block's. ROW 4 -- ARB/20/21, find 'Resubmission Proceeding'. A SECOND BY-NAME PROBE, PRE-REGISTRATION NULL. It narrows the named space by one more and closes nothing by itself. Recorded in advance: a resubmission block normally follows an annulment that was GRANTED, and this matter's (b) block was DISCONTINUED under Regulation 16(2)(c), so my own expectation is FALSE and I am firing it because my expectation is not evidence. GEOMETRY, unchanged and governing every row: `find` takes the FIRST case-insensitive occurrence (scripts/fetch_relay.py:131), the window is idx - EXCERPT_CHARS//4 over EXCERPT_CHARS 400, so ~100 characters precede the match and ~296 follow it. Rows 1 and 2 share a date and differ only by the dash, so adjudication is per (url, find) pair and never on the find string alone. PROHIBITIONS HONOURED AT MY PIN: all four rows on icsid.worldbank.org, on ALLOWED_HOSTS. No PDF row. No /cases/pending row. No investmentpolicy.unctad.org row. No www.italaw.com row (standing relay prohibition; the Rule 41(5) title lead stays UNREAD). No IISD `wp-json` row -- allowlisted, would almost certainly open the quarantined matter, refused, and Emory's call (escalation 3). No ARB/22/8 row: reserved to Emory. No ARB/22/2 row: monthly next due 2026-12-18. No ARB/24/16 row: quarantined. No biicl.org row: not allowlisted. Six-register cadence SUSPENDED. NOTHING BUILT; every operator approval still pending; src/, scripts/, tests/, prompts/, .github/, docs/ and agents/ untouched by this session. BUDGET: four rows plus the mandatory https://example.com/ control = five fetches, all on ONE host, against MAX_URLS 12. Session total across both batches: thirteen fetches on one research host plus two controls.",
+  "fetched_at": "2026-12-02T11:23:04.602774+00:00",
+  "environment": "github-actions-runner (run 46870569897)",
+  "control_url": "https://example.com/",
+  "control_ok": true,
+  "void": false,
+  "requested": 4,
+  "completed": 4,
+  "truncated": false,
+  "excerpt_chars": 400,
+  "records": [
+    {
+      "url": "https://example.com/",
+      "find": "",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://example.com/",
+      "content_type": "text/html",
+      "bytes": 577,
+      "sha256": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+      "excerpt": "Example Domain This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": false
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "find": "January 13, 2025 - The Secretary-General issues an order",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "content_type": "text/html",
+      "bytes": 95168,
+      "sha256": "11bd80b716049da81a2d056abe40f12f1f2eb319dd8048ab26e01981996d32c0",
+      "excerpt": "don, U.K. Language(s) of Proceeding: English Status of Proceeding: Concluded Outcome of Proceeding: January 13, 2025 - The Secretary-General issues an order taking note of the discontinuance of the proceeding pursuant to ICSID Administrative and Financial Regulation 16(2)(c). (a) Original Proceeding Published Decisions Award of the Tribunal ( English; ) (a) Original Proceeding Date Development Jun",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "find": "January 13, 2025 The Secretary-General issues an order",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "content_type": "text/html",
+      "bytes": 95168,
+      "sha256": "11bd80b716049da81a2d056abe40f12f1f2eb319dd8048ab26e01981996d32c0",
+      "excerpt": "ayment of the required advances pursuant to ICSID Administrative and Financial Regulation 16(2)(b). January 13, 2025 The Secretary-General issues an order taking note of the discontinuance of the proceeding pursuant to ICSID Administrative and Financial Regulation 16(2)(c). Footer menu Home About Services Cases Resources News &amp; Events Contact Us FOR STATES Role of Member States How to Join ICS",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "find": "Status of Proceeding",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "content_type": "text/html",
+      "bytes": 95168,
+      "sha256": "11bd80b716049da81a2d056abe40f12f1f2eb319dd8048ab26e01981996d32c0",
+      "excerpt": "pondent(s): Baker Botts (UK), London, U.K. Kadhims, London, U.K. Language(s) of Proceeding: English Status of Proceeding: Concluded Outcome of Proceeding: September 30, 2022 - The Tribunal renders its award. (b) Annulment Proceeding Applicant(s)/Requesting Party(ies): (i) Claimant(s) Date Registered: February 2, 2023 (Claimant(s)) Date of Constitution of ad hoc Committee: April 20, 2023 Compositio",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "find": "Resubmission Proceeding",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "content_type": "text/html",
+      "bytes": 95168,
+      "sha256": "11bd80b716049da81a2d056abe40f12f1f2eb319dd8048ab26e01981996d32c0",
+      "excerpt": "",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": false
+    }
+  ]
+}

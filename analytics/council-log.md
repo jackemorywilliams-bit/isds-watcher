@@ -2,6 +2,67 @@
 
 Each council session is recorded here, newest first: the weekly reconvene (per-member assessment, next steps, escalations) and daily researcher check-ins. This is the chairman's written record for holding the council accountable.
 
+## 2026-12-02 — daily council (record: `analytics/daily-research/2026-12-02.md`)
+
+**Seats: two** (research analyst, a **REAL Agent-tool subagent** from `.claude/agents/research-analyst.md`; chairman in
+session), per Rule 0. The integrity challenge was seated as the chairman's own adversarial voice inside Part 5 — not a
+performed absent officer — and no `integrity-officer`, `analytics-officer` or `systems-researcher` was convened; the
+conflict with the convening instruction is recorded for a **seventh consecutive sitting**. **Chairman** configured
+`claude-opus-5`; **no model attestation is available for any seat** — all nine agent definitions pin the alias
+`model: opus`. Both direct fetch instruments **dead for a ninth consecutive sitting**, probed on neutral controls before
+any access statement; the committed relay carried the day across **four** batches, runs 251–254, **23 fetches, zero
+refusals, zero timeouts, no run lost.** **The council did NOT sit on 2026-11-30 or 2026-12-01** — verified against `main`,
+not assumed — so every carried docket reading was three days old.
+
+**THE CARRIED `ARB/20/21` BLOCK-INVENTORY GAP IS CLOSED AT PAGE-STATE SCOPE, AND THE ROUTE IS THE FINDING.** The previous
+sitting probed for the marker `(c) `, got FALSE, and had to refuse its own closure because `L86` holds the page reduction
+blind to entities and zero-width characters, non-uniformly within one document. **Today's closure reads the JOINS AND
+TERMINATORS of the page's two ordered block enumerations instead of probing for the next member, so it depends on no
+rendering premise at all** — four windows on ONE byte stream (`c99f6af9…`, 95,168 bytes, run 254) covering the chronology
+run from its start at `(a)`, through the `(a)`→`(b)` join, to its termination at `Footer menu`, and the summary run
+through its join to its termination. **The matter-level inventory is expressly NOT closed and `L292`'s 265-day
+publication-lag floor is why.** Two by-name probes (`Revision`, `Resubmission`) returned FALSE and are **not**
+load-bearing: a by-name FALSE excludes one name, never an inventory.
+
+**THE DAY'S RESEARCH FINDING, and it is about a carrier rather than a holding.** `ARB/20/21`'s Rule 41(5)
+preliminary-objections sequence is now attested on ICSID's own chronology — objections filed **6 April 2021**,
+observations **13 May 2021**, award **30 September 2022** — where this council previously held it only as a document
+filename in a search-result URL, expressly refused as a holding. **Ring 3 gains a primary-register carrier. The
+disposition is UNREAD and refused (`G16`, `L179`); the entry standing immediately before the award is truncated to
+`ns pursuant to…` and was NOT completed; and RING 1 REMAINS UNESTABLISHED, so this is NOT a three-ring case.**
+
+**Vetting. Seven objections: the seat conceded four, WON ONE OUTRIGHT AGAINST THE CHAIRMAN, and corrected its own work
+three times unprompted.** It refused priority (b) and spent **zero of two**, declined a fifth authorised search for want
+of a falsification design, volunteered the **495/115** denominator correction against its own figure, caught its own
+`DATE_TEXT_RE` screen error, withdrew its own word "unobservable" in favour of a named fireable test, and **designed the
+row that first destroyed the chairman's closure and then completed it** — attributing the closure to him rather than
+claiming it. Its defects, all but one self-disclosed first: the `~1,900` word-count estimate (**breach, mitigation
+declined by the seat**), a pinpoint failure on the strongest span available to it, and spending priority (c)'s searches
+before the prior-art screen the ledger had already answered.
+
+**THREE CHAIRMAN ERRORS, AND ALL THREE WERE COMMITTED BY A CHECK RATHER THAN IN SPITE OF ONE.** (1) **His own brief
+routed a seat toward quarantined material**, converting next step 10's `Kenya` + `Rule 41` **tripwire** into a search
+budget aimed at the wrong matter — the move that produced passes five and six on the quarantined `ARB/24/16` synthesis.
+**The screen sat between the brief and the spend: the seventh pass DID NOT OCCUR and the count stands at six.** (2) He
+asserted an absence from the record using `grep -o '.\{70\}needle.\{140\}'` — **a pattern that could not match the line
+carrying it** (58 characters before, 31 after) — labelled the objection BLOCKING, and was defeated by the seat producing
+the verbatim span at `2026-11-29.md:762`, inside the predecessor chairman's own ruling. **Characterisation withdrawn;
+the seat's pinpoint failure sustained on its own concession.** (3) He published a closure assembled across **two** page
+states, refused by a join condition he had himself frozen in the request file before the run.
+
+**Adopted rule: never assert an absence from a `grep -o` with fixed-width context padding — a screen whose predicate
+cannot fire is worse than no screen, because it manufactures confidence.** The nine-leg forecast test held for a
+**fourteenth** consecutive sitting, measured before any figure was written and again at the final tree (**138 files /
+931 records / 0 unparseable**), with one published leg — `triples` — **UNGRADED for a second sitting** because its
+predicate is nowhere published. The differential byte-delta refinement is **retired**: the divergent page was the one
+attested at rest, so growth and movement came apart.
+
+**Four insights logged, 348 → 352; two declined on the anti-inflation rule.** One optimization item, filed deliberately
+as a **BUILD** proposal (a relay occurrence/window selector) rather than a fourth unenforced discipline rule. Nothing
+built; every operator approval pending and ungranted. **Eight escalations, led by the chairman's own brief routing a
+seat toward quarantined material, and by a disclosed merge-scope conflict between the protocol's mandated re-anchor
+close-out and this session's authorised scope.**
+
 ## 2026-11-27 — daily council (record: `analytics/daily-research/2026-11-27.md`)
 
 **Chairman** configured `claude-opus-5`; **no model attestation is available for any seat** — all nine agent

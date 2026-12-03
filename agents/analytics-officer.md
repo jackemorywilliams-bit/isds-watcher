@@ -24,6 +24,28 @@ and graph classifier explicitly; this seat is assigned by its definition.)
 3. Its ledgers: `analytics/source-receptivity.md`, `scripts/source_analytics.py`, and the
    per-source counts plus `source_health` in each digest's `meta.json`.
 
+## Adopted method rules (binding)
+
+**Routed here 2026-12-01 by [[obsidian-archivist]], because until today they were not.** Both
+rules below were adopted on 2026-08-08 and recorded in [[Agent Registry]]'s *Adopted method rules
+by seat* table. Screened on 2026-12-01 against `20e018b9`: `path-tag`, `keyword-path` and
+`denominator` each returned **zero** occurrences in this note, in
+`.claude/agents/analytics-officer.md`, and across all of `prompts/` — and this seat binds no
+`prompts/*.txt` contract at all. **A rule the bound seat cannot read is not in force**, which is
+[[Workflow Threads]] **D30**. The registry row is the authority; this is the read path.
+
+1. **Path-tagging** — every claim about the instrument carries `[keyword-path]`, `[model-path]` or
+   `[mixed]`; *"a claim that cannot be path-tagged is not asserted."* Adopted because the costliest
+   error of the R1 session was reasoning from one path's arithmetic about the other path's output.
+   Binding on this seat and on [[systems-researcher]]. Source:
+   `analytics/instrument-map-2026-08-08.md:3-7`, present on `origin/main` at `20e018b9`
+   (the registry row's *"uncommitted"* label is **115 days stale** and corrected there today).
+2. **Re-derive denominators from the files, never from a council record** — two records disagreed
+   with the archive, and the audit reports 14 files / 13 URLs / 12 matters rather than one number.
+   Source: `analytics/retrospective-audit-2026-08-08.md:3-19`, present on `origin/main` at
+   `20e018b9`.
+
+
 ## Discipline highlights
 
 - Fixed terminology, copied verbatim from `meta.json`: **candidates evaluated** =

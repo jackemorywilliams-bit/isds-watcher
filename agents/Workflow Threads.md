@@ -5,7 +5,7 @@ hub: Council
 ---
 # Workflow Threads
 
-**Currency anchor.** *Audited against `20e018b9`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
+**Currency anchor.** *Audited against `39d2b3b1`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
 
 Every open thread in the project as **one linear chain**: what it is → where it stands →
 where that is recorded → who owns the next action. One thread, one chain, no branching. If
@@ -185,11 +185,99 @@ able to say about that thread.
   (2026-08-27, **90** days), still no scope filter (`:106` iterates all of
   `check_currency.TRACKED`, and `STATE_OF_THE_ANSWER.md` is one of the five at
   `scripts/check_currency.py:70`). Fifth request.
-- **D37** — **NEW, and it is losing data.** See immediately below.
+- **D37** — **still open and recurring — two further instances on 2026-11-28 — but the *data-losing* characterisation this seat gave it on 2026-11-25 is WITHDRAWN as unmeasured.** See immediately below.
+- **D39** — **NEW.** `fetch-relay` re-fired a completed batch onto an archivist branch and
+  re-dated its result file in place. See below.
+- **D38** — **NEW, and it is why the 2026-11-28 sitting vanished rather than merely waited.**
+  See below.
+- **D24** — reproduced a **tenth** time, now **32** files; the added one is the 2026-12-01 weekly
+  digest. Restored with `git checkout -- docs/` in the same command that ran the guard.
+- **D20** — **day 78.** Re-measured 2026-12-01: `pipeline-guards` on `main` is **279 runs, 49
+  success, 230 failure**, with **171 consecutive failures** since `529e32d`
+  (2026-09-14T12:18:54Z). Drift today: `runs` **27**/16, `screened` **701**/492, `matches`
+  **2**/0, digests carrying `per_source` **22**/11.
 
 ---
 
-### D37 · `fetch-relay` discards a batch it has already fetched whenever it loses a push race on `main` — and until today the vault carried no record of it *(new 2026-11-25; owner: systems-designer / Emory for the fix, archivist for the routing gap)*
+### D39 · `fetch-relay` triggers on any push to any branch, so an unrelated session's commit re-fires a completed batch and overwrites its dated result file in place *(new 2026-12-01; owner: systems-designer / Emory)*
+
+- **The mirror image of D37, and not the same defect.** **D37** is `fetch-relay` *discarding* a run
+  when it loses a push race. **D39** is `fetch-relay` *re-running* one nobody asked for.
+  `.github/workflows/fetch-relay.yml` fires `on: push`, with no branch filter.
+- **Observed, not supposed.** The 2026-12-01 archivist push to `vault/archivist-2026-12-01` drew
+  commit `e2be55d`, which re-fired the **2026-11-29** daily batch and rewrote
+  `analytics/fetch-results/2026-11-29-daily.json` — **12 insertions, 12 deletions**: `fetched_at`
+  → `2026-12-01T15:30:26Z`, `environment` → run `46679762064`, and the `bytes` and `sha256` of all
+  five rows replaced with today's values. `find_matched` was `true` on every row before and after.
+  **Nothing was gained and a dated artefact was mutated.** Reverted by that sitting with
+  `git checkout origin/main -- <path>` before merging.
+- **Why it matters beyond tidiness.** Byte length and sha256 on those rows are evidence the council
+  reasons from — the batch's own note cites the *"identical-bytes / rotated-hash"* prior art at
+  `L328` and `L332`. A silent in-place re-dating of a retrieval record is the quietest possible
+  corruption of a dated source.
+- **The council already feels this and is paying for it by hand.** The 2026-11-29 batch note
+  records the adopted sequencing discipline *"this push is the session's LAST commit until the
+  result lands."* That is a per-session workaround, held manually and forever, and it **cannot**
+  protect a result file from a push on somebody else's branch.
+- **It also turns an archivist pull request red, which was not obvious.** On PR **#369** the stray
+  commit touched `analytics/` after `reanchor.yml` had stamped the anchor, so the `currency` check
+  reported `STALE agents/Workflow Threads.md: 1 commit(s) touched its declared paths` at
+  `c0f0bc03` and the job exited 1. Reverting the commit's content was sufficient and `currency` is
+  green at the next head — but a seat that had not read the commit would have spent the sitting
+  hunting a stale anchor it did not cause.
+- **Next** — systems-designer or Emory: (i) do not re-fire a request whose result file already
+  exists and reports complete, and (ii) exclude `vault/*` from the workflow's push trigger. The
+  archivist's record commits have no business re-dating the council's retrieval evidence.
+
+
+### D38 · An archivist record cannot reach Emory until it is merged, so a blocked merge is a silent one — the 2026-11-28 sitting was invisible for three days and nothing anywhere said so *(new 2026-12-01; owner: Emory for the merge route, systems-designer for the emailer)*
+
+- **State — the 2026-08-03 defect this seat was created to prevent, reproduced in the seat's own
+  records, and this time with the alarm disconnected.** The 2026-11-28 sitting completed its audit,
+  wrote a 248-line record, pushed `vault/archivist-2026-11-28` and opened **PR #365**. Its merge
+  was refused by this session class's permission classifier. It recorded that plainly and asked
+  Emory for one click. **The click was never requested of him**, because the request lived in the
+  unmerged record.
+- **The mechanism, and it is a closed loop.** `.github/workflows/vault-log.yml` emails unsent
+  session records. Its `actions/checkout@v4` step takes no `ref`, so it reads the **default
+  branch**. A record that is not on `main` is not visible to the emailer, and
+  `analytics/vault-sessions/.sent/` bears it out: markers run through `2026-11-25` with **no
+  `2026-11-28`**. **The record cannot be mailed until it is merged, and nobody learns it needs
+  merging because it was not mailed.** Neither half is a bug on its own.
+- **Measured cost over those three days.** `main` told every seat that **D37** was *"NEW, and it is
+  losing data"* — a characterisation the 2026-11-28 sitting had already **withdrawn as
+  unmeasured**. `agents/obsidian-archivist.md` said *"Fifteen rules"* against an enumeration of
+  **sixteen**. **Rule 17** did not exist on `main` at all. And PR #365 decayed from
+  `mergeable_state: clean` to **`dirty`**.
+- **Why no guard sees it.** `scripts/check_currency.py` reads anchors on `main`; a record that
+  never reached `main` has no anchor to be stale. The orphan sweep in this seat's own session is
+  the **only** instrument that detects this, which means detection is on a three-day cadence and
+  depends on the next sitting being able to land its own work.
+- **Reproduced, not inferred.** The 2026-12-01 sitting attempted the same pinned REST merge for
+  #365 and was refused identically, three days later. It did not route around the denial; it
+  merged `origin/vault/archivist-2026-11-28` into its own branch so that one landing serves both.
+- **Next** — Emory's, and it is one decision: a permitted merge route for record paths from this
+  session class. Failing that, the cheap half is the systems designer's — have `vault-log.yml`
+  also notice records on open `vault/archivist-*` pull requests, so a stranded sitting still
+  announces itself. **Until one of the two exists, this seat's reliability is capped by a
+  permission check it cannot pass.**
+
+
+### D37 · `fetch-relay` has no retry on its result push, so it throws away a run whenever it loses a push race — nine times in 244 runs, twice on 2026-11-28 *(new 2026-11-25; re-measured and re-characterised 2026-11-28; owner: systems-designer / Emory for the fix, archivist for the routing gap)*
+
+> [!important] **Updated 2026-11-28, and the update corrects this seat's own framing as well as its numbers.**
+> **Three things changed, all measured today and none inferred.**
+>
+> **1. The counts.** Across the workflow's whole history: **244 runs — 234 success, 9 failure, 1 cancelled.** Two new failures, both on 2026-11-28: run **`46140988958`** (11:40:30Z) and run **`46142260211`** (11:57:02Z). The figures below (234/226/7) were correct on 2026-11-25 and are left as the dated reading.
+>
+> **2. “All failures are on `main`” is falsified.** Run **`46140988958`** failed on **`council/2026-11-28`** — the first non-`main` failure in the workflow's existence. Its refusal names a branch ref: `cannot lock ref 'refs/heads/council/2026-11-28': is at `5130797946…` but expected `9493d6e3…``, the branch having advanced from the council's own part-6 commit to its part-7 commit in the 27 seconds the step was open. So the race is **not** specific to `main` or to `daily-update.yml`'s marker: **any** concurrent push to the ref the relay is pushing to will do it, including the council's own commits to its own branch.
+>
+> **3. The data-loss claim is withdrawn — it was never measured.** Neither of today's failures cost the project any research content, and **nor did run 234 on 2026-11-25**:
+>   - Run **`46140988958`** built `cf3afb1`, creating `analytics/fetch-results/2026-11-28-zzz-falsifier.json` (**54 insertions**). That commit is unreachable — and the identical 54-line payload landed on `main` **three minutes later** as **`3fa4d09f`** (11:44:26Z, run `46141250768`), which `git merge-base --is-ancestor` confirms is an ancestor of `main`. Recovered by the next run, not by the workflow's own logic.
+>   - Run **`46142260211`** logged `fetch-relay: 2026-11-28-zzz-falsifier.json -> ok; 2/2 completed` and committed **2 insertions, 2 deletions** — a **post-merge re-fire** of a batch whose result file at HEAD already reads `"requested": 2, "completed": 2`. The two lines were its own `fetched_at` and `environment`.
+>   - **Run 234, re-tested:** its log reads `fetch-relay: 2026-11-25-daily.json -> ok; 3/5 completed`, and `analytics/fetch-results/2026-11-25-daily.json` at HEAD — from the successful run `45603239549` — records `"requested": 5, "completed": 3`. **The same three rows.** `cb54546`'s *5 insertions, 5 deletions* were its `fetched_at` and `environment` too.
+>
+> **What the defect actually costs, stated without inflation:** a wasted runner, a failed job in the Actions log, and the *risk* — realised today on the council branch and undone only by luck of timing — that a genuinely new batch is the one discarded. **The fix is still a retry loop and it is still worth doing**; what is no longer claimed is that the channel has destroyed research. Adopted as **rule 17** in [[obsidian-archivist]].
 
 - **What it is.** `.github/workflows/fetch-relay.yml:59-60` is one
   `git pull --rebase --autostash origin "${GITHUB_REF_NAME}"` followed by one
@@ -2250,6 +2338,12 @@ still the only open PR in the repository before this session's own.
 > `agents/obsidian-archivist.md`.
 
 ### D20 — `main`'s test suite has been red since 2026-09-14, across five merges and three daily sittings, and no seat has recorded it *(new 2026-09-16; owner: systems-designer / site-experience — `tests/` is outside this seat's paths)*
+
+- **MEASURED 2026-11-28 — day seventy-five, and this is the first sitting to reproduce it locally on BOTH sides of the comparison, which is what the 2026-11-19 reading could not do (*“Not reproduced locally this session”*).** The failure arrived as a CI event on this seat's own PR **#365**, so it was adjudicated rather than merely noted.
+  - **The full streak, counted rather than recalled.** `pipeline-guards` on `main`: **278 runs in its history — 49 success, 229 failure**, and the **last success is `529e32d0`, 2026-09-14T12:17:56Z**. **170 consecutive failures since.** That is the same date as `09f62c19`, the newest authored-source commit anywhere in the repository, so **the suite went red the day source last changed and has never been green since**.
+  - **Today's drift, four pinned constants now stale.** `tests/test_site_claims.py::test_archive_status_measures_the_committed_archive` computes `runs: 26` against pinned **16**, `screened: 680` against **492**, and `matches: 2` against **0**; `::test_the_two_denominators_really_do_differ` at `:305` computes **21** digests carrying `per_source` against pinned **11**. On 2026-11-19 the same assertions read 23 and 18; on 2026-11-01, 22 and 17. **The drift is one digest per day, exactly as the thread predicts.** Suite result unchanged in shape: **2 failed, 821 passed, 5 xfailed**.
+  - **Reproduced locally, and on the base, which settles whose failure it is.** `python3 -m pip install pytest jinja2 pyyaml` then `python3 -m pytest` on the two node ids: **2 failed** at this seat's own branch head, and **2 failed, identically**, in a clean `git worktree` detached at `origin/main` (`389c8a2`). **So the failure is red on the base and is not PR #365's** — that PR's diff is markdown records only and touches nothing either test reads. Said once on #365 and not fixed, because `tests/` is outside this seat's merge scope.
+  - **Still not this seat's to fix, and still owned elsewhere.** Four constants in one test file. **ACTION remains systems-designer / site-experience / Emory.** The cost is no longer only a red dot: **`main`'s suite has been red for 75 days, so no seat and no CI check can now tell a real regression from this one** — any new breakage lands inside an already-red signal.
 
 - **MEASURED 2026-10-25 — day forty-one, and for the first time from an actual run rather than
   from CI's red dot.** Three sessions recorded that `pytest` was absent from both interpreters

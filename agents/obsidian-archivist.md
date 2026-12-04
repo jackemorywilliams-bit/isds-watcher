@@ -142,8 +142,19 @@ by using it"*.
    > 2. **Poll until `.head.sha` equals your sha AND `.mergeable` is `true`.** Straight after a
    >    push, `mergeable` is a **stale pre-push value** and the merge returns
    >    **405 `Pull Request is not mergeable`**. Here 405 means *not yet computed*, not *forbidden*.
-   > 3. **`mergeable_state: unstable` is fine** — checks still running, not blocked. Waiting for
-   >    `clean` loses the race in condition 4.
+   > 3. **`mergeable_state: unstable` does not block the merge — but it does NOT mean "checks are
+   >    still running", and the first version of this step said it did.**
+   >    **CORRECTED the same sitting, 2026-12-04, after the PR had already merged.** `unstable`
+   >    covers a **failed** non-required check just as much as a pending one, and on PR #373 the
+   >    `suite` check had **already failed** on both heads when this seat merged on the strength of
+   >    that word. **So: when the state is `unstable`, read the check runs before merging** —
+   >    `gh api repos/<owner>/<repo>/commits/<sha>/check-runs` — and establish whether a red check
+   >    is this branch's. The merge is still permitted; the *unexamined* merge is the defect.
+   >    Waiting for `clean` loses the race in condition 4, so read the checks instead of waiting.
+   >    On 2026-12-04 the red was **D20**, red on `main` since 2026-09-14 and red on PRs **#371**
+   >    and **#372** before this seat opened anything, so it was not this branch's — but **that was
+   >    established after the merge, which is the wrong order**, and rule 1 is exactly about not
+   >    letting a status word stand in for the thing it summarises.
    > 4. **You are racing `reanchor.yml`,** which fires on every push to an open PR and re-stamps
    >    `STATE_OF_THE_ANSWER.md` — **outside the authorised record set** — within seconds. So:
    >    restore that file to `origin/main`, commit, push, then poll on condition 2 and merge pinned

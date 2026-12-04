@@ -181,7 +181,15 @@ able to say about that thread.
   digest. Restored with `git checkout -- docs/` in the same command that ran the guard.
 - **D34** — quiet. Nothing missed since 2026-11-16; the question of whether 11-10, 11-13 and
   11-16 fired is still unanswerable from inside a session.
-- **D36** — **the worst state this thread has ever been in: FIVE stranded branches, and the
+- **D36** — **HALF RETIRED 2026-12-04, and the other half still needs Emory.** The *"this seat
+  cannot land its own record"* half is **closed**: a working, pinned REST merge route was found and
+  used (PR #373 merged as `26501aaf`), and it is written into step 2 of the merge procedure in
+  [[obsidian-archivist]]. That is the half that created the closed loop, because a landed record
+  gets emailed. **Still open:** five already-stranded branches, three of them the council's, all
+  `dirty` (**#365, #367, #368, #369, #370**); and `reanchor.py`'s missing scope filter, which makes
+  every sitting race a bot to stay inside its own merge scope. Original 2026-12-04 measurement
+  follows unedited.
+- **D36 (as first measured today)** — **FIVE stranded branches, and the
   channel that reports stranding is itself stranded.** Measured 2026-12-04 — see the dated block
   appended to the D36 section below. `scripts/reanchor.py` unchanged since `a8bccbbc`
   (2026-08-27, **99** days), still no scope filter (`:106` iterates all of

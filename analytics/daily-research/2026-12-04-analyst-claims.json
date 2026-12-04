@@ -7,8 +7,8 @@
    "source_authority": "unknown",
    "claim_type": "procedural",
    "assertion_status": "candidate",
-   "supporting_quote": "The search didn't turn up any page about \"ARB/20/21.\" None of the 18 results mention that exact identifier.",
-   "supporting_locator": "WebSearch result set, 2026-12-04, search 3 of this sitting; no page opened at any host; in-tree carrier count for cases/9929 is 6 by grep -rlF at working tree 979d1b4a, 11:30Z"
+   "supporting_quote": null,
+   "supporting_locator": "WebSearch result set, 2026-12-04, search 2 of this sitting; a null has no carrying span, so supporting_quote is null rather than the search layer's self-report (amended on 1204-C4); the evidence is my own enumeration of all 18 returned result blocks, 0 of which carry ARB/20/21, AHG, Iraq or italaw.com/cases/9929 in title or URL - hosts: arb.org.uk (2), itu.int (2), ars.usda.gov, ted.europa.eu (2), arbiters.fide.com, executiveboard.wfp.org, icao.int, italaw.com (2, both other matters), arbv.vic.gov.au, thenationalnews.com, arbitration.org, kslegislature.gov, gre.ac.uk, democracy.rushcliffe.gov.uk; no page opened at any host; in-tree carrier count for cases/9929 is 6 by grep -rlF at working tree 979d1b4a, 11:30Z"
   },
   {
    "claim_text": "A WebSearch firing on 2026-12-04 of the bare quoted document title \"Award on the Respondent's Application Under ICSID Rule 41(5)\" returned exactly one result attesting ICSID Case No. ARB/20/21 - the italaw case landing page at italaw.com/cases/9929, under the result title \"AHG Industry GmbH & Co. KG v. Republic of Iraq, ICSID Case No. ARB/20/21\" - and zero document-level locators in that matter, including not returning italaw170761_Award-on-the-Respondent-s-Application-Under-ICSID-Rule-41-5_2022-09-30.html, the in-matter document whose exact title the query was.",
@@ -41,14 +41,24 @@
    "supporting_locator": "the URL's own path segment at URL level, WebSearch 2026-12-04 search 5; companion locator italaw170838_Government-of-Canada-Statement-of-Defence_2022-06-09.html in the same return"
   },
   {
-   "claim_text": "No accessible source located in this sitting names, at title level, an objection in ICSID Case No. UNCT/20/6 that NAFTA does not reach seismic data made public before the treaty's entry into force; the proposition exists only in search-engine synthesis over two documents whose bodies were not opened, and UNCT/20/6's attested ring-3 inventory therefore remains at two carriers.",
-   "source_url": "https://github.com/jackemorywilliams/isds-watcher/blob/main/STATE_OF_THE_ANSWER.md",
+   "claim_text": "No accessible source located in this sitting names, at title level, an objection in ICSID Case No. UNCT/20/6 that NAFTA does not reach seismic data made public before the treaty's entry into force; the proposition exists only in search-engine synthesis over two documents whose bodies were not opened.",
+   "source_url": "https://github.com/jackemorywilliams/isds-watcher/blob/main/analytics/daily-research/2026-12-03-analyst-memo.md",
    "access_status": "full",
    "source_authority": "primary",
    "claim_type": "procedural",
    "assertion_status": "candidate",
-   "supporting_quote": "UNCT/20/6's attested ring-3 inventory stands at TWO carriers, not three",
-   "supporting_locator": "STATE_OF_THE_ANSWER.md, COUNCIL UPDATE - 2026-12-03 header block, read at working tree 979d1b4a, 11:30Z; two WebSearch firings this sitting (searches 4 and 5) produced no title-level carrier for the objection; screened on main's checkout only, no unmerged branch screened because git was forbidden this sitting"
+   "supporting_quote": "It has zero title-level carriers and exists only in engine synthesis.",
+   "supporting_locator": "analytics/daily-research/2026-12-03-analyst-memo.md section 3; two WebSearch firings this sitting (searches 4 and 5) produced no title-level carrier for the objection; screened on main's checkout only, no unmerged branch screened because git was forbidden this sitting. The clause asserting that UNCT/20/6's attested ring-3 inventory remains at two carriers is WITHDRAWN on 1204-C2 and replaced by the claim below."
+  },
+  {
+   "claim_text": "Derived from committed artefacts rather than from the previous sitting's prose, ICSID Case No. UNCT/20/6's attested ring-3 inventory is at least four carriers: the NAFTA Article 1121 waiver objection maintained throughout; ICSID's own chronology recording that the Tribunal held a hearing on jurisdiction and the merits in Calgary from 3 to 13 March 2025; the register designation 'Counter-Memorial on Jurisdiction, Merits and Damages'; and the register designation 'Rebuttal Memorial on Jurisdiction, Merits, and Damages'. Only the first names a doctrine, and it is undecided; the italaw182556 filename counted as a carrier on 2026-12-03 is a lower-tier duplicate of the fourth, which is an inference whose failure would make the inventory five rather than three.",
+   "source_url": "https://github.com/jackemorywilliams/isds-watcher/blob/main/analytics/fetch-results/2026-10-19-daily.json",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "March 3, 2025 - March 13, 2025 The Tribunal holds a hearing on jurisdiction and the merits in person in Calgary and by video conference.",
+   "supporting_locator": "analytics/fetch-results/2026-10-19-daily.json records[4].excerpt, url case-detail?CaseNo=UNCT%2F20%2F6, status 200, find 'Procedural Order No. 11' matched true; carriers 3 and 4 at STATE_OF_THE_ANSWER.md:1866 with analytics/insights.jsonl:69 and at analytics/fetch-results/2026-08-19-daily.json records[6].excerpt status 200; carrier 1 at analytics/daily-research/2026-06-23.md:47; Oxford-comma distinction at analytics/daily-research/2026-08-18.md:308; re-observation of carrier 3 at analytics/fetch-results/2026-12-04-daily.json:88; derived in session at 11:41Z, HEAD having moved 979d1b4a to 1ceb965c"
   },
   {
    "claim_text": "analytics/daily-research/2026-08-26.md:474 already recorded, from this project's own search return, the transnational-dispute-management.com listings for UNCT/20/6's Statement of Defence (key=32219), Claimant's Memorial (key=33133) and Notice of Arbitration (key=27380), labelled by document type and screened at 0 of 4 novelty; ogel.org and transnational-dispute-management.com serve the same legal-and-regulatory-detail.asp?key= integers, which this project has cited on both hosts since analytics/daily-research/2026-08-27.md:412.",

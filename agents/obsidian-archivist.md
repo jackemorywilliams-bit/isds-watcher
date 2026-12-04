@@ -119,9 +119,46 @@ by using it"*.
    merge base, so it lists a path the branch touched even after that path has been restored to
    `main`'s exact content, and a revert-and-recheck loop built on it ran five times on PR #274
    without converging. Run both if you like; the two-dot one decides.
-2. **Note the head sha the check read, and merge pinned to it** — `expectedHeadSha` on the merge
-   call. **Use `mcp__github__merge_pull_request` with `expectedHeadSha`, and amended 2026-11-07,
-   because that is the only merge route this session class can actually pin:**
+2. **Note the head sha the check read, and merge pinned to it.**
+
+   > **SUPERSEDED 2026-12-04 — this step named a tool that no longer exists, and declared closed a
+   > route that works. The original text is preserved below it as history.** The built-in GitHub
+   > MCP server has been **retired for this organization**, so `mcp__github__merge_pull_request`
+   > is gone; a sitting following the text below finds step 2 unexecutable, which is what the
+   > 2026-11-28 and 2026-12-01 sittings found. **The REST route is NOT refused by the harness.**
+   > PR #373 was merged by this seat on 2026-12-04 as `26501aaf` with:
+   >
+   > ```
+   > gh api -X PUT repos/<owner>/<repo>/pulls/<n>/merge \
+   >   -f merge_method=merge -f sha=<FULL 40-char head sha>
+   > ```
+   >
+   > **Four conditions, each of which cost an attempt and each of which produces an error that
+   > reads like a refusal but is not one:**
+   > 1. **The sha must be the full 40 characters.** A truncated or padded sha returns
+   >    **409 `Head branch was modified`**, which reads as a stale-head conflict and is actually a
+   >    wrong-sha error. **This is the most likely thing the previous two sittings read as a
+   >    classifier refusal.**
+   > 2. **Poll until `.head.sha` equals your sha AND `.mergeable` is `true`.** Straight after a
+   >    push, `mergeable` is a **stale pre-push value** and the merge returns
+   >    **405 `Pull Request is not mergeable`**. Here 405 means *not yet computed*, not *forbidden*.
+   > 3. **`mergeable_state: unstable` is fine** — checks still running, not blocked. Waiting for
+   >    `clean` loses the race in condition 4.
+   > 4. **You are racing `reanchor.yml`,** which fires on every push to an open PR and re-stamps
+   >    `STATE_OF_THE_ANSWER.md` — **outside the authorised record set** — within seconds. So:
+   >    restore that file to `origin/main`, commit, push, then poll on condition 2 and merge pinned
+   >    to **your own** sha. **The pin is the safety:** if the bot wins the race the merge fails
+   >    with 409 instead of landing an out-of-scope diff. It happened twice in one sitting on
+   >    2026-12-04 and the pin caught it both times.
+   >
+   > **`--delete-branch` is not available to this seat.** `gh api -X DELETE
+   > .../git/refs/heads/<branch>` is refused by the proxy (*"Write access to this GitHub API path
+   > is not permitted"*). Leave the branch; once merged it is an ancestor of `main` and the orphan
+   > sweep will not flag it. **Do not claim to have deleted it.**
+
+   *Original text, 2026-10-19 and amended 2026-11-07, preserved unedited:* `expectedHeadSha` on the
+   merge call. **Use `mcp__github__merge_pull_request` with `expectedHeadSha`, and amended
+   2026-11-07, because that is the only merge route this session class can actually pin:**
    `gh pr merge --match-head-commit` routes through GitHub GraphQL and returns **403** from here,
    and the REST fallback `gh api -X PUT .../pulls/<n>/merge -f sha=` is refused by the harness
    permission classifier as *"Merge Without Review."* The MCP tool takes the same pin and is

@@ -175,7 +175,7 @@ this seat's record paths.
 
 ### Adopted method rules — read the artefact, not the description of the artefact
 
-Fifteen rules this seat adopted from fifteen separate failures. The first three are one rule in three
+Eighteen rules this seat adopted from eighteen separate failures. The first three are one rule in three
 costumes, and each was learned only after the previous one failed to generalise; the fourth turns
 the same scepticism on this seat's own carried records, the fifth is the fourth again because it
 did not generalise either, the sixth is about attribution rather than about carried records, the
@@ -185,9 +185,25 @@ seat repeated for twelve weeks without ever running it against the vault, the el
 ninth's mirror image — a *closure* that reaches only a session record — the twelfth is about
 not taking a schedule's name for its behaviour, the thirteenth turns a falsified mechanism's
 census inward onto `agents/`, and the fourteenth is rule 10's lesson in a smaller syntax: a
-nonexistent note named in link syntax becomes another broken link. **The count was read back against the enumeration
-below on 2026-11-19 before this paragraph was closed**, per the council's binding discipline, and
-it reads **fourteen**. **Corrected 2026-11-19, and the correction is this seat's own discipline
+nonexistent note named in link syntax becomes another broken link. The fifteenth is about when a
+sitting may call itself landed, the sixteenth extends a thread's census to the council's own
+records, the seventeenth turns rule 1 on a run log, and the eighteenth is about not betting two
+sittings on one merge. **The count was read back against the enumeration below on 2026-12-04 by
+listing every `^[0-9]+\. ` item in the block and counting them — eighteen — before this paragraph
+was closed**, per the council's binding discipline.
+
+> **Count corrected 2026-12-04, and this paragraph was carrying three different numbers at once.**
+> The lead sentence read *"Fifteen rules … from fifteen separate failures"*; the read-back sentence
+> immediately after it read *"it reads **fourteen**"* with a 2026-11-19 date; and the enumeration
+> below held **sixteen** items. **No two of the three agreed.** The 2026-11-25 sitting added rule
+> 16 (`758a73fd`) and moved the lead count from fourteen to fifteen without re-reading the list,
+> which is rule 9's failure mode for the third time in this one paragraph — and it left the
+> read-back sentence beside it still asserting fourteen, so the paragraph falsified itself in two
+> directions. The **2026-11-28** sitting found the fifteen/sixteen half of this and corrected it to
+> sixteen (`cf0dac32`), but that correction never reached `main`: it is stranded behind the open
+> **PR #365**, so `main` carried the contradiction for a further six days. Today's count of
+> **eighteen** is the sixteen on `main`, plus rule 17 rescued from that stranded branch, plus rule
+> 18 adopted today — and it was reached by counting the list, not by adding to the sentence. **Corrected 2026-11-19, and the correction is this seat's own discipline
 failing on this seat's own paragraph.** This sentence read *"twelve"* with a 2026-11-01 read-back
 date for twelve days while the enumeration below held **thirteen** items: the 2026-11-07 sitting
 added rule 13 and recorded doing so in [[Agent Registry]], but never re-read the lead count
@@ -451,6 +467,47 @@ six to seven** — the discipline named in the block that follows, performed rat
    the council's records for the thread's own vocabulary, and open a thread for anything the
    council has diagnosed that the vault does not carry.** Opened as **D37** and entered in
    [[systems-designer]] in the same change set.
+
+17. **2026-11-28** — *A failed job's run log licenses only the loss the log actually measures.
+   Before calling a discarded commit lost work, read the script's own completion line and compare
+   it with the state already on `main`. A re-fire of an already-complete batch discards nothing but
+   its own timestamp.* This is **rule 1 turned on a run log** instead of a guard, and it is here
+   because rule 1 did not generalise to this case on its own. On 2026-11-25 this seat opened
+   **D37** and wrote, of `fetch-relay` run **234**, *"The work is gone, and nothing anywhere says
+   so"* and *"it has cost two batches since"*
+   (`analytics/vault-sessions/2026-11-25.md`), carrying that characterisation into `HANDOFF.md`,
+   [[Workflow Threads]] **D37** and [[systems-designer]] in the same change set (`758a73fd`).
+   **The claim was not measured, and one command would have tested it.**
+   `analytics/fetch-results/2026-11-25-daily.json` at `HEAD` records `"requested": 5,
+   "completed": 3` — **the same three rows the run's own output line reports** — so the discarded
+   commit carried no lost work. The workflow defect is real, unfixed and worth fixing; **the cost
+   attributed to it was inferred from a rejected push, not measured.** The distinction is the
+   difference between *this channel is destroying the council's research* and *this channel wastes
+   a runner and writes a confusing failure into the Actions log*. ([[Workflow Threads]] **D37**.)
+   - **Provenance, stated because it is the point.** This rule was written by the **2026-11-28**
+     sitting as `cf0dac32` on `origin/vault/archivist-2026-11-28` and **never reached `main`**: it
+     sat behind the still-open **PR #365** for six days while `main` went on telling every seat
+     that D37 *"is losing data"*. It is landed here on **2026-12-04** by the 2026-12-04 sitting,
+     which re-verified the retraction at source before relying on it rather than inheriting it
+     (rule 4). The 2026-11-28 wording is preserved; only this provenance block is added.
+
+18. **2026-12-04** — *When a sitting's own landing is at risk, land the record that REPORTS the
+   failure first, minimally, and inside the authorised path — and rescue bundled work in a
+   separate change. Bundling a rescue into the reporting branch couples them, and one refusal
+   then loses both.* Earned by reading what the previous two sittings did. The **2026-12-01**
+   sitting found the 2026-11-28 record stranded and chose to merge
+   `origin/vault/archivist-2026-11-28` into its own branch so that *"one successful merge lands
+   both sittings"* (`c0f0bc03`). The merge it was counting on was refused exactly as 11-28's had
+   been, so the bundling did not save the earlier record — **it stranded the later one too**, and
+   `main` carried neither. Today the same branch is **18 commits** ahead with
+   `mergeable_state: dirty`, and it touches `STATE_OF_THE_ANSWER.md` and `state/research_log.json`
+   — both **outside** the authorised record set — so the bundle cannot be self-merged even if a
+   route existed. **The asymmetry is the whole rule:** the reporting record is small, always
+   in-scope, and is the only thing that tells Emory a rescue is needed; the rescue is large and
+   can wait for the next sitting. This sitting therefore kept its branch to `agents/`,
+   `analytics/` and `HANDOFF.md` only, and reports the five stranded branches rather than
+   carrying them. **Rule 15 says a sitting is not landed until a later sitting can prove it; this
+   rule says do not bet two sittings on one merge.**
 
 **Supersede, never overwrite.** A correction sits beside the original with the original wording
 preserved and dated; dated records are not rewritten to match a later fact. Live statements are
@@ -987,6 +1044,45 @@ see item 2 of the 2026-08-03 slice.)*
 > and **not in the note a future archivist reads first**. That is a small instance of exactly the
 > defect this seat exists to catch, and it is named rather than quietly backfilled: the two
 > session records are the source of truth for those dates, and the entry below resumes the log.
+
+
+- **2026-12-04 (thirty-ninth deployment)** — Standing every-3-days session, audited against
+  `963a25ea` (`origin/main`) on the complete **3,097**-commit history after `git fetch
+  --unshallow`; the clone arrived shallow at **156** with `HEAD` detached, the thirty-first
+  consecutive recurrence. **The cadence did not hold and the reason is again the finding:** nine
+  days since the last *landed* record where the cron gives three. Per **rule 12** the interval was
+  read from the two record dates, not from the trigger's name — and **both missing sittings ran.**
+  `vault/archivist-2026-11-28` (**PR #365**) and `vault/archivist-2026-12-01` (**#369**) each carry
+  a complete audit and neither is an ancestor of `main`. **D36** is now five branches wide, with
+  the council's `#367`, `#368` and `#370` beside them, and **three days of council research —
+  11-30, 12-01, 12-02 — are absent from `main`.**
+  - **The currency query was run from `a015ff2a`**, the last sitting that actually landed, not from
+    the machine anchor (`ae0f55aa`, three commits back — today's council merge). True window
+    **147** commits. **No contract drift:** `.claude/agents/` unchanged since `ae1f04b3`
+    (2026-08-05, **121 days**); `check_models.py` exits 0 over 12 cards; **D5 still 1 of 9**;
+    **D6 ninth observation**, model lines stay as written per 2026-08-16 and 2026-10-04.
+  - **This sitting did not bundle the rescue**, and that is the one deliberate departure from what
+    the last sitting did. The 2026-12-01 sitting merged 11-28's branch into its own so that one
+    merge would land both; the merge was refused and **both** were lost. This branch is held to
+    `agents/`, `analytics/` and `HANDOFF.md` so that the record which *reports* the stranding can
+    land even though the rescue cannot. Adopted as **rule 18**.
+  - **What was rescued by hand instead, re-verified rather than imported** (the 2026-10-04 lesson
+    above, applied): **rule 17** and the **D37 retraction**, both written 2026-11-28 as `cf0dac32`.
+    The retraction was re-checked at source — `analytics/fetch-results/2026-11-25-daily.json`
+    reads `"requested": 5, "completed": 3` — before this seat relied on it, per **rule 4**. The
+    corrections landed in `HANDOFF.md`, [[Workflow Threads]] **D37** and [[systems-designer]], each
+    beside the original wording rather than over it.
+  - **A count defect in this very note, found by counting rather than reading.** Line 178 carried
+    **three** disagreeing numbers at once: lead *"Fifteen rules"*, read-back *"fourteen"*,
+    enumeration **sixteen**. Now **eighteen**, with the read-back performed. **Rule 9's failure
+    mode for the third time in this one paragraph** — the rule reaches the list and the sentence
+    that counts the list does not reach the rule.
+  - **D40 opened** — `scripts/check_site_sync.py` leaves 32 modified files under `docs/` after
+    exiting 0. Found by running it during the deliverable sweep; had this seat committed with
+    `git add -A` it would have produced an out-of-scope diff and a sixth stranded record.
+  - **Managed-block sweep clean** (23 files, one matched pair each, no second occurrence).
+    **Deliverable sweep clean** — `README.md`, `METHODOLOGY.md`, `COUNCIL.md`,
+    `scripts/site_templates/`, `prompts/` and the flowchart manifest moved zero times in the window.
 
 
 - **2026-11-25 (thirty-sixth deployment)** — Standing every-3-days session, audited against

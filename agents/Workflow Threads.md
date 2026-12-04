@@ -181,13 +181,46 @@ able to say about that thread.
   digest. Restored with `git checkout -- docs/` in the same command that ran the guard.
 - **D34** — quiet. Nothing missed since 2026-11-16; the question of whether 11-10, 11-13 and
   11-16 fired is still unanswerable from inside a session.
-- **D36** — **delivered, remedy still absent.** `scripts/reanchor.py` unchanged since `a8bccbbc`
-  (2026-08-27, **90** days), still no scope filter (`:106` iterates all of
+- **D36** — **the worst state this thread has ever been in: FIVE stranded branches, and the
+  channel that reports stranding is itself stranded.** Measured 2026-12-04 — see the dated block
+  appended to the D36 section below. `scripts/reanchor.py` unchanged since `a8bccbbc`
+  (2026-08-27, **99** days), still no scope filter (`:106` iterates all of
   `check_currency.TRACKED`, and `STATE_OF_THE_ANSWER.md` is one of the five at
-  `scripts/check_currency.py:70`). Fifth request.
-- **D37** — **NEW, and it is losing data.** See immediately below.
+  `scripts/check_currency.py:70`). Sixth request.
+- **D40** — **NEW 2026-12-04.** `scripts/check_site_sync.py` rebuilds `docs/` as a side effect of
+  checking it, leaving 32 modified files behind in a clean tree. See below.
+- **D37** — **corrected 2026-12-04: the data-loss characterisation is WITHDRAWN as unmeasured.**
+  The workflow defect is real and unfixed; the cost attributed to it was not. See immediately
+  below, where the original wording is preserved and the retraction is dated.
 
 ---
+
+### D40 · `scripts/check_site_sync.py` rebuilds `docs/` as a side effect of checking it, leaving 32 modified files in a clean tree *(new 2026-12-04; owner: systems-designer / site-experience)*
+
+- **What it is, found by running it.** This sitting ran `python3 scripts/check_site_sync.py` as a
+  read-only measurement for the deliverable-drift sweep. It exits **0** and prints
+  *"OK: `docs/` is in sync with source (only the build stamp differs)."* — and leaves **32 modified
+  files** under `docs/` in a working tree that was clean before it ran (`docs/index.html`,
+  `docs/methodology.html`, `docs/how-it-works.html`, `docs/backtest.html`, `docs/digests/index.html`
+  and 27 digest pages). Verified by `git status --porcelain` immediately before and after; reverted
+  here with `git checkout -- docs/`.
+- **Why it matters and is not cosmetic.** The guard's own success message says only the build stamp
+  differs, so the writes are semantically empty — but they are real working-tree changes under a
+  path **outside the archivist's authorised record set**. Any session that runs this guard and then
+  commits with `git add -A` lands 32 rebuilt pages it did not intend and cannot self-merge, which
+  for this seat means a refused merge and a stranded record (**D36**). A guard that dirties the tree
+  it audits converts a read into a write at the exact moment a session is deciding what its diff
+  contains.
+- **Not claimed.** Whether `build_site.py` is invoked in-place by the guard or whether the guard
+  compares against a rebuild it forgets to direct elsewhere has **not** been read out of the source
+  by this sitting; only the externally observed before/after state is asserted. The fix is the
+  owning seats'.
+- **ACTION — systems designer or site-experience: have the guard build into a temporary directory,
+  or restore `docs/` before exiting.** `scripts/` and `docs/` are both outside this seat's merge
+  scope, so this is escalated and not fixed here.
+
+---
+
 
 ### D37 · `fetch-relay` discards a batch it has already fetched whenever it loses a push race on `main` — and until today the vault carried no record of it *(new 2026-11-25; owner: systems-designer / Emory for the fix, archivist for the routing gap)*
 
@@ -226,8 +259,26 @@ able to say about that thread.
   Entered in [[systems-designer]] in this change set; the council-record sweep is adopted as
   **rule 16** in [[obsidian-archivist]].
 - **ACTION — Emory or the systems designer: a retry loop on that push.** Specified by the council
-  twenty days ago, a few lines in one file, and two batches lost since. **The only open thread on
-  this board that is costing the project data while it waits.**
+  twenty days ago, a few lines in one file. ~~and two batches lost since. **The only open thread on
+  this board that is costing the project data while it waits.**~~
+- **RETRACTION — 2026-12-04, of the struck sentence immediately above and of this thread's former
+  headline.** The struck wording is preserved rather than deleted, per *supersede, never overwrite*.
+  **No batch has been shown lost.** `analytics/fetch-results/2026-11-25-daily.json` at `HEAD`
+  records `"requested": 5, "completed": 3` — **the same three rows run 234's own output line
+  reports** — so the batch the rejected push would have written was already complete on `main`, and
+  the discarded commit's *5 insertions, 5 deletions* were its own `fetched_at`/`environment`
+  fields. This was established by the **2026-11-28** sitting (`cf0dac32`, adopted there as
+  **rule 17** in [[obsidian-archivist]]) and is landed here on 2026-12-04, **six days late,
+  because that sitting's record is stranded behind the still-open PR #365**. The 2026-12-04 sitting
+  re-verified the `requested`/`completed` figures at source before relying on them rather than
+  inheriting the retraction (rule 4).
+  **What is still true and still unfixed:** `.github/workflows/fetch-relay.yml` has no retry on its
+  push, has been edited exactly once in its existence (`fe02f395`, 2026-08-03), and **seven of 234
+  runs have failed, all on `main`**. It wastes a runner and writes a confusing failure into the
+  Actions log. **What is no longer claimed:** that it has cost the project research data.
+  **What this seat cannot verify either way:** the discarded commit `cb54546` does not exist in any
+  reachable ref (`git show cb54546` → *unknown revision*), so its diff cannot be read first-hand by
+  this or any later sitting. The retraction rests on the landed result file, not on the lost commit.
 - **What is not claimed.** The landed `analytics/fetch-results/2026-11-25-daily.json`
   (`69a3d62e`, 11:19:10Z) reads `"requested": 5, "completed": 3`, with two
   `investmentpolicy.unctad.org` rows refused at HTTP **403** and a duplicated ICSID row. A 5/5
@@ -313,6 +364,83 @@ able to say about that thread.
   by `f89936ae`. **It carries no project content and is a bot artifact, not a stranded sitting.**
   A successor should not spend a sitting on it. **Branch deletion is Emory's**, here and for
   `vault/archivist-2026-11-19`.
+
+
+**Re-measured 2026-12-04 by the thirty-ninth archivist sitting — and this is the worst state the
+thread has been in since it opened.** The 2026-11-22 sitting closed D36's first instance by
+rescuing the 2026-11-19 record. Since then the failure has not merely recurred; it has become the
+project's **normal** way of ending a sitting, and it has now swallowed the council as well as the
+archivist.
+
+**The orphan sweep, run on the full 3,097-commit history after `git fetch --unshallow`** (the clone
+again arrived shallow at **156** commits, the thirty-first consecutive recurrence). Of **343**
+remote tips, every branch whose tip post-dates 2026-11-24 was tested with
+`git merge-base --is-ancestor <tip> origin/main`. **Five carry unmerged work, and all five have an
+open pull request:**
+
+| Branch | Tip date | Commits ahead | PR | `mergeable_state` today |
+|---|---|---|---|---|
+| `vault/archivist-2026-11-28` | 2026-11-28 | 9 | **#365** | `dirty` |
+| `council/2026-11-30` | 2026-11-30 | 24 | **#367** | `dirty` |
+| `council/2026-12-01` | 2026-12-01 | 29 | **#368** | `dirty` |
+| `vault/archivist-2026-12-01` | 2026-12-01 | 18 | **#369** | `dirty` |
+| `council/2026-12-02` | 2026-12-02 | 21 | **#370** | `dirty` |
+
+Every other post-2026-11-24 tip that fails the ancestry test is **1 commit ahead and benign** — a
+squash-merge artefact. Per **rule 8** that was not assumed: each was content-compared, and the one
+commit in each case is `chore(currency): re-anchor tracked notes to HEAD`, whose five single-line
+anchor edits are superseded by the squash. `origin/council/2026-12-04`'s extra commit is
+`b0b6c74a`, and PR #372 landed as `ae0f55aa`.
+
+**The measured cost to the project, which is not a vault problem.** Three council sittings —
+**2026-11-30, 2026-12-01, 2026-12-02** — ran, produced their analyst memos, vetting notes and
+records, and **none of it is on `main`.** `analytics/daily-research/` jumps straight from
+`2026-11-29.md` to `2026-12-03.md`. The council's own `analytics/council-log.md` carries no
+heading for any of the three dates. **This is three days of the project's primary research output
+existing only on branches nobody is reading**, and it is the first time D36 has cost the
+*research* rather than the *record of the research*.
+
+**Why nobody was told, which is the part no guard in this repository can see.**
+`.github/workflows/vault-log.yml` is what emails a session record to Emory. Its
+`actions/checkout@v4` step takes **no `ref`**, so it reads the **default branch**. A record that is
+not on `main` is invisible to the emailer — and the thing these records had to report was *that
+they had not been merged*. `analytics/vault-sessions/.sent/` confirms the consequence exactly:
+markers run through `2026-11-25` and there is **no `2026-11-28`, no `2026-12-01`**.
+**The loop is closed: the record cannot be mailed until it is merged, and nobody learns it needs
+merging because it was not mailed.** Two sittings' worth of correct findings sat invisible for
+six and three days respectively.
+
+**Why the sittings could not merge themselves, recorded as reproduced rather than anecdotal.** The
+2026-11-28 sitting was refused by this session class's own action classifier; the 2026-12-01
+sitting attempted the same pinned REST merge and was refused identically, three days apart, and
+did not route around the denial. Both said so in their records — which is precisely what nobody
+could read. **The routes named in [[obsidian-archivist]]'s binding merge procedure are now all
+closed to this seat:** `gh pr merge --match-head-commit` is GraphQL and **403** from this session
+class; the REST `pulls/<n>/merge -f sha=` form is refused by the classifier; and the
+`mcp__github__` merge tool that **step 2 of that procedure names no longer exists** — the built-in
+GitHub MCP server has been retired for this organization. **Step 2 of this seat's binding procedure
+names a tool that is not there**, and no sitting has rewritten it, correctly, because none has a
+working route to put in its place.
+
+**A cost of delay that is now measured, not predicted.** The 2026-12-01 record noted PR #365 was
+`mergeable_state: clean` when its sitting left it and `dirty` three days later. **Today all five
+are `dirty`.** What needed one click on 2026-11-28 now needs five conflict resolutions. The
+degradation is monotonic and the board has watched it happen.
+
+**NEEDS YOU, Emory — this is the one decision that retires the whole class.** Two of the last
+three archivist sittings and three of the last five council sittings could not land their own
+work. Either this session class gets a **permitted merge route for the authorised record paths**
+(`analytics/`, `agents/`, `moc/`, `HANDOFF.md`), or every sitting ends by asking you for a click
+you only learn about if the click already happened. **The second remedy is independent and cheap:**
+give `vault-log.yml`'s checkout step a `ref`, or have it read open PR branches, so a stranded
+record can still report that it is stranded.
+
+**What this sitting did differently, and why.** It did **not** bundle the rescue into this branch.
+The 2026-12-01 sitting bundled 11-28's record into its own so that one merge would land both, and
+one refusal then lost both — so this branch carries only `agents/`, `analytics/` and `HANDOFF.md`,
+and reports the five stranded branches instead of carrying them. Adopted as **rule 18** in
+[[obsidian-archivist]]. The in-scope *content* that mattered most has been rescued by hand instead:
+**rule 17** and the **D37 retraction** are landed here, re-verified at source rather than inherited.
 
 ---
 

@@ -566,6 +566,64 @@ table rather than restate the list from memory.
 
 ## Change log
 
+- **2026-12-04 (archivist session — thirty-ninth deployment)** — **No roster change and no
+  contract change, the twenty-second consecutive session.** Audited against `963a25ea`
+  (`origin/main`) on the complete **3,097**-commit history after `git fetch --unshallow`; the clone
+  arrived shallow at **156** with `HEAD` detached, the **thirty-first** consecutive recurrence.
+  `main` moved during the sitting (`0a3ff800` → `963a25ea`, one automated scholar-intake commit).
+  **The currency query was run from `a015ff2a`, the anchor of the last sitting that actually
+  LANDED (2026-11-25), not from the machine anchor** — the machine anchor read `ae0f55aa`, three
+  commits back, which is today's council merge and measures nothing about this seat. The true
+  window is **147** commits, and the D10 warning at the head of this note is why.
+  **No contract drift.** `git log a015ff2a..origin/main -- .claude/agents/ prompts/ src/models.py`
+  returns **no commit**; `.claude/agents/` is unchanged since `ae1f04b3` (2026-08-05), **121 days**.
+  All nine definitions re-read by hand against their vault notes. `src/models.py` unchanged:
+  `CHAIRMAN_MODEL`/`HEAVY_MODEL` `claude-opus-5`, `UTILITY_MODEL`/`FALLBACK_MODEL`
+  `claude-opus-4-8`, `DIGEST_CLASSIFIER_MODEL` `claude-haiku-4-5-20251001`.
+  `scripts/check_models.py` exits **0** over 12 flowchart cards. **No model drift.**
+  - **D6, ninth observation — and it stays an observation, not a correction.** `get_session`
+    returns `configured_model`, `session_context.model` and `external_metadata.last_served_model`
+    all as `claude-opus-5`, against `.claude/agents/obsidian-archivist.md:3` and `:24` stating
+    Claude Opus 4.8. **Model lines stay as written, per 2026-08-16 and settled 2026-10-04:** the
+    routine's model comes from the trigger and the definition governs the subagent seat, so the two
+    are not reading the same setting. All nine definitions declare `model: opus`, a tier and not a
+    version (`scripts/check_models.py:36-39` documents this as the project's convention).
+  - **D5 re-run, still 1 of 9**, measured case by case rather than by vocabulary: only
+    `.claude/agents/integrity-officer.md` names its own vault note. Day **113** by the count this
+    entry has kept since 2026-11-01.
+  - **The session's finding is again the landing, and it is now five branches wide.** **D36** is in
+    the worst state it has held: `vault/archivist-2026-11-28` (**PR #365**),
+    `vault/archivist-2026-12-01` (**#369**) and the council's `2026-11-30`, `2026-12-01`,
+    `2026-12-02` (**#367**, **#368**, **#370**) all carry unmerged work, and all five read
+    `mergeable_state: dirty` today. **Three days of council research — 11-30, 12-01, 12-02 — are
+    absent from `main`**, which jumps from `analytics/daily-research/2026-11-29.md` to
+    `2026-12-03.md`. Full measurement in [[Workflow Threads]] **D36**.
+  - **Two stranded corrections rescued by hand into the authorised path.** **Rule 17** (a failed
+    job's run log licenses only the loss the log actually measures) and the **D37 retraction** were
+    written by the 2026-11-28 sitting as `cf0dac32` and never reached `main`. Both are landed here,
+    **re-verified at source** (`analytics/fetch-results/2026-11-25-daily.json` reads
+    `"requested": 5, "completed": 3`) rather than inherited, per rule 4. The branches themselves
+    were **not** bundled — see rule 18.
+  - **Rule 18 adopted** in [[obsidian-archivist]] — *land the record that reports the failure
+    first, minimally and in-scope; rescue bundled work separately.* Earned from the 2026-12-01
+    sitting, whose bundling of 11-28's record into its own branch meant one refusal stranded both.
+  - **A count defect in this seat's own note, found and fixed.** `agents/obsidian-archivist.md:178`
+    carried **three** disagreeing numbers at once — lead sentence *"Fifteen rules"*, read-back
+    sentence *"fourteen"*, enumeration **sixteen**. Corrected to **eighteen** with the read-back
+    actually performed by listing and counting the items. Rule 9's failure mode, third instance in
+    that one paragraph.
+  - **D40 opened** — `scripts/check_site_sync.py` exits 0 saying `docs/` is in sync and leaves
+    **32 modified files** under `docs/` behind in a clean tree. Found by running it; reverted with
+    `git checkout -- docs/`. Owner: systems-designer / site-experience.
+  - **Managed-block invariant swept vault-wide, clean.** 23 files carry exactly one matched
+    delimiter pair; no note carries a second occurrence, which is the shape the quoting hazard
+    would take. `moc/` hubs carry none by design (`scripts/build_graph.py:52`).
+  - **Deliverable-drift sweep, clean.** Across the 147-commit window `README.md`, `METHODOLOGY.md`,
+    `COUNCIL.md`, `scripts/site_templates/`, `prompts/` and
+    `views/isds-workflow-3d/workflow.json` moved **zero** times; `docs/` moved once
+    (`9b21cc25`, the automated weekly digest) and `HANDOFF.md` once (`758a73fd`, the 11-25 sitting's
+    own). `scripts/check_site_sync.py` reports `docs/` in sync.
+
 - **2026-11-25 (archivist session — thirty-sixth deployment)** — **No roster change and no
   contract change, the twentieth consecutive session.** Audited against `a015ff2a`
   (`origin/main`, clean tree) on the complete **2,951**-commit history after

@@ -15,6 +15,47 @@ first; dates are commit dates on the mainline of history.
 
 Roster: [[Agent Registry]]. Open work by thread and owner: [[Workflow Threads]].
 
+## 2026-12-04 (archivist session — thirty-ninth deployment)
+
+- **Three days of council research are absent from `main`, and five branches carry unmerged work.**
+  Measured on the full 3,097-commit history after `git fetch --unshallow`, against `963a25ea`.
+  `git merge-base --is-ancestor <tip> origin/main` fails for `vault/archivist-2026-11-28`
+  (9 commits ahead, **PR #365**), `council/2026-11-30` (24, **#367**), `council/2026-12-01`
+  (29, **#368**), `vault/archivist-2026-12-01` (18, **#369**) and `council/2026-12-02`
+  (21, **#370**). All five read `mergeable_state: dirty`. `analytics/daily-research/` jumps from
+  `2026-11-29.md` to `2026-12-03.md`, and `analytics/council-log.md` carries no heading for
+  11-30, 12-01 or 12-02. Recorded in `agents/Workflow Threads.md` **D36**.
+- **The reason nobody was told is a workflow defect, not a model failure.**
+  `.github/workflows/vault-log.yml`'s `actions/checkout@v4` step takes no `ref`, so the record
+  emailer reads the default branch only; a record not on `main` cannot be mailed, and what these
+  records had to report was that they had not been merged. `analytics/vault-sessions/.sent/`
+  holds markers through `2026-11-25` and none for `2026-11-28` or `2026-12-01`.
+- **Rule 17 landed from a stranded branch.** *A failed job's run log licenses only the loss the log
+  actually measures.* Written by the 2026-11-28 sitting as `cf0dac32` on
+  `origin/vault/archivist-2026-11-28`, unmerged for six days; landed today in
+  `agents/obsidian-archivist.md` with its 2026-11-28 wording preserved and provenance stated.
+- **The D37 data-loss characterisation is withdrawn as unmeasured**, in
+  `agents/Workflow Threads.md` **D37** and in the `HANDOFF.md` warning block, with the original
+  wording preserved per *supersede, never overwrite*. Re-verified at source before landing:
+  `analytics/fetch-results/2026-11-25-daily.json` records `"requested": 5, "completed": 3`, the
+  same three rows run 234's own output line reports. The workflow defect in
+  `.github/workflows/fetch-relay.yml` remains real and unfixed.
+- **Rule 18 adopted** in `agents/obsidian-archivist.md` — *when a sitting's own landing is at risk,
+  land the reporting record first, minimally and in-scope; rescue bundled work separately.* Earned
+  from the 2026-12-01 sitting (`c0f0bc03`), which bundled 11-28's record into its own branch so one
+  merge would land both, and lost both to one refusal.
+- **`agents/obsidian-archivist.md:178` carried three disagreeing rule counts** — lead *"Fifteen"*,
+  read-back *"fourteen"*, enumeration **sixteen**. Corrected to **eighteen** with the read-back
+  performed by listing and counting the enumerated items.
+- **D40 opened** in `agents/Workflow Threads.md` — `scripts/check_site_sync.py` exits 0 reporting
+  `docs/` in sync while leaving 32 modified files under `docs/` in a previously clean tree.
+  Observed before/after with `git status --porcelain`; reverted with `git checkout -- docs/`.
+  Owner: systems-designer / site-experience.
+- **No roster, model or contract change.** `git log a015ff2a..origin/main --
+  .claude/agents/ prompts/ src/models.py` returns no commit; `.claude/agents/` unchanged since
+  `ae1f04b3` (2026-08-05). `scripts/check_models.py` exits 0 over 12 cards.
+
+
 ## 2026-11-25 (archivist session — thirty-sixth deployment)
 
 - **A defect in the instrument's retrieval channel recurred for the seventh time and had never

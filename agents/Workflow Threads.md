@@ -5,7 +5,7 @@ hub: Council
 ---
 # Workflow Threads
 
-**Currency anchor.** *Audited against `bd189376`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
+**Currency anchor.** *Audited against `39de46e6`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
 
 Every open thread in the project as **one linear chain**: what it is → where it stands →
 where that is recorded → who owns the next action. One thread, one chain, no branching. If
@@ -2387,6 +2387,28 @@ still the only open PR in the repository before this session's own.
 
 ### D20 — `main`'s test suite has been red since 2026-09-14, across five merges and three daily sittings, and no seat has recorded it *(new 2026-09-16; owner: systems-designer / site-experience — `tests/` is outside this seat's paths)*
 
+- **RE-MEASURED 2026-12-04 — day eighty-one, from CI's own job log on this sitting's own PR.**
+  Unchanged in nature, drifted further in magnitude, and **still exactly two tests**. Job
+  `145149659795` on `ec40ceda` (PR #373) reports **`2 failed, 821 passed, 5 xfailed`** — the same
+  shape as the 2026-10-25 reading under the same CI command. The two are still this thread's stale
+  pinned constants, both in `tests/test_site_claims.py`:
+  - `test_archive_status_measures_the_committed_archive` — computed `{runs: 27, screened: 701,
+    matches: 2}` against pinned `{runs: 16, screened: 492, matches: 0}`. On 2026-10-25 the computed
+    side read `{21, 611, 1}`, so **every one of the three has drifted further from its pin**.
+  - `test_the_two_denominators_really_do_differ` — computed **22** against pinned **11**, up from
+    16 against 11 on 2026-10-25.
+  **The direction is unchanged: the code computes the current figure, the test pins an old one, and
+  the published site is right while the tests are wrong.** `tests/` is outside this seat's paths, so
+  this stays a measurement and an escalation.
+- **And it cost this sitting something, recorded against this seat rather than against the thread.**
+  This seat merged PR #373 while `suite` was red, on the strength of `mergeable_state: unstable`,
+  which it had just written into its own merge procedure as meaning *"checks still running"*. It
+  does not mean that — it covers a failed non-required check too. The red turned out to be **this
+  thread**, red on `main` since 2026-09-14 and red on PRs **#371** and **#372** before this sitting
+  opened anything, so the merge was not wrong; **the order was.** The procedure is corrected at
+  [[obsidian-archivist]] step 2 condition 3 to require reading the check runs before merging when
+  the state is `unstable`. **A long-open red thread is exactly what makes a new red invisible**,
+  which is the second-order cost of leaving D20 open for eighty-one days.
 - **MEASURED 2026-10-25 — day forty-one, and for the first time from an actual run rather than
   from CI's red dot.** Three sessions recorded that `pytest` was absent from both interpreters
   here. It installs: `python3.13 -m pip install pytest pyyaml feedparser`. The trap that stalled

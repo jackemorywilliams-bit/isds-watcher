@@ -1,0 +1,94 @@
+{
+ "candidate_claims": [
+  {
+   "claim_text": "A WebSearch firing on 2026-12-04 of the bare quoted string \"ARB/20/21\" returned no result attesting ICSID Case No. ARB/20/21 - no document-level locator, no index page, and not the matter's italaw case landing page at italaw.com/cases/9929 which this repository has held since 2026-11-25.",
+   "source_url": "https://italaw.com/cases/9929",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "The search didn't turn up any page about \"ARB/20/21.\" None of the 18 results mention that exact identifier.",
+   "supporting_locator": "WebSearch result set, 2026-12-04, search 3 of this sitting; no page opened at any host; in-tree carrier count for cases/9929 is 6 by grep -rlF at working tree 979d1b4a, 11:30Z"
+  },
+  {
+   "claim_text": "A WebSearch firing on 2026-12-04 of the bare quoted document title \"Award on the Respondent's Application Under ICSID Rule 41(5)\" returned exactly one result attesting ICSID Case No. ARB/20/21 - the italaw case landing page at italaw.com/cases/9929, under the result title \"AHG Industry GmbH & Co. KG v. Republic of Iraq, ICSID Case No. ARB/20/21\" - and zero document-level locators in that matter, including not returning italaw170761_Award-on-the-Respondent-s-Application-Under-ICSID-Rule-41-5_2022-09-30.html, the in-matter document whose exact title the query was.",
+   "source_url": "https://italaw.com/cases/9929",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "AHG Industry GmbH & Co. KG v. Republic of Iraq, ICSID Case No. ARB/20/21",
+   "supporting_locator": "WebSearch result-block title and URL, 2026-12-04, search 3 of this sitting; no body opened; scored against the metric pre-registered before firing (in-matter document-level locators, where in-matter requires the result's own title or URL path to attest the matter)"
+  },
+  {
+   "claim_text": "italaw carries, at URL-path level, an award titled 'Award on the Respondent's Application under Rule 41(5) of the ICSID Arbitration Rules' dated November 1 2019 in a matter captioned 'Almasryia for Operating & Maintaining Touristic', together with a companion 'Dissenting Opinion on the Respondent's Application under Rule 41(5) of the ICSID' of the same date; neither body was opened and no case number is attributed.",
+   "source_url": "https://www.italaw.com/sites/default/files/case-html-files/italaw11114-Almasryia-for-Operating-amp-Maintaining-Touristic-Award-on-the-Respondent-s-Application-under-Rule-41-5-of-the-ICSID-Arbitration-Rules-November-1-2019.html",
+   "access_status": "unavailable",
+   "source_authority": "primary",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": "italaw11114-Almasryia-for-Operating-amp-Maintaining-Touristic-Award-on-the-Respondent-s-Application-under-Rule-41-5-of-the-ICSID-Arbitration-Rules-November-1-2019.html",
+   "supporting_locator": "the URL's own path segment at URL level, WebSearch 2026-12-04 search 3; companion locator italaw11115-...-Dissenting-Opinion-...-November-1-2019.html in the same return; in-tree carriers for Almasryia, italaw11114 and italaw11115 are 0 each at working tree 979d1b4a, 11:30Z"
+  },
+  {
+   "claim_text": "A single WebSearch firing on 2026-12-04 of the query 'Einarsson Geophysical Service Canada NAFTA \"ratione temporis\" seismic data jurisdiction objection' returned, in one result set, both italaw document-level locators whose URL paths attest the Government of Canada's Statement of Defence dated 2022-06-09 and the claimants' Rebuttal Memorial on Jurisdiction, Merits and Damages dated 2024-05-31 in ICSID Case No. UNCT/20/6; neither body was opened and nothing is asserted about what either document argues.",
+   "source_url": "https://www.italaw.com/sites/default/files/case-html-files/italaw182556_Rebuttal-Memorial-on-Jurisdiction-Merits-and-Damages_2024-05-31.html",
+   "access_status": "unavailable",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "italaw182556_Rebuttal-Memorial-on-Jurisdiction-Merits-and-Damages_2024-05-31.html",
+   "supporting_locator": "the URL's own path segment at URL level, WebSearch 2026-12-04 search 5; companion locator italaw170838_Government-of-Canada-Statement-of-Defence_2022-06-09.html in the same return"
+  },
+  {
+   "claim_text": "No accessible source located in this sitting names, at title level, an objection in ICSID Case No. UNCT/20/6 that NAFTA does not reach seismic data made public before the treaty's entry into force; the proposition exists only in search-engine synthesis over two documents whose bodies were not opened, and UNCT/20/6's attested ring-3 inventory therefore remains at two carriers.",
+   "source_url": "https://github.com/jackemorywilliams/isds-watcher/blob/main/STATE_OF_THE_ANSWER.md",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "UNCT/20/6's attested ring-3 inventory stands at TWO carriers, not three",
+   "supporting_locator": "STATE_OF_THE_ANSWER.md, COUNCIL UPDATE - 2026-12-03 header block, read at working tree 979d1b4a, 11:30Z; two WebSearch firings this sitting (searches 4 and 5) produced no title-level carrier for the objection; screened on main's checkout only, no unmerged branch screened because git was forbidden this sitting"
+  },
+  {
+   "claim_text": "analytics/daily-research/2026-08-26.md:474 already recorded, from this project's own search return, the transnational-dispute-management.com listings for UNCT/20/6's Statement of Defence (key=32219), Claimant's Memorial (key=33133) and Notice of Arbitration (key=27380), labelled by document type and screened at 0 of 4 novelty; ogel.org and transnational-dispute-management.com serve the same legal-and-regulatory-detail.asp?key= integers, which this project has cited on both hosts since analytics/daily-research/2026-08-27.md:412.",
+   "source_url": "https://github.com/jackemorywilliams/isds-watcher/blob/main/analytics/daily-research/2026-08-26.md",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "Also returned: [OGEL](https://www.ogel.org/legal-and-regulatory-detail.asp?key=27380) and TDM Journal listings ([Statement of Defence](https://www.transnational-dispute-management.com/legal-and-regulatory-detail.asp?key=32219), [Claimant's Memorial](https://www.transnational-dispute-management.com/legal-and-regulatory-detail.asp?key=33133), [Notice of Arbitration](https://www.transnational-dispute-management.com/legal-and-regulatory-detail.asp?key=27380))",
+   "supporting_locator": "analytics/daily-research/2026-08-26.md:474, read at working tree 979d1b4a, 11:30Z; host-spelling census by grep -rhoE over *.md/*.json/*.jsonl: key=33133 and key=27380 held in both host forms, key=32219 held only in the TDM form before today's return"
+  },
+  {
+   "claim_text": "A WebSearch result on 2026-12-04 returned https://www.ogel.org/legal-and-regulatory-detail.asp?key=32219 under the title \"Theodore D. Einarsson and others v Canada ICSID Case No. UNCT/20/6 - NAFTA - Statement of Defence - 9 June 2022\", a second-host title-level carrier of a document this repository already held under the transnational-dispute-management.com spelling of the same key, corroborating at a different host the date in italaw170838_Government-of-Canada-Statement-of-Defence_2022-06-09.html; no body was opened.",
+   "source_url": "https://www.ogel.org/legal-and-regulatory-detail.asp?key=32219",
+   "access_status": "paywalled",
+   "source_authority": "official_secondary",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": "Theodore D. Einarsson and others v Canada ICSID Case No. UNCT/20/6 - NAFTA - Statement of Defence - 9 June 2022",
+   "supporting_locator": "WebSearch result title, 2026-12-04, searches 4 and 5 of this sitting; title level only"
+  },
+  {
+   "claim_text": "Two italaw document-level locators in ICSID Case No. UNCT/20/6 returned on 2026-12-04 are new to this repository at string level - italaw182562_Witness-Statement-of-Allan-Feir_2023-10-09.html and italaw182413_Procedural-Order-No-10_2024-07-08.html - while the witness name and the Procedural Order No. 10 designation were each already held; no body of either was opened.",
+   "source_url": "https://www.italaw.com/sites/default/files/case-html-files/italaw182562_Witness-Statement-of-Allan-Feir_2023-10-09.html",
+   "access_status": "unavailable",
+   "source_authority": "primary",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": "italaw182562_Witness-Statement-of-Allan-Feir_2023-10-09.html",
+   "supporting_locator": "the URL's own path segment at URL level, WebSearch 2026-12-04 search 5; in-tree carriers at working tree 979d1b4a 11:30Z: italaw182562 0, italaw182413 0, 'Allan Feir' 12 files including STATE_OF_THE_ANSWER.md, 'Procedural-Order-No-10' 2 files"
+  },
+  {
+   "claim_text": "A monitored-author WebSearch check on Anthea Roberts fired on 2026-12-04 before any topical query surfaced no new EJIL:Talk! post attributable to her; the only Roberts-attributable item in the return is the carried UNCITRAL ISDS-reform work, and the ejiltalk.org author page was not opened, so this is a search-level negative and not a statement about the site.",
+   "source_url": "https://www.ejiltalk.org/author/aroberts/",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": null,
+   "supporting_locator": "WebSearch result set, 2026-12-04, search 1 of this sitting; query 'Anthea Roberts EJIL:Talk! author aroberts December 2026 post'; no page opened at ejiltalk.org"
+  }
+ ]
+}

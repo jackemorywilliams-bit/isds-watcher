@@ -110,6 +110,22 @@ than here: `aggregate` and `send-digest` (`workflow_dispatch` only), `claims-con
 > `fatal: Not a valid object name`). It lost to `e126f5fb`, *"chore: daily-update sent marker"*,
 > pushed at 12:04:57 +0000; run **210** lost to the same commit class on 2026-11-11.
 >
+> **CORRECTED 2026-12-04 — the mechanism is real; the data loss was never measured, and the
+> wording above overstates it.** The original wording is left standing per *supersede, never
+> overwrite*. Two clauses above are falsified by the landed file: the batch from run 234 was **not**
+> left with *"no entry in `analytics/fetch-results/`"*, and this is **not** demonstrably a
+> *"data-losing"* mode. `analytics/fetch-results/2026-11-25-daily.json` at `HEAD` records
+> `"requested": 5, "completed": 3` — **the same three rows run 234's own output line reports** — so
+> the rejected push would have written a batch that was already complete on `main`, and the
+> discarded commit's *5 insertions, 5 deletions* were its own `fetched_at`/`environment` fields.
+> **What remains true:** no retry on the push, one edit in the file's whole existence
+> (`fe02f395`, 2026-08-03), seven failures in 234 runs, all on `main`. It wastes a runner and
+> writes a confusing failure into the Actions log. **What is withdrawn:** that it has cost the
+> project research data. **What cannot be checked either way:** commit `cb54546` exists in no
+> reachable ref, so its diff cannot be read first-hand. Established by the 2026-11-28 sitting
+> (`cf0dac32`, stranded behind the open **PR #365** for six days) and re-verified at source and
+> landed by the 2026-12-04 sitting. Thread **D37**; **rule 17** in `agents/obsidian-archivist.md`.
+>
 > **Practical consequence for whoever reads this file:** if a daily relay batch is ever missing
 > from `analytics/fetch-results/`, **the first hypothesis is a lost push race, not a fetch
 > failure** — the council's own adopted diagnostic rule

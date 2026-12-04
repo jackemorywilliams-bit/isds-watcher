@@ -118,6 +118,36 @@ stands — no mandate is invented here.
 
 ## Change log
 
+- **2026-12-04** — **CORRECTION to the 2026-11-25 entry below, which overstated the cost of this
+  seat's `fetch-relay` defect.** That entry opens *"it cost the project a second batch of data
+  today"*. **That was inferred from a rejected push and never measured.** The original wording
+  stands below per *supersede, never overwrite*; this is the dated correction.
+  `analytics/fetch-results/2026-11-25-daily.json` at `HEAD` records `"requested": 5,
+  "completed": 3` — **the same three rows run 234's own output line reports** — so the batch the
+  rejected push would have written was already complete on `main`, and `cb54546`'s *5 insertions,
+  5 deletions* were its own `fetched_at`/`environment` fields: a post-merge re-fire of a complete
+  batch. **No batch has been shown lost in any of the seven failures.**
+  **What is unchanged and still this seat's to fix:** `.github/workflows/fetch-relay.yml:59-60`
+  still has no retry and no loop; the file has been edited exactly once in its existence
+  (`fe02f395`, 2026-08-03, now **123** days); seven of 234 runs have failed and all seven were on
+  `main`. The defect wastes a runner and writes a confusing failure into the Actions log, and a
+  retry loop is still the right fix — the case for it simply does not rest on data loss.
+  **What cannot be verified either way:** `cb54546` exists in no reachable ref, so its diff cannot
+  be read first-hand. Established by the 2026-11-28 archivist sitting (`cf0dac32`) and stranded
+  behind the open **PR #365** for six days; re-verified at source and landed 2026-12-04.
+  `agents/Workflow Threads.md` **D37**; **rule 17** in [[obsidian-archivist]].
+
+- **2026-12-04** — **New thread D40, this seat's domain.** `scripts/check_site_sync.py` exits **0**
+  printing *"OK: `docs/` is in sync with source (only the build stamp differs)"* and leaves **32
+  modified files** under `docs/` behind in a working tree that was clean before it ran. Observed
+  with `git status --porcelain` immediately before and after; reverted with `git checkout -- docs/`.
+  A guard that dirties the tree it audits converts a read into a write at the moment a session is
+  deciding what its diff contains — for the archivist seat that means an out-of-scope diff, a
+  refused merge and a stranded record (**D36**). Whether `build_site.py` is invoked in place or the
+  comparison forgets to redirect its build has **not** been read out of the source here; only the
+  observed before/after state is asserted. `agents/Workflow Threads.md` **D40**.
+
+
 - **2026-11-25** — **A defect in this seat's own domain had been diagnosed three times by the
   council and had never reached this note, and it cost the project a second batch of data today.**
   `.github/workflows/fetch-relay.yml:59-60` is one `git pull --rebase --autostash` followed by one

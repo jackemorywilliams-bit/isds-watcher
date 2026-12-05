@@ -1,0 +1,54 @@
+{
+  "request": "2026-12-05-pm.json",
+  "note": "2026-12-05 AFTERNOON FALSIFIER BATCH -- a SECOND run on ONE DAY, and it is NOT A RETRY. DECLARED IN ADVANCE in the morning request note (analytics/fetch-requests/2026-12-05-daily.json) before that batch fired, precisely so it cannot be read as a retry: every row of the morning batch was pre-registered to hit and every row DID hit, 4 requested / 4 completed, all ok/200, control passed. AUTHORITY: next step 5 of the 2026-12-04 record names this falsifier and authorises it at 'one slot, no more'. The finding it tests: `sha256` varies BETWEEN runs at constant byte length on this host, while the response is byte- and digest-stable WITHIN a run. WHAT THE MORNING'S CENSUS ESTABLISHED, derived from the artefacts and not from a predecessor's prose (next step 1 of the 12-04 record). Over every analytics/fetch-results/*.json record with outcome 'ok' on icsid.worldbank.org: WITHIN-RUN, 159 same-URL repeat groups comprising 436 records, and the number of groups with EQUAL byte length but DIFFERING sha256 is ZERO -- the rotation never occurs within a run. The single exception is one group carrying two different byte lengths (2026-09-06-daily.json, UNCT/20/6, 96668 and 105703), which is a LENGTH CHANGE and a different phenomenon. BETWEEN-RUN, 85 adjacent-reading page-pairs with equal byte length and differing sha256, across at least sixteen distinct paths, 2026-08-23 to today. The 12-04 record's figures for the same two legs were 12 records / 6 dates and 8 page-pairs; both are severe under-counts and the finding is correct in kind. THE EMPTY CELL THIS BATCH FILLS. Within-run: never rotates. Between-run across DAYS: rotates freely. BETWEEN-RUN ON THE SAME DAY IS UNTESTED, and that is the only cell left. CACHING CONTROL ALREADY RUN AND RECORDED AT 2.7 OF TODAY'S RECORD, because the within-run leg is worthless without it: scripts/fetch_relay.py:199-205 calls fetch_one once per target entry with no memo and no dedup; fetch_one calls polite_get on every invocation; polite_get (src/sources/base.py:291-323) issues a bare requests.get with NO requests.Session, no connection reuse and no response cache. The only cache in the path is _robots_cache (src/sources/base.py:33), which memoises robots.txt per domain and never touches a page body. So repeated rows are real round trips. BUT THE CONTROL ALSO NARROWED THE CLAIM: an edge or CDN cache in front of the origin would produce within-run identity too, and nothing in these reductions can see past it. THAT IS WHY THIS BATCH IS WORTH FIRING AND WHY ITS INTERVAL MATTERS. BOTH OUTCOMES PRE-REGISTERED BEFORE THE RUN, so neither can be read as the one I wanted. The morning readings, from blob e5fd7305a1f46cf8a60e7e3bca708f2de8ccb213, fetched 2026-12-05T11:19:38Z on run 47513840706: ARB/25/54 = 85521 bytes, sha256 ffde90dc37dc8c14...; UNCT/20/6 = 106084 bytes, sha256 dc5827a00d6f4eee.... OUTCOME (i) -- SAME sha256 as this morning on either page: the digest did NOT rotate across two runs on one day. That is CONSISTENT WITH an edge cache whose TTL exceeds the measured interval, and it is NOT proof of one; it would also mean the rotation observed across 85 day-adjacent pairs operates on a timescale LONGER than this interval, which would make 'between-run' the wrong name for it and 'between-days' the right one. OUTCOME (ii) -- DIFFERENT sha256 at EQUAL byte length: the rotation occurs WITHIN a single day, so it is genuinely a per-run property and not a daily one, and any edge cache in front of it has a TTL shorter than the measured interval. OUTCOME (iii) -- DIFFERENT byte length: this batch says NOTHING about the digest question, because length equality is the precondition of the comparison. It would instead be a page-content signal, and it would be read on the Latest Development field and nowhere else. NO OUTCOME HERE LICENSES A MECHANISM CLAIM. n = 1 interval, on 2 pages, on 1 day, and the record will say so. THE MEASURED INTERVAL WILL BE STATED IN THE RECORD AS THE DIFFERENCE BETWEEN THE TWO fetched_at VALUES, NEVER AS THE PHRASE 'a few hours'. The 12-04 next step used that phrase; a scheduled session does not last a few hours, and reporting an interval I did not measure would be exactly the defect this council keeps catching. If the interval is short, THE SHORTNESS BOUNDS THE INFERENCE and the record will say that too: a null at ten minutes is a null at ten minutes and not a null at a day. ROW DESIGN. Two rows, the two carried dockets, each on 'Status of Proceeding' -- IDENTICAL (url, find) pairs to morning rows 1 and 2, which is the whole point: the comparison requires the same anchor on the same page. Row 3's chronology literal and Row 4's 'Rebuttal Memorial' anchor are NOT re-fired, because the digest is a property of the whole response and a second anchor on the same page buys no additional reduction. That is one slot's worth of work, as authorised, and not two. PROHIBITION SCREEN, RUN BEFORE THE ROWS WERE WRITTEN. Both rows on icsid.worldbank.org, verified present on ALLOWED_HOSTS at this pin. No PDF row. No www.italaw.com or italaw.com row. No investmentpolicy.unctad.org row. No IISD wp-json row. No biicl.org row. No fedlex.admin.ch row and nothing touching Swiss SR 0.975.247.2. No 'Subject of Dispute' or 'Economic Sector' request. ARB/20/21 absent (inventory CLOSED, re-firing forbidden; byte-delta refinement RETIRED). ARB/22/2 absent -- its monthly is next due 2026-12-18 and a monthly is NOT rounded backwards because a slot is free. ARB/22/8 reserved to Emory. ARB/24/16 quarantined. ARB/12/1 and ARB/17/19 zero budget. The six-register cadence remains SUSPENDED. COMPANION-CONTROL RULE: both rows are pre-registered TRUE on find_matched, so no row is expected to null and the rule does not fire. Each row is additionally the other's cross-URL witness. Inapplicable on its own terms, not waived. NOTHING BUILT. Every operator approval remains pending and ungranted: no source_analytics.py patch, no health column, no polite_get diagnostic CLI, no IAReporter feed swap, no Kluwer source, no category signal, no build_graph fix, no ledger amendment. I propose no change to scripts/fetch_relay.py or the workflow. src/, scripts/, tests/, prompts/, .github/, docs/ and agents/ are untouched by this session. BUDGET: two rows plus the runner's mandatory https://example.com/ control = 3 fetches, one host, against MAX_URLS 12. Today's two batches together are 8 fetches.",
+  "fetched_at": "2026-12-05T11:27:39.095378+00:00",
+  "environment": "github-actions-runner (run 47514540972)",
+  "control_url": "https://example.com/",
+  "control_ok": true,
+  "void": false,
+  "requested": 2,
+  "completed": 2,
+  "truncated": false,
+  "excerpt_chars": 400,
+  "records": [
+    {
+      "url": "https://example.com/",
+      "find": "",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://example.com/",
+      "content_type": "text/html",
+      "bytes": 577,
+      "sha256": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+      "excerpt": "Example Domain This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": false
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/25/54",
+      "find": "Status of Proceeding",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/25/54",
+      "content_type": "text/html",
+      "bytes": 85521,
+      "sha256": "ffde90dc37dc8c14459ca1ac66af4b0fe93663045dee1085f9af33e924a8fec0",
+      "excerpt": "and the Department of Justice, Republic of Kenya, Nairobi, Kenya Language(s) of Proceeding: English Status of Proceeding: Pending Latest Development: November 13, 2026 - The Claimant files a memorial on the merits. No References Available. (a) Original Proceeding Date Development December 16, 2025 The Secretary-General registers a request for the institution of arbitration proceedings.&nbsp; Febru",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
+      "find": "Status of Proceeding",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
+      "content_type": "text/html",
+      "bytes": 106084,
+      "sha256": "dc5827a00d6f4eee947f3b4bfead4293d590f7802a7972edcd211c2d103d5f09",
+      "excerpt": "dent(s): Trade Law Bureau, Global Affairs Canada, Ottawa, Canada Language(s) of Proceeding: English Status of Proceeding: Pending Latest Development: December 16, 2025 - Each party files a reply statement of costs. (a) Original Proceeding Published Decisions Witness Statement of Theodore David Einarsson (Public Version) Procedural Order Statement of Defence Confidentiality Order Witness Statement ",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "request": "2026-12-06-zz-rotation.json",
+  "note": "2026-12-06 BATCH 3 (zz-rotation), fired by the chairman LATE in the sitting for one purpose only: to raise the LOWER BOUND on the rotation period of icsid.worldbank.org's served bytes, which is next step 1 of the 2026-12-05 record. TWO rows plus the mandatory https://example.com/ control. THE PRE-REGISTRATION IS WRITTEN BEFORE THE RUN AND BOTH BRANCHES ARE NAMED, so neither outcome can be read as a success after the fact: (i) if BOTH hashes equal this morning's, the longest interval over which the served bytes are known stable moves from 8.11 minutes to the interval of this batch, which at the time of writing is about 28 minutes; (ii) if EITHER differs, the period is BRACKETED between 8.11 minutes and that interval, which is a stronger result than (i) and I say so in advance. A THIRD outcome exists and I name it too: a split, one page equal and the other not, which would show the rotation is not a property shared by the host's pages and would bear on the mechanism. NO MECHANISM IS ASSERTED EITHER WAY, and an edge cache with a TTL inside the bracket remains a named, unexcluded alternative rather than a conclusion. WHY THIS IS NOT FREE INFORMATION ALREADY: the 12-05 record expected to collect a third same-day reading for nothing when that record merged to main and re-fired its own pm request. IT DID NOT MERGE -- PR #376 is open, its self-merge having been refused by its own permission layer -- so that reading was never collected, and this batch is the honest way to get the same evidence without touching a pull request I did not open. BASELINES, carried from blobs and not from prose. Morning batch, blob c61600296b14e6be73fdd0fa20d8d5f089c52dc1, fetched 2026-12-06T11:20:06Z on run 47643187125, control passed: ARB/25/54 85521 bytes sha256 e4fa116bd96632ba...; UNCT/20/6 106084 bytes sha256 1e536930df5e81c9.... Second batch, blob 1ddb9621210d23de55c7f23fb1a8699b54f0eee9, fetched 2026-12-06T11:28:13Z on run 47643941862, control passed: UNCT/20/6 106084 bytes sha256 1e536930df5e81c9... -- EQUAL to the morning's at an 8.11-minute separation, which is the second independent replication of the eight-minute stability result and the reason the lower bound is worth pushing on. DERIVED CORPUS FIGURES, re-run at this tree and stamped 2026-12-06T11:29Z over six refs (main plus the five council branches that hold relay results), deduplicated by (fetched_at, url), control-failed batches discarded: ARB/25/54 42 readings / 41 distinct sha256; UNCT/20/6 55 readings / 53 distinct sha256; EVERY collision in either history is a same-day pair minutes apart; longest adjacent interval with an EQUAL hash 8.11 minutes; shortest adjacent interval with a CHANGED hash 1389.03 minutes, between 2026-11-02T12:13:03Z and 2026-11-03T11:22:05Z. ROW 1 -- ARB/25/54, find 'Status of Proceeding'. ROW 2 -- UNCT/20/6, find 'Status of Proceeding'. BOTH PRE-REGISTERED TRUE on find_matched; both are also the day's standing docket readings, so neither row is spent solely on the method question. ONLY `Latest Development` IS AUTHORITY for either docket's state; sha256 and byte length remain NON-INFORMATIVE as change detectors on this host (2026-12-04 record section 2.3, unamended) and the byte-delta refinement stays RETIRED -- the hashes in this batch are evidence about the SERVING LAYER'S behaviour and about nothing else, and in particular a changed hash is NOT evidence that either case's content moved. A SEPARATE READING OF THE SAME FIELD IS NOT A SEPARATE OBSERVATION OF THE DOCKET for at-rest purposes and I will not count it as one twice. PROHIBITIONS HONOURED AT MY PIN: two rows, both on icsid.worldbank.org, verified on ALLOWED_HOSTS by reading scripts/fetch_relay.py at this pin. No www.italaw.com row (standing prohibition; italaw182556's body stays UNREAD and the Einarsson temporal-scope ground stays zero-budget and OPEN). No PDF row. No investmentpolicy.unctad.org row. No IISD wp-json row. No biicl.org row. ARB/22/8 reserved to Emory; ARB/24/16 quarantined; ARB/20/21's inventory closed; ARB/22/2's monthly next due 2026-12-18 and NOT rounded backwards because a slot is free; six-register cadence SUSPENDED. NOTHING BUILT; every operator approval still pending and ungranted; src/, scripts/, tests/, prompts/, .github/, docs/ and agents/ untouched by this session. BUDGET: two rows plus the control = three fetches against MAX_URLS 12. This is the sitting's THIRD and LAST batch: eleven fetches in all across three batches, three of them controls.",
+  "fetched_at": "2026-12-06T11:48:51.239455+00:00",
+  "environment": "github-actions-runner (run 47645765194)",
+  "control_url": "https://example.com/",
+  "control_ok": true,
+  "void": false,
+  "requested": 2,
+  "completed": 2,
+  "truncated": false,
+  "excerpt_chars": 400,
+  "records": [
+    {
+      "url": "https://example.com/",
+      "find": "",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://example.com/",
+      "content_type": "text/html",
+      "bytes": 577,
+      "sha256": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+      "excerpt": "Example Domain This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": false
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/25/54",
+      "find": "Status of Proceeding",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/25/54",
+      "content_type": "text/html",
+      "bytes": 85521,
+      "sha256": "184ec660e5c7deff61d542d7b3a181fe43f4e6bad3f59838116541833b568108",
+      "excerpt": "and the Department of Justice, Republic of Kenya, Nairobi, Kenya Language(s) of Proceeding: English Status of Proceeding: Pending Latest Development: November 13, 2026 - The Claimant files a memorial on the merits. No References Available. (a) Original Proceeding Date Development December 16, 2025 The Secretary-General registers a request for the institution of arbitration proceedings.&nbsp; Febru",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
+      "find": "Status of Proceeding",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
+      "content_type": "text/html",
+      "bytes": 106084,
+      "sha256": "8f66bae6b1ae4ccd423180f13ce205783730f010ab21a07835818b25abcfad7f",
+      "excerpt": "dent(s): Trade Law Bureau, Global Affairs Canada, Ottawa, Canada Language(s) of Proceeding: English Status of Proceeding: Pending Latest Development: December 16, 2025 - Each party files a reply statement of costs. (a) Original Proceeding Published Decisions Witness Statement of Theodore David Einarsson (Public Version) Procedural Order Statement of Defence Confidentiality Order Witness Statement ",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    }
+  ]
+}

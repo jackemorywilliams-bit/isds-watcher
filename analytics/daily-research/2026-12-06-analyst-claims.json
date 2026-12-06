@@ -1,0 +1,124 @@
+{
+ "candidate_claims": [
+  {
+   "claim_text": "At commit a4365762 this repository holds 61 distinct italaw document-tier locator strings, of which 14 are title-bearing; of those 14, five carry a designation of their own matter inside the locator string and nine do not, and none of the four title-bearing locators held for ICSID Case No. UNCT/20/6 carries that case number or the Einarsson caption.",
+   "source_url": "https://www.italaw.com/sites/default/files/case-html-files/italaw182556_Rebuttal-Memorial-on-Jurisdiction-Merits-and-Damages_2024-05-31.html",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "italaw182556_Rebuttal-Memorial-on-Jurisdiction-Merits-and-Damages_2024-05-31.html",
+   "supporting_locator": "Census run with python3 -I over the whole working tree at commit a4365762, 2026-12-06 11:22Z-11:23Z, on the patterns case-html-files/([A-Za-z0-9._%-]+), case-documents/([A-Za-z0-9._%-]+) and the bare form italaw[0-9]+_[A-Za-z0-9._-]+.html. The five self-attesting are italaw171182 (Hydro-v-Albania-I), italaw1827155 (Eurohold-and-Euroins-v-Romania), italaw11114 (Almasryia), italaw16261 (Rand-Investments-v-Serbia) and italaw1827237 (Fornan-v-Spain). The nine non-self-attesting include all four UNCT/20/6 locators: italaw182556, italaw170838, italaw182413, italaw182562. No body was opened at italaw.com, which is under standing relay prohibition in this project"
+  },
+  {
+   "claim_text": "This repository has held since 2026-08-17 and 2026-08-21 two web-search result blocks at italaw page-tier URLs (italaw.com/cases/documents/NNNNN) whose own result titles carry a document designation - 'RER-04 Expert Report of the Brattle Group | italaw' at /10912 and 'Hela Schwarz GmbH v. People's Republic of China, Procedural Order No. 1 | italaw' at /6663 - and the second also carries the case caption.",
+   "source_url": "https://www.italaw.com/cases/documents/6663",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "`Hela Schwarz GmbH v. People's Republic of China, Procedural Order No. 1 | italaw` — `https://www.italaw.com/cases/documents/6663`.",
+   "supporting_locator": "analytics/daily-research/2026-08-21.md:821 and analytics/daily-research/2026-08-17.md:430, read at working tree 30948313, 2026-12-06 11:34Z. Carrier counts at that pin: cases/documents/6663 2 files, cases/documents/10912 7 files. Neither page was opened by any seat and neither is opened by me; ICSID Case No. ARB/17/19 is zero-budget in this project by standing direction and nothing here is research into that matter. The matter membership of /10912 was expressly refused by this council's own ruling 0817-R10 at analytics/daily-research/2026-08-17.md:792"
+  },
+  {
+   "claim_text": "This repository holds exactly one assertion mapping an italaw page-tier id to a file-tier id - cases/documents/6663 to PDF italaw11394 - and the same tree contradicts that document's designation, calling it 'PO No. 3' at one locus and 'Procedural Order No. 1' at another; no seat has opened either document.",
+   "source_url": "https://www.italaw.com/cases/documents/6663",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "procedural",
+   "assertion_status": "lead",
+   "supporting_quote": "Sources: PO No. 3, <https://www.italaw.com/cases/documents/6663> (PDF italaw11394)",
+   "supporting_locator": "working/gap-bridge-2026-08-29.md:148, against analytics/daily-research/2026-08-21.md:821; both read at working tree 30948313, 2026-12-06 11:34Z. italaw11394.pdf returns 1 file in this tree. The mapping is recorded as ASSERTED AND CONTRADICTED, not as confirmed, and it carries its own GAP-UNRESOLVED slug"
+  },
+  {
+   "claim_text": "Every italaw case-index result block ever recorded in this repository - six, across cases/10055, cases/13154, cases/11988, cases/11573, cases/9929 and cases/8154 - carries the party caption and the ICSID case number in the block's own title.",
+   "source_url": "https://www.italaw.com/cases/9929",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "AHG Industry GmbH & Co. KG v. Republic of Iraq, ICSID Case No. ARB/20/21",
+   "supporting_locator": "Enumerated by hand from the seven distinct backticked result-block titles containing the literal '| italaw' in this tree at working tree 30948313, 2026-12-06 11:34Z, plus the ARB/20/21 block quoted verbatim at analytics/daily-research/2026-12-04-analyst-memo.md:35 and the UNCT/20/6 block recorded on branch origin/council/2026-12-05. Four of the seven are case-index blocks; two are page-tier blocks; one is a taxonomy page titled 'Investment Treaties | italaw'. No page was opened at any host"
+  },
+  {
+   "claim_text": "Applying a pre-firing eligibility test to every matter in this corpus for which this repository holds a title-bearing italaw document locator, five matters pass the hit-side gates (Hydro v. Albania ARB/15/28, Eurohold v. Romania ARB/24/18, Almasryia, Rand Investments v. Serbia, Fornan v. Spain), of which four carry titles that the 2026-12-05 sitting's form-book screen convicts and the fifth was fired on 2026-12-05; no matter available to this council is covered at all three document tiers.",
+   "source_url": "https://www.italaw.com/sites/default/files/case-html-files/italaw171182_Hydro-v-Albania-I_Decision-on-Application-to-Dismiss-the-Revision-Application-under-ICSID-Arbitration-Rule-4_2023-03-29.html",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "italaw171182_Hydro-v-Albania-I_Decision-on-Application-to-Dismiss-the-Revision-Application-under-ICSID-Arbitration-Rule-4_2023-03-29.html",
+   "supporting_locator": "Gates applied at working tree a4365762 (11:22Z-11:23Z) and cf884d8c (11:29Z-11:31Z), 2026-12-06. Gate C failures verified per matter: no italaw.com/cases/documents/NNNNN id is attested to UNCT/20/6 (10912 refused at 0817-R10), to ARB/20/21, to ARB/15/28, to ARB/24/18, to Almasryia, to Rand v. Serbia or to Fornan v. Spain. Gate D failures: the PDF-tier locators italaw1827069.pdf, italaw171339.pdf and 180343.pdf are unattributed, and analytics/daily-research/2026-08-16.md:587 says of the first that 'Its case, its date, its parties and every word of its body are unknown to me.' The only fully covered matter is ICSID Case No. ARB/17/19, which is zero-budget by standing direction and was refused at Gate 0. No body opened; no arm fired"
+  },
+  {
+   "claim_text": "The 2026-12-03 firing that generated this project's L352 observation fails the same in-result matter-attestation condition its own metric imposes: the returned locator italaw182556_Rebuttal-Memorial-on-Jurisdiction-Merits-and-Damages_2024-05-31.html carries no case number and no caption in its path, and its attribution to ICSID Case No. UNCT/20/6 rested on the query that produced it having been an Einarsson-family query - the inference this council refused at ruling 0817-R10 as 'ranking is not carriage'.",
+   "source_url": "https://www.italaw.com/sites/default/files/case-html-files/italaw182556_Rebuttal-Memorial-on-Jurisdiction-Merits-and-Damages_2024-05-31.html",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "interpretive",
+   "assertion_status": "candidate",
+   "supporting_quote": "Scored IN-MATTER only where the result's own title or URL path attests the matter",
+   "supporting_locator": "The metric is quoted from analytics/daily-research/2026-12-04-analyst-memo.md:25. The locator's provenance is at analytics/daily-research/2026-11-29-analyst-memo.md:25 and :62, whose own D mark reads 'not retrieved; body UNREAD'. The refused inference is at analytics/daily-research/2026-08-17.md:792. All read at working tree 30948313, 2026-12-06 11:30Z. A better, non-ranking route now exists and is in-tree rather than in-result: designation-and-date match against the matter's own register, attested today at analytics/fetch-results/2026-12-06-daily.json records[4].excerpt"
+  },
+  {
+   "claim_text": "Under a three-limb attestation standard - the carrier's own attested words must bear on jurisdiction or admissibility; a primary carrier is admitted at one host and a secondary carrier requires two or more independent hosts; each counted host must carry the proposition in its own words at a held pinpoint - ICSID Case No. UNCT/20/6's ring-3 inventory is FOUR carriers with ONE named doctrine, and the NAFTA Articles 1116(2)/1117(2) three-year limitations bar is EXCLUDED on the second limb rather than omitted.",
+   "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "interpretive",
+   "assertion_status": "candidate",
+   "supporting_quote": "Rebuttal Memorial on Jurisdiction, Merits, and Damages (May 31, 2024) English (Original)",
+   "supporting_locator": "analytics/fetch-results/2026-12-06-daily.json records[4].excerpt, status 200, bytes 106084, find '(Original) Rebuttal Memorial', fetched 2026-12-06T11:20:06Z, run 47643187125, control_ok true, void false. The four admitted carriers and their artefacts: the NAFTA Article 1121 waiver objection (secondary, two hosts, SPAN-ABSENT, analytics/daily-research/2026-06-23.md:47); ICSID's own chronology of the 3-13 March 2025 hearing on jurisdiction and the merits (primary, analytics/fetch-results/2026-10-19-daily.json records[4].excerpt); and the register designations Counter-Memorial on Jurisdiction, Merits and Damages (analytics/fetch-results/2026-12-04-daily.json records[5].excerpt) and Rebuttal Memorial on Jurisdiction, Merits, and Damages. Both doctrines remain UNDECIDED and no disposition is read from anything. The standard is PROPOSED, not adopted; nothing was built and no ledger entry was amended"
+  },
+  {
+   "claim_text": "The figure of four independent hosts for the NAFTA Article 1121 waiver-consistency objection in ICSID Case No. UNCT/20/6, derived by both seats on 2026-12-05 from analytics/insights.jsonl source arrays, is an aggregation across whole insight entries; at the level of the sentence that carries the ring-3 proposition the hosts are TWO - the UNCTAD Navigator case page and one Jus Mundi Procedural Order No. 10 document page - and this repository holds no quoted span from either host for the objection.",
+   "source_url": "https://jusmundi.com/en/document/decision/en-theodore-david-einarsson-harold-paul-einarsson-and-russell-john-einarsson-geophysical-service-incorporated-v-government-of-canada-procedural-order-no-10-monday-8th-july-2024",
+   "access_status": "unavailable",
+   "source_authority": "official_secondary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "The researcher did not verify the text of NAFTA Article 1121 directly; the waiver requirement characterisation is sourced to Jusmundi/UNCTAD and should be confirmed against the treaty text when the award issues.",
+   "supporting_locator": "analytics/daily-research/2026-06-23.md:103, with the ring-3 bullet and its sole href at :47; read at working tree 30948313, 2026-12-06 11:31Z-11:32Z. Screened at that pin: 1121 158 occurrences across 46 files; efilablog 3 files and 4328312 4 files, both occurring at 2026-06-23.md:43 which is the RING 1 bullet; geophysical-service 12 files, its occurrence on line 47 being a fragment of the jusmundi.com slug and not the www.international.gc.ca URL. No body was opened at jusmundi.com or investmentpolicy.unctad.org and nothing is asserted about what either says"
+  },
+  {
+   "claim_text": "The ICSID register for UNCT/20/6 attests a published document designated 'Canada's Rejoinder on the Merits' dated November 1, 2024, whose designation names the merits and not jurisdiction, so it is not a ring-3 carrier on a standard built on register designations.",
+   "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "Canada’s Rejoinder on the Merits (November 1, 2024) English (Original)",
+   "supporting_locator": "analytics/fetch-results/2026-12-06-pm.json records[1].excerpt, status 200, bytes 106084, find '(November 1, 2024)', fetched 2026-12-06T11:28:13Z, run 47643941862, control_ok true, void false. Row fired by the chairman, not by me; read as a landed file at working tree cf884d8c, 11:29Z. The engine synthesis refused on 2026-12-05 and again today asserted a 'Rejoinder Memorial of 1 November 2024'; the register's designation differs and the synthesis remains refused in full and adopted nowhere. No body opened; G16 bars any disposition reading"
+  },
+  {
+   "claim_text": "Re-run at commit 30948313 on 2026-12-06, the figure banked at STATE_OF_THE_ANSWER.md:1864 - that a git grep for the phrase '\"investment\" can reasonably include intellectual property rights' returns exactly one file - is false: it returns three, the two additional carriers being this council's own later records of the ruling that struck the quotation.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/STATE_OF_THE_ANSWER.md",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "returns **exactly one file: this one.**",
+   "supporting_locator": "STATE_OF_THE_ANSWER.md:1864, banked at commit f94ea71. Re-run: git grep -l -F '\"investment\" can reasonably include intellectual property rights' at commit 30948313, 2026-12-06 11:33:11Z, returns STATE_OF_THE_ANSWER.md, analytics/daily-research/2026-08-26.md and analytics/optimization-log.md. This is a second, directly observed instance of the 1205-C1 mechanism - a figure correct at its pin, falsified by this council's own later corrective edit to the file it measures - which 1205-C1 could only reach by inference because git was barred to that seat"
+  },
+  {
+   "claim_text": "Re-run at commit 30948313 on 2026-12-06, the figure banked at STATE_OF_THE_ANSWER.md:843 understates its own finding: the state file has no COUNCIL UPDATE block for 2026-10-07, 2026-10-11 or 2026-10-12, three dates for which this repository holds full daily records of 1836, 2471 and 2352 lines, and the banked sentence names only two of the three.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/STATE_OF_THE_ANSWER.md",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "returns 10-10, 10-09, 10-08, 10-06, 10-05 and **no 10-11 and no 10-12**",
+   "supporting_locator": "STATE_OF_THE_ANSWER.md:843. Re-run: grep -o 'COUNCIL UPDATE — 2026-10-[0-9][0-9]' STATE_OF_THE_ANSWER.md | sort -u at commit 30948313, 2026-12-06 11:33:11Z, returns 24 distinct dates spanning 2026-10-05 to 2026-10-31 with 10-07, 10-11 and 10-12 absent; wc -l on analytics/daily-research/2026-10-07.md, 2026-10-11.md and 2026-10-12.md gives 1836, 2471 and 2352. The blocks are NOT back-filled and must not be; the measured gap is reported as a gap"
+  },
+  {
+   "claim_text": "A monitored-author web-search check on Anthea Roberts, fired on 2026-12-06 before any other query and restricted to ejiltalk.org, surfaced no new post: the newest item in the ten returned blocks is 'UNCITRAL and ISDS Reform: Moving to the Delivery Phase', a title this repository already carries across 17 files, and the author page itself was not opened.",
+   "source_url": "https://www.ejiltalk.org/author/aroberts/",
+   "access_status": "unavailable",
+   "source_authority": "academic_secondary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": null,
+   "supporting_locator": "WebSearch result set, 2026-12-06, search 1 of 3 and the only one fired; query 'Anthea Roberts ISDS reform' with allowed_domains ejiltalk.org. A null has no carrying span, so supporting_quote is null. The evidence is my own enumeration of all ten returned blocks, every one a UNCITRAL ISDS-reform post or the author index page. Prior-art counts at working tree 30948313, 11:34:15Z: 'Moving to the Delivery Phase' 17 files, 'moving-to-the-delivery-phase' 10, 'Taylor St John' 3, 'plurilateral-investment-court' 1, 'agenda-widening' 1, 'Hastening slowly' 0 - the last being the only new title-level string, undated in the block and not dated by me. No body opened at ejiltalk.org, so this is a search-level negative and not a statement about the site. The engine's volunteered synthesis about UNCITRAL Working Group III's reform products, the advisory centre, and China's and South Africa's submissions is refused in full, adopted nowhere, and transcribed in the memo's reject list so a successor can detect reproduction"
+  }
+ ]
+}

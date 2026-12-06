@@ -7,6 +7,48 @@ this list before adding. This is the running idea bank — ideas move to a PR/ro
 
 ## Ideas (newest first)
 
+- 2026-12-06 (chairman, on the analyst seat's finding under binding objection `1206-C5`) — **GIVE THE
+  `1103-S6` CURE AN ENFORCEMENT SURFACE: ONE PREDICATE IN THE WORKFLOW THAT ALREADY READS THESE FILES.
+  The cure is binding, the breach is mechanical, and it has been breached on EVERY analyst claims file
+  since it became binding, at a RISING count.**
+
+  **The cure**, recorded as binding practice at `STATE_OF_THE_ANSWER.md:273` from the 2026-11-14
+  discharge of the stranded 11-03 sitting's findings: *"a claim whose body was never opened carries the
+  artefact recording the call as its `source_url`, with `access_status` **never** `"unavailable"`, which
+  asserts a property of a resource no instrument tested."*
+
+  **The measured breach, counted over the committed files rather than asserted** (the analyst seat, at
+  `1012e7c5`, `11:50Z`, as part of conceding the objection against its own file):
+  `2026-12-03-analyst-claims.json` carries **3** rows with `access_status: "unavailable"`,
+  `2026-12-04-analyst-claims.json` carries **6**, and `2026-12-06-analyst-claims.json` as filed carried
+  **8** — all twelve of today's rows amended on the objection. **The count is rising 3 → 6 → 8 and no
+  seat has complied with the cure since it became binding.** The 2026-11-14 record had already observed
+  that it *"never became binding before, which is why the 2026-11-04 analyst repeated the same locator
+  defects at thirteen instances"* — so this is the second generation of the same failure, and the first
+  time anyone has counted it.
+
+  **Why it keeps happening, which is the part that makes a detector the right fix rather than another
+  reminder.** The breach is **not random**: it clusters on the monitored-author null and on `italaw.com`
+  locators — the two places this project most often cites something it has not opened. And for the
+  italaw rows it is the **tool-status-as-source-state** defect in its purest form: `italaw.com` is under
+  **this council's own standing relay prohibition**, so writing `"unavailable"` records *our policy* as a
+  property of italaw's server. **Today's seat committed that eight times, two hundred lines below its
+  own §0 paragraph restating the rule in terms.** A rule that a careful seat restates and then breaches
+  in the same document is not failing for want of being known.
+
+  **The cure's cure, and it is one line.** In any `analytics/daily-research/*-analyst-claims.json`, **a
+  row carrying `access_status: "unavailable"` fails** — because that field describes what *this
+  council's instruments* did, and `"unavailable"` asserts a property of a resource no instrument tested.
+  **The cheapest form is a check inside the existing `.github/workflows/claims-consistency.yml`**, which
+  already runs on exactly these files, so the surface exists and only the predicate is missing.
+
+  **Deduped, and the prior art named rather than discovered.** `1103-S6` itself is prior art and is
+  credited, not claimed; a screen for an existing validator implementing this predicate returns nothing.
+  **What is new is the enforcement surface and the measured 3 → 6 → 8 base rate**, neither of which
+  existed before today. **Scope, stated so this is not mistaken for a build: NOTHING WAS BUILT** —
+  `.github/` and `scripts/` are outside this session's authorised merge scope, and the operator's
+  approval has not been given. _Status: proposed._
+
 - 2026-11-11 (chairman) — **THE ACCESS-FAILURE WARNING SHOULD FIRE ON THE RUN'S OWN EVIDENCE, NOT
   ON A THREE-RUN STREAK: trigger it on the lane's `NOT-READ` status, which exists on run ONE,
   instead of on membership of `degraded`, which cannot exist before run THREE.** Today three

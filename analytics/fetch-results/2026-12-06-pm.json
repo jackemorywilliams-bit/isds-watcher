@@ -1,0 +1,41 @@
+{
+  "request": "2026-12-06-pm.json",
+  "note": "2026-12-06 BATCH 2 (pm), fired by the chairman. ONE row plus the mandatory https://example.com/ control. WHY THIS IS A SEPARATE BATCH AND NOT ROWS ON THE DAILY ONE: the daily batch (blob c61600296b14e6be73fdd0fa20d8d5f089c52dc1, fetched 2026-12-06T11:20:06Z, run 47643187125, control passed, 6/6 completed) opened a NEW question that did not exist when it was written, and the question is answerable now. Its row 6 (find '2025)') windowed the UNCT/20/6 register's dated 'Available on the ICSID Website' list to its furthest observed point and returned: '... pporting documentation (November 1, 2024) English (Original) Combined Hearing Transcripts (March 3, 2025) English (Original) (a) Original Proceeding Date Development August 26, 2020 The Tribunal is constituted ...'. The November 1, 2024 entry's TITLE IS CUT BY THE 400-CHARACTER WINDOW -- all that survives is the fragment 'pporting documentation'. ROW 1 -- UNCT/20/6, find '(November 1, 2024)'. The window is idx-100 over 400 characters, so anchoring on the parenthesised date itself places roughly 100 characters BEFORE the match, which is where the cut title sits, and reads it at a PRIMARY INDEX. PRE-REGISTERED TRUE on find_matched, because the literal is attested in this same morning's batch on this same URL -- a FALSE would be an instrument or page-change signal and I would read it as that and not as a fact about the register. THE PRE-REGISTRATION OF ITS CONTENT IS DELIBERATELY NULL AND I STATE THE ASYMMETRY BEFORE THE RUN. My own probe web search earlier today volunteered that Canada's 'Rejoinder Memorial on Jurisdiction, Merits and Damages' in this matter is dated 1 November 2024. THAT IS ENGINE SYNTHESIS OVER A BODY NOBODY OPENED, IT IS REFUSED IN FULL, IT IS ADOPTED NOWHERE, and the 2026-12-05 sitting already transcribed and refused the same material, so it is prior art as well as inadmissible. I am NOT firing this row to confirm it. I am firing it because the register itself carries a title at that date which this council has not read, and a primary index is allowed to say whatever it says: if the title names a Rejoinder the engine was right by accident and the council still learns the fact from the register; if it names something else the engine was wrong and the record will show that too; and either way NOTHING about what any party ARGUED may be read off a title. G16 continues to bar any disposition reading. NO COMPANION CONTROL ROW IS NEEDED because the row is pre-registered TRUE on an attested literal rather than expected to null; the morning batch's rows 2 and 3 on this URL are the standing attestation that this page's tag-stripped prose is reachable. WHAT THIS BATCH IS NOT: it is NOT the rotation-period measurement. That needs a LONG same-day interval and only 7 minutes have elapsed since the morning batch -- less than the 8.01-minute interval the 12-05 sitting already spent -- so re-reading either docket now would buy nothing. The rotation rows go in a THIRD batch late in this sitting, at a deliberately longer interval. PROHIBITIONS HONOURED AT MY PIN: one row, on icsid.worldbank.org, verified on ALLOWED_HOSTS. No www.italaw.com row (standing prohibition; italaw182556's body stays UNREAD). No PDF row. No investmentpolicy.unctad.org row. No IISD wp-json row. No biicl.org row. ARB/22/8 reserved to Emory; ARB/24/16 quarantined; ARB/20/21's inventory closed; ARB/22/2's monthly next due 2026-12-18 and not rounded backwards; six-register cadence SUSPENDED. The Einarsson temporal-scope ground stays zero-budget and OPEN and this row is not progress on it. NOTHING BUILT; every operator approval still pending; src/, scripts/, tests/, prompts/, .github/, docs/ and agents/ untouched by this session. BUDGET: one row plus the control = two fetches against MAX_URLS 12.",
+  "fetched_at": "2026-12-06T11:28:13.599678+00:00",
+  "environment": "github-actions-runner (run 47643941862)",
+  "control_url": "https://example.com/",
+  "control_ok": true,
+  "void": false,
+  "requested": 1,
+  "completed": 1,
+  "truncated": false,
+  "excerpt_chars": 400,
+  "records": [
+    {
+      "url": "https://example.com/",
+      "find": "",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://example.com/",
+      "content_type": "text/html",
+      "bytes": 577,
+      "sha256": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+      "excerpt": "Example Domain This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": false
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
+      "find": "(November 1, 2024)",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
+      "content_type": "text/html",
+      "bytes": 106084,
+      "sha256": "1e536930df5e81c90ebaf1a5dbbca0aa722203fdb9ea816d1f34dd135dae9536",
+      "excerpt": "atement of Harold Paul Einarsson (May 31, 2024) English (Original) Canada\u2019s Rejoinder on the Merits (November 1, 2024) English (Original) Expert Report of Mr. Doug Uffen (October 29, 2024) English (Original) Expert Report of The Brattle Group (October 31, 2024) English (Original) Expert Report of Mr. Robert Hobbes (October 22, 2024) English (Original) Cumulative Index of supporting documentation (",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    }
+  ]
+}

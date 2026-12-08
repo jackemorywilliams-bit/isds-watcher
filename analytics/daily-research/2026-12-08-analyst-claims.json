@@ -1,0 +1,84 @@
+{
+ "candidate_claims": [
+  {
+   "claim_text": "The three-limb ring-3 attestation standard proposed on 2026-12-06 states Limb 1 as a predicate over 'the carrier's own attested words' while Limb 3 is the rule determining which words count as attested, so Limb 3 is logically prior to Limb 1; applied in the order published, the standard's own table at analytics/daily-research/2026-12-06-analyst-memo.md:194 and :198 records a Limb 1 verdict of PASS for two candidates whose Limb 3 cells in the same rows record that no span from any cited host exists, which means Limb 1 was applied to the inventory's own label for the carrier rather than to any host's words - the precise thing Limb 3(a) forbids.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/daily-research/2026-12-06-analyst-memo.md",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "interpretive",
+   "assertion_status": "candidate",
+   "supporting_quote": "| 1 | NAFTA **Article 1121** waiver-consistency objection | PASS — names a provision and an objection |",
+   "supporting_locator": "analytics/daily-research/2026-12-06-analyst-memo.md:194 and :198, with the limb text at :176-186; read in full at working tree b1eaa23, 2026-12-08. Premise re-measured in session across seven refs (origin/main plus council/2026-11-30, 12-01, 12-02, 12-05, 12-07, 12-08), 150 relay blobs and 1,008 rows: the literals 1121, waiver, 1116(2) and 1117(2) occur in ZERO excerpts and jusmundi.com has 0 rows of any kind. The redraft at the memo's section 1.2 is PROPOSED, not adopted; no ledger entry was amended and nothing was built."
+  },
+  {
+   "claim_text": "Re-derived independently at seven refs with a reading key of (url, run) rather than (fetched_at, url), taking the authority field from any window of a reading and comparing status as a string, the consecutive-observable-reading run lengths of record are confirmed exactly: ICSID Case No. ARB/25/54 stands at 22 readings at 'November 13, 2026 - The Claimant files a memorial on the merits.' first carried 2026-11-18T12:25:06.228354Z, and ICSID Case No. UNCT/20/6 at 49 readings at 'December 16, 2025 - Each party files a reply statement of costs.' first carried 2026-10-19T12:28:15.811226Z.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/fetch-results/2026-12-04-daily.json",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "Status of Proceeding: Pending Latest Development: December 16, 2025 - Each party files a reply statement of costs.",
+   "supporting_locator": "Census command published in full at analytics/daily-research/2026-12-08-analyst-memo.md section 2.1 and re-run at working tree b1eaa23, 2026-12-08. ARB/25/54: 44 readings, 47 windows, 3 multi-window, 44 of 44 observable, 1 field move. UNCT/20/6: 57 readings, 143 windows, 52 multi-window, 55 of 57 observable, 1 field move. All 149 relay blobs at the six refs carry control_ok true and void false, so that clause of the predicate discards nothing. The same census restricted to origin/main alone returns 16 and 43, understated by six readings each."
+  },
+  {
+   "claim_text": "The six refs that hold relay results carry 149 distinct paths and 149 distinct blobs under analytics/fetch-results/, so no relay result file diverges between main and any unmerged council branch; the ten files held only on council branches are each that branch's own day's results, and omitting them changes measured run lengths from 22 and 49 to 16 and 43.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/fetch-results/2026-12-06-daily.json",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "github-actions-runner (run 47643187125)",
+   "supporting_locator": "Measured at working tree b1eaa23, 2026-12-08, by comparing a sorted unique list of (blob sha, path) pairs against a sorted unique list of paths across origin/main, origin/council/2026-11-30, origin/council/2026-12-01, origin/council/2026-12-02, origin/council/2026-12-05 and origin/council/2026-12-07; both return 149. The ten branch-only files are 2026-11-30-daily, 2026-12-01-daily, 2026-12-01-zz-falsifier, 2026-12-02-daily, 2026-12-02-zz-inventory, 2026-12-02-zzz-falsifier, 2026-12-02-zzzz-onebody, 2026-12-05-daily, 2026-12-05-pm and 2026-12-07-daily. Command published at the memo's section 2.3."
+  },
+  {
+   "claim_text": "Across 1,008 relay rows at seven refs the type of the status field encodes which code path produced it with no exceptions in either direction: 930 rows carry an int status, every one exactly 200 and every one outcome 'ok'; 75 rows do not, being 68 string '403', 4 string '500', 2 string '404', 1 string '202' and 3 null with outcome 'robots_disallowed'. The mechanism is that scripts/fetch_relay.py writes resp.status_code unconverted on the ok path while src/sources/base.py writes str(resp.status_code) for every non-200, so a census testing status == 403 numerically matches nothing and concludes the host never refused.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/src/sources/base.py",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "_record_outcome(url, \"refused\", str(resp.status_code))",
+   "supporting_locator": "src/sources/base.py:339, with the guard at :337 and the distinct robots_disallowed outcome at :315; the ok path's unconverted assignment at scripts/fetch_relay.py:174-175 and the layer-carrying branch at :163-169. Row census run at working tree b1eaa23, 2026-12-08 over 150 blobs and 1,008 rows at origin/main plus the six council branches. Both files were read, not written; nothing was built."
+  },
+  {
+   "claim_text": "The Permanent Court of Arbitration's own news pages carry a jurisdictional-phase attestation in that institution's own words for two of the three NAFTA Chapter Eleven matters read on 2026-12-08: the Bilcon page states that a hearing on jurisdiction and liability would begin on 22 October 2013 and be held in Toronto, and the Tennant Energy page is headed 'Public Hearing on Jurisdiction: PCA Case No. 2018-54' and dated 12 November 2021, while the Mesa Power page returned status 200 at 48,338 bytes with the literal 'jurisdiction' absent from its entire tag-stripped visible prose. Intellectual property asserted as a covered investment is absent from all three pages, which are methodological and not thematic acquisitions.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/council/2026-12-08/analytics/fetch-results/2026-12-08-daily.json",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "Beginning on October 22, 2013, the hearing on jurisdiction and liability in an arbitration between Bilcon of Delaware et al. and the Government of Canada will be streamed live on the website of the Permanent Court of Arbitration (PCA). Click here to open the live feed in a new browser window. The hearing will be held in Toronto, Canada",
+   "supporting_locator": "analytics/fetch-results/2026-12-08-daily.json records[6], the artefact recording the call, which I read in full; status 200, 48579 bytes, sha256 c3b17cd4a3efc3867e2b1c0f, find 'jurisdiction' matched, run 48048529953, fetched 2026-12-08T11:19:47.666235Z, control_ok true, void false. What this project holds of the page is a 400-CHARACTER WINDOW of that 48,579-byte response and nothing more; EXCERPT_CHARS is 400 and fetch_one never returns a body (scripts/fetch_relay.py:42 and :140). Tennant at records[4], status 200, 50078 bytes, find 'hearing on jurisdiction' matched within the first 100 characters (rows 4 and 5 returned character-identical 400-character windows). Mesa at records[8], status 200, 48338 bytes, find_matched false, excerpt empty, companion head control at records[9]. The find is a whole-body screen and only the excerpt is windowed (scripts/fetch_relay.py:126-135); excerpt_of returns the empty string for a non-text content type (:124-125), so nothing is asserted about any PDF. No disposition is read from anything. [AM - 1208-C4, CONCEDED IN FULL: this row was filed with a third-party source_url and access_status 'full', which asserts of pca-cpa.org an access state this council does not have, the 1206-C5 defect inverted. URLS CONCERNED, asserted of no access state by anyone: https://pca-cpa.org/en/news/bilcon-of-delaware-et-al-v-canada/, https://pca-cpa.org/en/news/public-hearing-on-jurisdiction-pca-case-no-2018-54-tennant-energy-llc-v-the-government-of-canada/, https://pca-cpa.org/en/news/mesa-power-group-llc-usa-v-government-of-canada/.] NOTE ON THE source_url ITSELF: this blob is on the UNMERGED branch council/2026-12-08, so the locator resolves only while that branch exists - a third instance today of escalation 1's cost, after the run-length census and the pca-cpa.org row count."
+  },
+  {
+   "claim_text": "The narrow lift of the italaw relay prohibition on 2026-12-08 returned an origin answer and not a tool refusal: both rows on https://www.italaw.com/cases/8154 carry outcome 'refused' with status the string '403', which scripts/fetch_relay.py reaches only through polite_get's log and which src/sources/base.py writes at exactly one place, on resp.status_code != 200, robots.txt refusals being a separate outcome. That exact URL had already returned 403 on two prior dates, so the batch note's reason that the prohibition 'has never been tested' on a case-index URL does not hold, while its reason that a 403 would re-ground the prohibition on a current reading was delivered in full.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/fetch-results/2026-08-18-daily.json",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "carry the layer through so a timeout is never mistaken for an origin answer",
+   "supporting_locator": "scripts/fetch_relay.py:163-169 with the comment at :164-165, and src/sources/base.py:337-339 and :315. Today's rows at origin/council/2026-12-08:analytics/fetch-results/2026-12-08-daily.json records[10] and records[11]. The prior readings of the identical URL are in analytics/fetch-results/2026-08-18-daily.json, two rows at 2026-08-18T12:11:21Z, and analytics/fetch-results/2026-08-19-zz-render-and-cells.json at 2026-08-19T11:41:56Z, all status '403'. Host census at seven refs, 2026-12-08: www.italaw.com 14 rows at '403' across five dates (2026-08-03, 08-18, 08-19, 09-12, 09-21) and 6 rows at 200, every one of the six a PDF with an empty excerpt. Nothing is asserted about italaw's disposition to anyone else or at any other time, and no byte of any italaw document has been read."
+  },
+  {
+   "claim_text": "At the all-hosts multi-row predicate over 150 relay files at seven refs, the same-run digest-equality precondition has 264 groups of which 13 are digest-divergent, and 12 of the 13 are at IDENTICAL byte length - seven on pca-cpa.org and five on investmentpolicy.unctad.org - the single length-differing instance being one ICSID case-detail group of 2026-09-06. Three of the twelve landed on 2026-12-08 on three URLs never fetched before, so the divergence is a property of how that host serves this user agent rather than of a particular page. No rate is published, the denominator having been withdrawn by this project's own prior finding.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/insights.jsonl",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "NO SINGLE RATE IS PUBLISHED AND THE DENOMINATOR IS WITHDRAWN RATHER THAN CORRECTED",
+   "supporting_locator": "analytics/insights.jsonl:306, read in full at working tree b1eaa23, 2026-12-08; it is the prior art for the divergence itself and for the four earlier pca-cpa.org instances, and only the same-length split and today's three instances are offered as new. Census run at b1eaa23 over origin/main plus the six council branches on insight 306's own unquote(url) predicate, outcome-ok rows only. Today's three pairs: records[4]/[5] 50078 bytes digests 34132478/791085a9; records[6]/[7] 48579 bytes c3b17cd4/0910c31c; records[8]/[9] 48338 bytes 5304303c/ca0b3039, all in origin/council/2026-12-08:analytics/fetch-results/2026-12-08-daily.json. Today's two UNCT/20/6 rows carry the same digest affd00707dc58049 at 106083 bytes, so the precondition passed on ICSID and failed on PCA in one batch."
+  },
+  {
+   "claim_text": "Every investmentpolicy.unctad.org row this project holds in the investment-dispute-settlement subtree - the subtree containing the UNCTAD Navigator case page cited as a host for the NAFTA Article 1121 carrier - has returned 403, on 9 rows across 6 dates with no other status ever observed; separately, the host's international-investment-agreements treaty subtree served 15 rows at status 200 with 14 non-empty excerpts up to 2026-08-09T12:10:47Z and 403 on the same URL from 2026-08-10T12:18:15Z, bracketing that transition to 24 hours 7 minutes 28 seconds. The two subtrees are different objects and a figure measured on one should not be cited for the other.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/fetch-results/2026-08-09-daily.json",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "China - Switzerland BIT (2009) | International Investment Agreements Navigator | UNCTAD In",
+   "supporting_locator": "analytics/fetch-results/2026-08-09-daily.json records[1] and records[6], status 200, 207411 bytes; the first 403 on the same URL at analytics/fetch-results/2026-08-10-daily.json. Dispute-settlement subtree rows: 2026-08-15 cases/1301 zeph-v-australia-ii, 2026-09-12 cases/1356 spentech (2 rows), 2026-09-17 cases/1356, 2026-11-24 cases/1201 gms-ventures-v-iraq (2 rows), 2026-11-25 country/99/iraq/respondent (2 rows), 2026-12-07 cases/1065 einarsson-v-canada - 9 rows, 6 dates, all 403. Census at working tree b1eaa23, 2026-12-08, across seven refs. No instrument was fired at this host by me; these are counts over committed rows, and the subtree remains zero-budget. Every status is a reading at a stated time by this user agent and nothing is asserted about the host's disposition to anyone else."
+  }
+ ]
+}

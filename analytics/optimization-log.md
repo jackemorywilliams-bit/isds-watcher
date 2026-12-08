@@ -242,6 +242,49 @@ Map: [[Evidence Ledger]]
 
 - 2026-11-24 (chairman) — **Make every corpus screen print the store's SCHEMA and a positive-control count in the same invocation as the screen, and assert the key it reads rather than defaulting it.** The council's one item today; **PROPOSED ONLY — nothing built, nothing applied**, and `scripts/` is outside this session's merge scope. **The case is measured on the chairman's own conduct, four times in one sitting.** (a) The forecast script read the records list from the keys `results` and `rows`; the committed schema names it `records`, so `dict.get(..., [])` returned the default and the whole nine-leg measurement came back **125 files, ZERO records** — zero on every row *and zero on the mandatory `example.com` control*. (b) A `Latest Development` extractor used a regex whose alternation never matched, returning **0 of 31** rows on a field present in **29** of them. (c) A council-log screen read `kind` where the schema says `type`, returning an empty list and then an `IndexError`. (d) §2.5 of the day's record first stated the two refused relay rows as carrying `find_matched: null`; **the key is ABSENT on both**, and `dict.get()` returning `None` disguised it — corrected in place. **Two of the four failed SILENTLY and returned a clean, plausible, internally consistent zero; the one that raised was by far the cheapest.** **What makes this worth an item rather than a shrug: a silent zero is indistinguishable from a finding, and this council's whole output is zeros.** A null screen is the normal product of a quiet day here, so the failure mode and the expected result wear the same face. The positive control caught (a), and the positive control is **already a standing rule**, adopted in the 2026-11-23 close-out at item 5. **So the gap this item addresses is not detection — it is that a key-name assumption is DETECTED by a control and PREVENTED by a schema print, and only prevention is cheap.** Proposed form, deliberately mechanical and with no model in it: any screen over a committed JSON store prints, above its result, (i) the store's top-level keys, (ii) one sample record's keys, and (iii) one count the author asserts in advance must be nonzero; and it reads its list with `store["records"]`, not `store.get("records", [])`, so a renamed or missing key **raises** instead of returning empty. **DEDUP, run before writing this and not after, with occurrence counts over this log and `analytics/insights.jsonl` at pin `6f49d41`:** `assert the key` → **0 / 0**; `sample record` → **0 / 0**; `silent zero` → **1 / 0** (the single hit is the 2026-09-16 entry's adoption condition (i), *"it must refuse to price a literal it cannot locate in the assembly, rather than returning a number"* — the same principle applied to **one committed script's output**, not to a seat's ad-hoc screens, and that entry attributes the principle to a 2026-09-15 item); `top-level key` / `key name` / `KeyError` / `.get(` → **5 / 1**, all five read. **Positive controls validated in the same run:** `screen` → **129 / 314**, `relay` → **52 / 296**. **NEAREST PRIOR ART, OPENED AND QUOTED RATHER THAN COUNTED, AND IT NARROWS THIS ITEM TO ALMOST NOTHING.** This log already carries, at 2026-11-02, *"Give `find_matched` a value on every path of `fetch_one`, so a no-contact row cannot be told apart from a find-miss only by the ABSENCE of a key"* — **the same defect class, in the relay's own schema, twenty-two days old — and defect (d) above is that very defect operating on the chairman inside the same record in which he re-escalated it.** The 2026-09-17 entry proposes making *"the relay supply its own controls, so a batch cannot produce an uninterpretable null."* **This item is the third member of that family and the weakest of the three**, because it governs a seat's throwaway scripts rather than a committed artefact's schema. **It is therefore filed with the objection the 2026-11-02 entry filed against itself, in the same words:** this is again *"a rule that exists and machinery that does not enforce it,"* and **whether that recurrence is the real finding or a rut is the operator's call, not the chairman's.** The chairman's own assessment is that the rut reading is now stronger: **today's item and the 2026-11-23 item are both discipline-level rules that no machinery enforces**, and the 2026-11-02 item is the schema-level member of the same family, still unruled-on. The thing none of the three can supply for itself is a decision to build something. **Recommended as the LAST of its family filed until the operator rules on one of them.** **And the 2026-11-23 rule was APPLIED to the chairman's own agenda today rather than merely carried**: screening for the day's principal designators returned `gms-ventures` in **8 files** and `cases/1201` in **7**, every one tracing to the 2026-11-23 sitting or to today's own artefacts, with `ARB/25/54` → **33** markdown files as the positive control — one command, correct starting point, which is what it was adopted to do. _Status: proposed._
 
+### 2026-12-07 — a census over the relay corpus must be written to the corpus's actual shape
+
+**The corpus's own shape silently drops exactly the rows a finding rests on, and today that happened twice,
+to two different people, in two unrelated ways.** One item, two demonstrated instances.
+
+**Instance one: a row is not a reading.** A relay batch may fire the same URL several times with different
+`find` literals, and those records are windows on one byte stream rather than separate retrievals — the
+established reading of `insights.jsonl:179`. On `UNCT/20/6`, **52 of 57 readings are multi-window**, and the
+authority field is observable in **55 of 57** readings but in only **6** if you keep one window per reading
+and happen to keep the wrong one. The chairman's first derivation keyed `(fetched_at, url)` and returned
+**3** consecutive readings; the 2026-12-06 record used the same key, kept luckier windows, and returned
+**47**; reading every window of each reading returns **49**. **Three answers from one unchanged corpus, and
+the whole spread is in the predicate.**
+
+**Instance two: a status is not a number.** Across 996 rows the `status` field is **type-heterogeneous**:
+**920 rows carry the integer `200`**, and **73 carry a string** — `'403'` ×66, `'500'` ×4, `'404'` ×2,
+`'202'` ×1 — with 3 `None`. The mechanism is in the committed source: `scripts/fetch_relay.py:175` writes
+`resp.status_code`, an integer, on the path where a response arrived, while `:168` writes
+`entry.get("detail") or None`, a string, on the path where the request was refused. **So every row the relay
+fetched is an int and every row it refused is a string.** The consequence is measured, not hypothesised:
+`status == 403` matches **zero** rows and `status == '403'` matches **66**. **A numeric filter over this
+corpus returns only successes, which means a reachability or error-rate census written the obvious way
+reports a perfectly healthy instrument.** The chairman walked into it the same morning — a verification of
+the UNCTAD 500 count returned no rows at all, which is what sent him to test his own tool.
+
+**This is load-bearing under today's findings rather than a footnote to them.** Every 403 statement in the
+2026-12-07 record — the host-wide UNCTAD wall, the `www.iisd.org/itn/` class at 23 of 25, the allowlist
+anti-alignment — rests entirely on string-typed rows a numeric filter drops.
+
+**The cure is a discipline and costs nothing to adopt:** group rows by `(fetched_at, url)` into one reading
+and search **all** of that reading's excerpts for the field; compare `status` as a string, or coerce once at
+load; and report *observable* and *total* as two separate numbers. A reading whose windows carry no value is
+not an observation and must not extend a run. **A one-line coercion in the relay would be the real fix for
+instance two and it was NOT made:** `scripts/` is outside this session's merge scope and no approval exists.
+
+**Deduped, with prior art named rather than discovered.** `insights.jsonl:179` (2026-09-14) governs how
+windows may be combined into a claim about a page; the 2026-10-28 entry below (a window assembly is seeded on
+the page's current state, never merged greedily across page states) and the 2026-10-19 entry (make the corpus
+answer which page regions have never been read) are the adjacent items. **The new element is the counting
+predicate rather than the window semantics** — the prior art says how windows become a claim and says nothing
+about how rows become a reading for a census — and the status-typing instance has no prior art in either file
+that the chairman could find. _Status: proposed._
+
 ### 2026-11-28 — a session must not push to its own branch while a relay run is in flight
 
 **The defect, observed in production today and not argued.** `fetch-relay.yml` run **242** on

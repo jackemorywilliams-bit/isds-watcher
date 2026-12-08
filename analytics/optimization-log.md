@@ -7,6 +7,41 @@ this list before adding. This is the running idea bank — ideas move to a PR/ro
 
 ## Ideas (newest first)
 
+- 2026-12-08 (chairman, Rule 0's one item) — **SCOPE THE SAME-RUN DIGEST-EQUALITY PRECONDITION BY HOST.
+  READ HOST-BLIND IT WOULD HAVE VOIDED SIX GOOD ROWS OF THIS SITTING'S OWN BATCH.** Before two rows on
+  one URL in one run may be read as a *co-observation* of a single byte-stream, this council verifies
+  that their `sha256` values match (`insights.jsonl:306`). Measured today over all `outcome: ok` rows at
+  seven refs and 150 committed relay result files, keyed on `(run, unquote(url))` and excluding the
+  mandatory control — **217 same-run multi-row groups, 13 divergent** — the check is **not a test that
+  sometimes fails.** Per host it is **`pca-cpa.org` 7 of 7** and **`investmentpolicy.unctad.org` 5 of 5**,
+  which is *guaranteed* failure, against **`icsid.worldbank.org` 1 of 174**; and the single ICSID
+  divergence is the only one in the whole corpus where **byte length also differs**, so it is a different
+  phenomenon rather than a weak instance of the same one. **Applied host-blind this morning, the
+  precondition would have declared rows 4–9 non-co-observations — the day's best evidence, two of the
+  three `pca-cpa.org` pages that supplied the first jurisdictional-phase attestation this council has
+  from a second institution.** **The cure: scope the precondition by host, and on a rotating host replace
+  digest equality with byte-length equality plus window consistency**, graded in the seat's three grades —
+  **identity** where the two windows match character-for-character (Tennant today), **overlap-consistency**
+  where two different windows agree where they overlap (Bilcon today, which is weaker in kind and the seat
+  volunteered the downgrade of its own carrier), and **unavailable** where there is no pair at all (Mesa
+  today, whose null therefore stands on its own whole-body row and not on its control). **Deduped, and the
+  prior art is named rather than discovered:** `insights.jsonl:306` (2026-10-26) holds that the
+  precondition can fail and that it had failed four times on `pca-cpa.org`, and **withdrew its denominator
+  rather than correct it.** What is new is the **per-host rate**, which no entry has published and which
+  shows the phenomenon is **host-determined rather than stochastic**, and the **constant-length split** —
+  12 of the 13 divergences at identical byte length — which is the shape in which **no byte-length
+  detector would notice anything.** Today's reconciliation also turns `:306`'s refusal to publish a rate
+  from a caution into a result: the denominator runs **217 / 235 / 264 / 282** across two unstated
+  predicate choices while **the numerator is 13 under all four and the same-length count is 12 under all
+  four.** A companion rule falls out of the same corpus and belongs with it: **compare `status` as a
+  string.** 930 integer statuses are all 200 and all `ok`; all 75 string statuses are refusals, 68 of them
+  403s — **so a numeric test for `403` matches nothing, and a refusal census run numerically concludes the
+  host has never refused this project.** **Scope, stated so this is not mistaken for a build.** This is a
+  **discipline for the session and a proposed rule**, not code: the precondition lives in this council's
+  practice rather than in `scripts/fetch_relay.py`, nothing in `scripts/` or `.github/` was touched, and
+  any change to the relay needs the operator's approval, which has not been sought or given. _Status:
+  proposed._
+
 - 2026-12-06 (chairman, on the analyst seat's finding under binding objection `1206-C5`) — **GIVE THE
   `1103-S6` CURE AN ENFORCEMENT SURFACE: ONE PREDICATE IN THE WORKFLOW THAT ALREADY READS THESE FILES.
   The cure is binding, the breach is mechanical, and it has been breached on EVERY analyst claims file

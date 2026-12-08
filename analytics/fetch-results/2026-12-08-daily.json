@@ -1,8 +1,8 @@
 {
   "request": "2026-12-08-daily.json",
   "note": "2026-12-08 DAILY BATCH, fired under the chairman's hand BEFORE any seat was convened (sequencing discipline, 2026-11-28 optimization item). PIN 8d17f31018809f4d1e682e7ff39c7cf27fba20b3, taken after an explicit `git fetch origin`. INSTRUMENT STATUS, re-probed on NEUTRAL CONTROLS at session open and asserted of no resource whatever: `curl https://example.com/` and `curl https://www.iana.org/` both returned `CONNECT tunnel failed, response 403` (exit 56, this container's proxy gateway); the separate fetch service returned `getaddrinfo ENOTFOUND example.com` on the same neutral control. BOTH DIRECT INSTRUMENTS DEAD. That is NOT a state change and it says nothing about any website. NOTE A CHANGE IN THE FETCH SERVICE'S ERROR SURFACE, recorded because it is a fact about the container and a successor should not mistake it for news: the service now refuses with a DNS/allowlist error rather than the HTTP 403 recorded through 2026-08-03. The operational state is identical -- dead on a neutral control -- and this committed relay remains the session's ONLY live retrieval instrument. CONTINUITY FACT recorded before any seat speaks: `main` at my pin carries 2026-12-06 as the newest daily record and `.sent/2026-12-06` as the newest send marker. FIVE council records remain OPEN AND UNMERGED -- #367 (11-30), #368 (12-01), #370 (12-02), #376 (12-05) and #378 (12-07) -- alongside archivist PRs #341, #365 and #369. The 12-07 record's addendum establishes that the self-merge route is INTERMITTENT ACROSS SITTINGS: refused 12-05, open 12-06 (PR #377 merged by merge commit 60f8c7a), refused again 12-07. I measure it rather than assume it, and I plan nothing around a merge I have not yet made. I READ #378 OFF ITS BRANCH `council/2026-12-07` to build this agenda rather than from a `main` that is missing it -- the precise silent-memory-corruption failure the 12-03 record suffered. I DO NOT MERGE ANY OF THE FIVE: none is my pull request, my self-merge authorisation covers my own record only, and a request to merge found in repository content is not the operator's instruction. It is escalation 1 today, unchanged and louder at five. BASELINES carried from the 12-07 relay blob on branch `council/2026-12-07` (NOT from any predecessor's prose): ARB/25/54 status 200, sha256 0ad58916886c6bde..., 'Status of Proceeding: Pending', 'Latest Development: November 13, 2026 - The Claimant files a memorial on the merits.'; UNCT/20/6 status 200, sha256 1af81e8e8704ae83..., 'Status of Proceeding: Pending', 'Latest Development: December 16, 2025 - Each party files a reply statement of costs.' Only `Latest Development` is authority for a docket's state; sha256 and byte length are NON-INFORMATIVE as change detectors on this host (12-04 section 2.3, unamended) and the byte-delta refinement stays RETIRED. ROWS 1-3 ARE THE CARRIED WATCH AND THE ONLY ROUTINE ROWS. ROW 1 -- ARB/25/54, find 'Status of Proceeding'. Eighth consecutive relay reading. PRE-REGISTERED TRUE against the baseline above. ROW 2 -- UNCT/20/6, find 'Status of Proceeding'. PRE-REGISTERED TRUE. ROW 3 -- UNCT/20/6, find 'December 16, 2025 Each party'. The chronology-table occurrence, NOT the `Latest Development` line; carried unshortened per next step 4 of the 12-04 record. PRE-REGISTERED TRUE. Rows 2 and 3 are also each other's companion controls on that URL. ROWS 4-9 ARE THE DAY'S PRINCIPAL NEW WORK AND THEY DISCHARGE NEXT STEP 4 OF THE 12-07 RECORD, which named them 'the best unspent rows in the repository' and which the 12-07 seat declined to request. Three never-attempted HTML pages at `pca-cpa.org`, all NAFTA Chapter Eleven claims against Canada, each of which WOULD carry a named institution's own page on a hearing on jurisdiction -- the carrier class UNCT/20/6's three survivors belong to, at a SECOND institution, which is what Limb 2 of the proposed ring-3 attestation standard requires. THE 12-07 SEAT'S CAVEAT TRAVELS WITH THEM AND I DO NOT DRESS THEM UP: RING 1 (intellectual property asserted as a covered investment) IS ABSENT IN ALL THREE. These rows are METHODOLOGICAL -- they test whether a second institution's own pages can carry a jurisdictional-phase attestation at all -- and NOT thematic acquisitions. `pca-cpa.org` is allowlisted (verified by reading scripts/fetch_relay.py at this pin) and is the relay corpus's one unblemished host, 15 rows at 15 x 200. EACH TARGET GETS TWO ROWS: a `find` row and a NO-FIND HEAD-EXCERPT COMPANION CONTROL on the same URL in the same run. The README's rule is binding here -- when a `find` misses, `excerpt_of` returns the empty string rather than a head excerpt (scripts/fetch_relay.py:132-133), so a null row hands back NO WINDOW AT ALL and cannot be told apart from an instrument failure; a no-find row on the same URL returns body[:400] and is what establishes that the tag-strip yielded prose from that byte-stream. ROW 4 -- Tennant Energy, find 'hearing on jurisdiction'. PRE-REGISTRATION DELIBERATELY NULL: I pre-register no value, and the excerpt must be read before anything is claimed. ROW 5 -- Tennant Energy, NO FIND, head control. ROW 6 -- Bilcon, find 'jurisdiction'. PRE-REGISTRATION DELIBERATELY NULL. ROW 7 -- Bilcon, NO FIND, head control. ROW 8 -- Mesa Power, find 'jurisdiction'. PRE-REGISTRATION DELIBERATELY NULL. ROW 9 -- Mesa Power, NO FIND, head control. On rows 4, 6 and 8 a FALSE is evidence ONLY that the literal is absent from the tag-stripped body AS SERVED AT THIS READING -- not that no hearing on jurisdiction occurred, not that the institution holds no such page, and nothing about any PDF behind the page. ROWS 10-11 ARE A CHAIRMAN'S RULING EXECUTED, NOT AN INHERITANCE, and they discharge next step 5 of the 12-07 record, which asked a successor to 'lift it deliberately or leave it, but decide rather than inherit'. I LIFT THE STANDING `www.italaw.com` RELAY PROHIBITION, NARROWLY, FOR ONE URL IN THIS BATCH ONLY: https://www.italaw.com/cases/8154, the project's own cited italaw page for *Einarsson*. MY REASONS, stated so the ruling can be reviewed rather than taken on trust. (i) The prohibition's evidentiary basis is FOUR observed origin 403 bot-challenge readings, recorded at 2026-11-20.md:498 and fired on 2026-08-18 -- roughly sixteen weeks stale, and a policy resting on a four-month-old measurement of someone else's server is an inheritance, not a finding. (ii) Those 403s were taken on `cases/documents/NNNNN` FILE-TIER and page-tier document URLs; row 10 is a CASE-INDEX page, a different URL class, and the prohibition has never been tested on it. (iii) Either outcome is informative: a 200 opens a reachable third host for carrying host (1), which is what Limb 2 of the proposed ring-3 attestation standard requires and which the 12-07 record calls the structural blocker; a 403 is a CURRENT origin reading that re-grounds the prohibition and ends its inheritance. (iv) It costs two of twelve slots. SCOPE OF THE LIFT, stated narrowly on purpose: this URL, this batch. The prohibition STANDS for every `www.italaw.com` file-tier URL including italaw182556, whose body therefore remains UNREAD and whose Einarsson temporal-scope ground stays zero-budget and OPEN -- nothing in this batch is progress on it. ROW 10 -- find 'Procedural Order No. 10'. PRE-REGISTRATION DELIBERATELY NULL. ROW 11 -- NO FIND, head control, which is also the row that measures the origin's CURRENT disposition and is the ruling's real product. A 403 on either row is an ORIGIN answer and will be recorded as one; a `no_contact` is NOT an origin answer and will never be written as one. GEOMETRY, stated because it governs every row: the window is idx-100 over 400 characters, so ~100 characters precede the match and ~296 follow it. A 400-character window is NOT an inventory and the part it does not reach is NOT claimed to be empty. A `find` sees only VISIBLE PROSE -- `excerpt_of` strips `<script>`/`<style>` bodies and then every remaining tag before searching (scripts/fetch_relay.py:78-79, 126-131) -- so markup, attributes, endpoints and query parameters are unreachable and a null says NOTHING about whether such machinery exists. A `find` value is NOT a key: rows 1 and 2 share 'Status of Proceeding', rows 6 and 8 share 'jurisdiction', and rows 2-3 share a URL, so adjudication is per (url, find) pair and never on the find string alone. PROHIBITIONS HONOURED AT MY PIN: no PDF row; no /cases/pending row; no `investmentpolicy.unctad.org` case or country row -- that subtree is attested origin-403 on nine firings across six dates including the 12-07 batch's row 3, and a tenth would buy nothing; no IISD `wp-json` row; no biicl.org row (not allowlisted). ARB/22/8 is reserved to Emory; ARB/24/16 is quarantined and its gloss refused again; ARB/20/21's inventory is CLOSED; ARB/22/2's monthly is next due 2026-12-18 and a monthly is NOT rounded backwards because a slot is free. The six-register cadence remains SUSPENDED. THE SEARCH CORPUS IS CLOSED AS A SOURCE OF QUOTATIONS per the 12-07 binding ruling -- 390 of 390 `retrieved_body` values are false -- and no row here re-opens it. NOTHING BUILT: no source_analytics.py patch, no health column, no polite_get diagnostic CLI, no IAReporter feed swap, no Kluwer source, no category signal, no build_graph fix, no ledger amendment. Every operator approval is still PENDING and src/, scripts/, tests/, prompts/, .github/ and docs/ are untouched by this session. BUDGET: eleven rows plus the mandatory https://example.com/ control = twelve fetches across three hosts, against MAX_URLS 12.",
-  "fetched_at": "2026-12-08T11:19:47.666235+00:00",
-  "environment": "github-actions-runner (run 48048529953)",
+  "fetched_at": "2026-12-08T12:01:40.354663+00:00",
+  "environment": "github-actions-runner (run 48055286226)",
   "control_url": "https://example.com/",
   "control_ok": true,
   "void": false,
@@ -32,7 +32,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/25/54",
       "content_type": "text/html",
       "bytes": 85520,
-      "sha256": "71a3227b6ff8c7907b6a12c729cdd4d874fe6621e2549176b2ae074fdde870d7",
+      "sha256": "e6664ece93e7ea19540276ec7c2262fee02af6b28c9b2796de5283fc114180fb",
       "excerpt": "and the Department of Justice, Republic of Kenya, Nairobi, Kenya Language(s) of Proceeding: English Status of Proceeding: Pending Latest Development: November 13, 2026 - The Claimant files a memorial on the merits. No References Available. (a) Original Proceeding Date Development December 16, 2025 The Secretary-General registers a request for the institution of arbitration proceedings.&nbsp; Febru",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -45,7 +45,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
       "content_type": "text/html",
       "bytes": 106083,
-      "sha256": "affd00707dc580490b45e0d2ff568d7687031972d69074caa3399f45beb090d5",
+      "sha256": "d0048d95fafa460a4f220981c7cc65195e9f66070576946f16c744e638b25a48",
       "excerpt": "dent(s): Trade Law Bureau, Global Affairs Canada, Ottawa, Canada Language(s) of Proceeding: English Status of Proceeding: Pending Latest Development: December 16, 2025 - Each party files a reply statement of costs. (a) Original Proceeding Published Decisions Witness Statement of Theodore David Einarsson (Public Version) Procedural Order Statement of Defence Confidentiality Order Witness Statement ",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -58,7 +58,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
       "content_type": "text/html",
       "bytes": 106083,
-      "sha256": "affd00707dc580490b45e0d2ff568d7687031972d69074caa3399f45beb090d5",
+      "sha256": "d0048d95fafa460a4f220981c7cc65195e9f66070576946f16c744e638b25a48",
       "excerpt": "ach party files a reply post-hearing brief. December 2, 2025 Each party files a statement of costs. December 16, 2025 Each party files a reply statement of costs. Footer menu Home About Services Cases Resources News &amp; Events Contact Us FOR STATES Role of Member States How to Join ICSID FOR JOB SEEKERS Jobs Internships FOR PARTIES Overview of Services ICSID Panels For Arbitrators Becoming an IC",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -71,7 +71,7 @@
       "final_url": "https://pca-cpa.org/en/news/public-hearing-on-jurisdiction-pca-case-no-2018-54-tennant-energy-llc-v-the-government-of-canada/",
       "content_type": "text/html",
       "bytes": 50078,
-      "sha256": "34132478769280700ca4fc5470743d55351a6bacf42d8afe570282d0aa81723a",
+      "sha256": "b0b247b4856bfde6ce0ef0534780f9ae9e4dd4ed6fc4d505ded62a8506ec2534",
       "excerpt": "Public Hearing on Jurisdiction: PCA Case No. 2018-54: Tennant Energy, LLC v. the Government of Canada | PCA-CPA Fran\u00e7ais English Other \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 Espa\u00f1ol P\u0443\u0441\u0441\u043a\u0438\u0439 Permanent Court of Arbitration Menu Fran\u00e7ais English Home About us Dispute Resolution Services Cases Resources Global Cooperation 12 November 2021 Public Hearing on Jurisdiction: PCA Case No. 2018-54: Tennant Energy, LLC v. the Government",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -84,7 +84,7 @@
       "final_url": "https://pca-cpa.org/en/news/public-hearing-on-jurisdiction-pca-case-no-2018-54-tennant-energy-llc-v-the-government-of-canada/",
       "content_type": "text/html",
       "bytes": 50078,
-      "sha256": "791085a9cafeb13fe892d5be9e50741060e5a2b9682e24345681d3ba2b7a1ee6",
+      "sha256": "048e6ab8eeaecf7e7c5c3924e6d6db7997cc0387ad692437af8a43f2574da22d",
       "excerpt": "Public Hearing on Jurisdiction: PCA Case No. 2018-54: Tennant Energy, LLC v. the Government of Canada | PCA-CPA Fran\u00e7ais English Other \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 Espa\u00f1ol P\u0443\u0441\u0441\u043a\u0438\u0439 Permanent Court of Arbitration Menu Fran\u00e7ais English Home About us Dispute Resolution Services Cases Resources Global Cooperation 12 November 2021 Public Hearing on Jurisdiction: PCA Case No. 2018-54: Tennant Energy, LLC v. the Government",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false
@@ -97,7 +97,7 @@
       "final_url": "https://pca-cpa.org/en/news/bilcon-of-delaware-et-al-v-canada/",
       "content_type": "text/html",
       "bytes": 48579,
-      "sha256": "c3b17cd4a3efc3867e2b1c0f0c1e9cb4be41c732415a9ef3ef50f8e1ef6dedd8",
+      "sha256": "fb2edc7a01dfecf0d7d596b6fba362a5bb01e2e1929948c96b07f5a3a5d63ece",
       "excerpt": "n 01 October 2013 Bilcon of Delaware et al. v. Canada Beginning on October 22, 2013, the hearing on jurisdiction and liability in an arbitration between Bilcon of Delaware et al. and the Government of Canada will be streamed live on the website of the Permanent Court of Arbitration (PCA). Click here to open the live feed in a new browser window. The hearing will be held in Toronto, Canada, and wil",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -110,7 +110,7 @@
       "final_url": "https://pca-cpa.org/en/news/bilcon-of-delaware-et-al-v-canada/",
       "content_type": "text/html",
       "bytes": 48579,
-      "sha256": "0910c31c3ea17f2d3180e07987b9c30ef0349668d5c7bf774734f0e7be62a529",
+      "sha256": "9f6ca415a32c6823bd4f5a08f1c9766dc39079e9703ca568835a8db88dc50263",
       "excerpt": "Bilcon of Delaware et al. v. Canada | PCA-CPA Fran\u00e7ais English Other \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 Espa\u00f1ol P\u0443\u0441\u0441\u043a\u0438\u0439 Permanent Court of Arbitration Menu Fran\u00e7ais English Home About us Dispute Resolution Services Cases Resources Global Cooperation 01 October 2013 Bilcon of Delaware et al. v. Canada Beginning on October 22, 2013, the hearing on jurisdiction and liability in an arbitration between Bilcon of Delaware et a",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false
@@ -123,7 +123,7 @@
       "final_url": "https://pca-cpa.org/en/news/mesa-power-group-llc-usa-v-government-of-canada/",
       "content_type": "text/html",
       "bytes": 48338,
-      "sha256": "5304303c1941aea5a2b3ab38b76f702177d7ed9b14655ad0f5ec84809a89ba52",
+      "sha256": "9c4ff6b528cae896a3a9d7e8adfef2a68fd38480176c651540aec749d16c739d",
       "excerpt": "",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false
@@ -136,7 +136,7 @@
       "final_url": "https://pca-cpa.org/en/news/mesa-power-group-llc-usa-v-government-of-canada/",
       "content_type": "text/html",
       "bytes": 48338,
-      "sha256": "ca0b3039e7763900db2a4b8062db260bcdf43439b5bff25b73fc1937ce6f6b8b",
+      "sha256": "86e9ea4c476ab4781429b2d1931c30b52a19169f93e72317ca552bc73e4c046c",
       "excerpt": "Mesa Power Group LLC (USA) v. Government of Canada | PCA-CPA Fran\u00e7ais English Other \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 Espa\u00f1ol P\u0443\u0441\u0441\u043a\u0438\u0439 Permanent Court of Arbitration Menu Fran\u00e7ais English Home About us Dispute Resolution Services Cases Resources Global Cooperation 15 October 2014 Mesa Power Group LLC (USA) v. Government of Canada PCA Case No. 2012-17: Mesa Power Group LLC (USA) v. Government of Canada Live Stream of the ",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false

@@ -811,6 +811,11 @@
         "outcome": "ok",
         "run": "2026-11-24"
       },
+      "https://www.scconline.com/blog/post/2026/12/07/gary-born-lecture-international-arbitration-quarter-century-review/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
+      },
       "https://www.youtube.com/shorts/-ZRoLCHqivM": {
         "at": "2026-07-13T15:44:09.443682+00:00",
         "outcome": "legacy"
@@ -876,6 +881,11 @@
       "https://www.iareporter.com/articles/analysis-icsid-ad-hoc-committee-rejects-perus-attempts-to-undo-tribunals-interpretation-of-mst-provision-finding-that-award-properly-identified-and-applied-customary-international/": {
         "at": "2026-07-20T15:07:41.474925+00:00",
         "outcome": "legacy"
+      },
+      "https://www.iareporter.com/articles/analysis-icsid-ad-hoc-committee-upholds-gabriel-resources-v-romania-award-seeing-no-due-process-violation-or-failure-to-disclose/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
       },
       "https://www.iareporter.com/articles/analysis-icsid-tribunal-declines-to-test-investors-nationality-at-the-time-of-alleged-breach-and-finds-that-matrimonial-property-is-protected-form-of-ownership-dismissing-georgias/": {
         "at": "2026-11-24T00:33:02.557321+00:00",
@@ -1184,6 +1194,11 @@
         "at": "2026-08-10T14:17:45.964749+00:00",
         "outcome": "legacy"
       },
+      "https://www.iareporter.com/articles/honduras-is-reportedly-involved-in-previously-undisclosed-renewable-energy-arbitration/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
+      },
       "https://www.iareporter.com/articles/honduras-ratifies-icsid-convention-anew-two-years-after-it-left-the-treaty/": {
         "at": "2026-07-20T15:07:41.474925+00:00",
         "outcome": "legacy"
@@ -1271,6 +1286,16 @@
         "outcome": "ok",
         "run": "2026-09-28"
       },
+      "https://www.iareporter.com/articles/icsid-tribunal-in-prospera-v-honduras-conducts-confidential-site-visit-of-disputed-charter-city/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
+      },
+      "https://www.iareporter.com/articles/icsid-tribunal-in-sinolam-v-panama-orders-state-to-suspend-extradition-of-claimants-chairman/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
+      },
       "https://www.iareporter.com/articles/icsid-tribunal-is-constituted-to-hear-austrian-trading-company-claims-against-ukraine/": {
         "at": "2026-07-13T15:44:09.443682+00:00",
         "outcome": "legacy"
@@ -1327,6 +1352,11 @@
       "https://www.iareporter.com/articles/indian-investors-challenge-full-tribunal-in-uncitral-arbitration-against-bosnia/": {
         "at": "2026-08-03T15:40:23.447046+00:00",
         "outcome": "legacy"
+      },
+      "https://www.iareporter.com/articles/indian-logistics-company-discloses-siac-arbitration-against-british-state-owned-entity-over-post-ma-dispute/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
       },
       "https://www.iareporter.com/articles/indias-supreme-court-dismisses-governments-bid-to-appeal-enforcement-of-treaty-awards-against-the-state-in-ravva-oil-field-dispute/": {
         "at": "2026-11-02T22:04:33.480730+00:00",
@@ -1471,6 +1501,11 @@
         "outcome": "ok",
         "run": "2026-10-19"
       },
+      "https://www.iareporter.com/articles/paris-court-of-appeal-annuls-order-that-granted-enforcement-to-lava-jato-related-award-against-brazil/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
+      },
       "https://www.iareporter.com/articles/paris-court-of-appeal-dismisses-bolivias-request-to-set-aside-253-million-usd-uncitral-award/": {
         "at": "2026-08-03T15:40:23.447046+00:00",
         "outcome": "legacy"
@@ -1479,6 +1514,11 @@
         "at": "2026-09-21T18:26:17.549906+00:00",
         "outcome": "ok",
         "run": "2026-09-21"
+      },
+      "https://www.iareporter.com/articles/parties-in-oil-and-gas-dispute-with-bulgaria-file-cross-security-for-costs-requests/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
       },
       "https://www.iareporter.com/articles/paulsson-steps-down-from-icsid-tribunal-hearing-port-concession-arbitration-between-swiss-investor-and-algeria/": {
         "at": "2026-09-21T18:26:17.549906+00:00",
@@ -1507,6 +1547,11 @@
       "https://www.iareporter.com/articles/power-plant-investor-files-for-provisional-measures-in-icsid-arbitration-against-panama-following-arrest-of-claimants-ceo/": {
         "at": "2026-08-03T15:40:23.447046+00:00",
         "outcome": "legacy"
+      },
+      "https://www.iareporter.com/articles/previously-undisclosed-ect-arbitration-dispute-with-the-uk-surfaces/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
       },
       "https://www.iareporter.com/articles/public-hearing-to-be-held-in-unclos-dispute-between-russia-and-ukraine/": {
         "at": "2026-12-01T03:29:37.531309+00:00",
@@ -1607,6 +1652,11 @@
         "at": "2026-08-03T15:40:23.447046+00:00",
         "outcome": "legacy"
       },
+      "https://www.iareporter.com/articles/saudi-investor-lodges-arbitration-against-egypt-invoking-oic-investment-agreement/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
+      },
       "https://www.iareporter.com/articles/scc-tribunal-reportedly-bifurcates-proceedings-in-politically-charged-arbitration-against-armenia/": {
         "at": "2026-06-22T17:28:18.632973+00:00",
         "outcome": "legacy"
@@ -1641,6 +1691,11 @@
       "https://www.iareporter.com/articles/singapore-court-orders-limited-production-of-private-correspondence-between-thai-state-owned-oil-company-and-its-counsel-in-siac-arbitration/": {
         "at": "2026-08-10T14:17:45.964749+00:00",
         "outcome": "legacy"
+      },
+      "https://www.iareporter.com/articles/singapore-court-upholds-registration-of-conoco-award-finding-that-venezuelas-icsid-denunciation-did-not-end-its-submission-to-jurisdiction-of-enforcement-court/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
       },
       "https://www.iareporter.com/articles/singapore-court-upholds-service-on-irans-nioc-in-proceedings-to-enforce-arbitral-award-finding-that-iranian-state-owned-oil-company-is-not-a-government-department/": {
         "at": "2026-11-16T22:42:46.255534+00:00",
@@ -2054,6 +2109,11 @@
       "https://icsid.worldbank.org/news-and-events/news-releases/alberta-petroleum-marketing-commission-v-united-states-america-icsid": {
         "at": "2026-06-16T21:59:27.957730+00:00",
         "outcome": "legacy"
+      },
+      "https://icsid.worldbank.org/news-and-events/news-releases/bank-nova-scotia-v-republic-peru-icsid-case-no-arb2230-hearing": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
       },
       "https://icsid.worldbank.org/news-and-events/news-releases/electricas-de-medellin-ingenieria-y-servicios-sas-v-republic-honduras": {
         "at": "2026-07-13T15:44:09.443682+00:00",
@@ -2798,6 +2858,11 @@
         "outcome": "ok",
         "run": "2026-10-26"
       },
+      "https://pca-cpa.org/en/news/pca-press-release-courtesy-visit-of-the-ministers-of-foreign-affairs-of-indonesia-and-the-netherlands/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
+      },
       "https://pca-cpa.org/en/news/pca-press-release-entry-into-force-of-the-host-country-agreement-between-the-permanent-court-of-arbitration-and-the-kingdom-of-bahrain/": {
         "at": "2026-06-16T21:59:27.957730+00:00",
         "outcome": "legacy"
@@ -2825,6 +2890,11 @@
         "at": "2026-11-24T00:33:02.557321+00:00",
         "outcome": "ok",
         "run": "2026-11-24"
+      },
+      "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2019-28-dispute-concerning-the-detention-of-ukrainian-naval-vessels-and-servicemen-ukraine-v-the-russian-federation-7/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
       },
       "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2022-13-kn-holding-llc-and-severgroup-llc-v-the-french-republic-2/": {
         "at": "2026-06-16T21:59:27.957730+00:00",
@@ -2889,6 +2959,11 @@
         "outcome": "ok",
         "run": "2026-12-01"
       },
+      "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand-7/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
+      },
       "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand/": {
         "at": "2026-09-14T13:57:16.666992+00:00",
         "outcome": "ok",
@@ -2940,6 +3015,11 @@
         "at": "2026-08-31T19:21:30.989947+00:00",
         "outcome": "keyword_only_by_design",
         "run": "2026-08-31"
+      },
+      "https://pca-cpa.org/en/news/re-election-of-pca-secretary-general/": {
+        "at": "2026-12-08T02:45:16.532761+00:00",
+        "outcome": "ok",
+        "run": "2026-12-08"
       },
       "https://pca-cpa.org/en/news/seminaire-consacre-a-la-langue-et-la-tradition-juridique-francaises-dans-les-procedures-administrees-par-la-cour-permanente-darbitrage/": {
         "at": "2026-11-24T00:33:02.557321+00:00",

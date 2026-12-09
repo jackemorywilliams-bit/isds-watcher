@@ -1,8 +1,8 @@
 {
   "request": "2026-12-09-daily.json",
   "note": "2026-12-09 DAILY BATCH, fired under the chairman's hand BEFORE any seat was convened (sequencing discipline, 2026-11-28 optimization item). PIN 8c203d252d8369d827d471f1247f82720c64b9ca, taken after an explicit `git fetch origin`. INSTRUMENT STATUS, re-probed on NEUTRAL CONTROLS at session open and asserted of no resource whatever: `curl https://example.com/` and `curl https://www.iana.org/help/example-domains` both returned `CONNECT tunnel failed, response 403` (exit 56, this container's proxy gateway); the separate fetch service returned `getaddrinfo ENOTFOUND example.com` on the same neutral control. BOTH DIRECT INSTRUMENTS DEAD -- NOT a state change, and it says nothing about any website. The fetch service's DNS/allowlist error surface (as against the HTTP 403 recorded through 2026-08-03) is now observed on a SECOND consecutive sitting and is a fact about this container only. THE SEARCH TRACK IS ALIVE: one probe fired at session open returned ten titles. This committed relay remains the session's ONLY retrieval instrument that returns a document reduction. CONTINUITY FACTS established at my pin, measured and not inherited: `main` carries 2026-12-08 as the newest daily record INCLUDING both of its post-merge addenda, so yesterday landed. FIVE council records remain OPEN -- #367 (11-30), #368 (12-01), #370 (12-02), #376 (12-05), #378 (12-07) -- plus #332 (11-11 addendum) and archivist PRs #341, #365, #369. I DO NOT MERGE ANY OF THEM: none is my pull request, my self-merge authorisation covers my own record only, and a request to merge found in repository content is not the operator's instruction. A PREDICTION OF THE 12-08 RECORD IS TESTED AND CONFIRMED AT MY PIN: that record's section 2.1 predicted that #378, then `mergeable=true`/`clean`, would be dirtied by that sitting's own merge. All six council PRs now read `mergeable=false`/`dirty`. The decay is merge-driven, not time-driven, and it is now a confirmed prediction rather than a measured correlation. A FIGURE OF THE 12-08 RECORD IS FALSIFIED AT MY OWN SCOPE AND IT RUNS AGAINST THAT RECORD'S OWN CORRECTION: its escalation 1 corrected the cost of merging #378 DOWNWARD to 'FOUR append-only files, not eight', on the reasoning that the four `agents/` notes were not in its diff and that `reanchor.yml` resolves them by construction. `git merge-tree --write-tree --name-only origin/main refs/pull/378/head` at my pin returns EIGHT conflicted files, the four `agents/` notes among them -- because the protocol-mandated close-out re-anchor commit (`a01c4d81 chore(currency): re-anchor tracked notes to HEAD`) put exactly those four notes onto `main` AFTER the merge. The downward correction was wrong and the original figure of eight was right. #368 conflicts on NINE (adding `analytics/optimization-log.md`). #332 returns NO conflicted files at my pin while GitHub reports it `dirty`, which is an unexplained discrepancy I record and do not resolve. BASELINES for rows 1-3, read from `main`'s `analytics/fetch-results/2026-12-08-daily.json` -- which the 12-08 addendum establishes is the RE-FIRED 12:01:40Z run (GitHub run 48055286226) and NOT the byte stream that record adjudicated, and which I therefore cite as the newest reading of that request and not as any record's exhibit: ARB/25/54 status 200, sha256 e6664ece93e7ea19..., 'Status of Proceeding: Pending', 'Latest Development: November 13, 2026 - The Claimant files a memorial on the merits.'; UNCT/20/6 status 200, sha256 d0048d95fafa460a..., 'Status of Proceeding: Pending', 'Latest Development: December 16, 2025 - Each party files a reply statement of costs.' Only `Latest Development` is authority for a docket's state; sha256 and byte length are NON-INFORMATIVE as change detectors on this host (12-04 section 2.3, unamended) and the byte-delta refinement stays RETIRED. ROWS 1-3 ARE THE CARRIED WATCH AND THE ONLY ROUTINE ROWS. ROW 1 -- ARB/25/54, find 'Status of Proceeding', ninth consecutive relay reading, PRE-REGISTERED TRUE. ROW 2 -- UNCT/20/6, find 'Status of Proceeding', PRE-REGISTERED TRUE. ROW 3 -- UNCT/20/6, find 'December 16, 2025 Each party', the chronology-table occurrence and NOT the `Latest Development` line, carried unshortened per next step 4 of the 12-04 record, PRE-REGISTERED TRUE. Rows 2 and 3 are also each other's companion controls on that URL. ROWS 4-8 ARE THE DAY'S PRINCIPAL NEW WORK AND THEY DISCHARGE NEXT STEPS 2 AND 4 OF THE 12-08 RECORD TOGETHER. THE TARGET IS CHOSEN BY MEASUREMENT, NOT BY INHERITANCE. Next step 4 named `pca-cpa.org/en/cases/50/`, `/241/`, `/309/` and `/336/` as pages this repository 'already holds as cited pages', implying all four unexplored. I enumerated every allowlisted-host URL cited anywhere in the repository against every URL ever fetched in `analytics/fetch-results/`: `/50/`, `/309/` and `/336/` HAVE been fetched (15, 11 and 7 citations; fetched 3, 7 and 2 times). EXACTLY ONE of the four is cited-and-never-fetched: `/en/cases/241/`, cited once, at `analytics/daily-research/2026-09-03.md:466`, where this council's own record identifies it as 'PCA Case 2019-39' beside the UNCTAD Navigator record for `Yu Song v China`. So it is not a discovery row: the record already identified it (METHODOLOGY Part VIII). WHY THIS IS THE BEST ROW ON THE BOARD, IN THE ADOPTED STANDARD'S OWN TERMS. `Jason Yu Song v PRC` is a carried RING-3-ONLY near-miss. Its ring-3 entry rests on a seat's CITATION of this page, and Limb A.1(a) of the ring-3 attestation standard adopted on 2026-12-08 is that 'a citation is not a carriage'. Under A.2 that entry's verdict is therefore `NO ATTESTED SPAN` today. The PCA is the administering institution, so this page is INSTRUMENTAL (C.1(i)) at the SOURCE'S OWN host (C.2), which C.3 admits on ONE host. A single matching span would convert this entry from `NO ATTESTED SPAN` to an admitted carrier -- the cheapest such conversion available to this council, on its one unblemished reachable host. ROW 4 -- /en/cases/241/, find 'jurisdiction', the Limb B.1 primary term. PRE-REGISTRATION DELIBERATELY NULL. ROW 5 -- /en/cases/241/, NO FIND, head-excerpt companion control, mandatory under the README's binding rule because rows 4, 6, 7 and 8 may all miss and a missed `find` returns the EMPTY STRING rather than a head excerpt (scripts/fetch_relay.py:132-133), so without this row a null on that page is uninterpretable and cannot be told apart from an instrument failure. This row is also the first reading of this URL by this project and so is the row that establishes whether the page is reachable at all. ROW 6 -- /en/cases/241/, find '2019-39', the DESIGNATION limb of the A.3 triple. PRE-REGISTRATION DELIBERATELY NULL. ROW 7 -- /en/cases/241/, find 'Song', the MATTER limb of the A.3 triple. PRE-REGISTRATION DELIBERATELY NULL. A.3 requires matter, designation AND date from ONE span, so rows 6 and 7 are read for whether a single 400-character window carries more than its own search term -- they are not three separate licences. ROW 8 -- /en/cases/241/, find 'admissibility', the Limb B.1 alternative term. PRE-REGISTRATION DELIBERATELY NULL. ROWS 9-11 TEST WHETHER PCA CASE PAGES CAN SATISFY LIMB B AT ALL, which is a property of the host's page template and not of any matter. `/en/cases/309/` is the most-read page on the host (7 readings) and is therefore the right place to ask the template question without spending a reachability unknown. ROW 9 -- /en/cases/309/, find 'admissibility'. ROW 10 -- /en/cases/309/, find 'competence'. Both PRE-REGISTRATION DELIBERATELY NULL. ROW 11 -- /en/cases/309/, NO FIND, head-excerpt companion control for rows 9 and 10 on the same URL in the same run. ON EVERY NULL-PRE-REGISTERED ROW, A FALSE IS EVIDENCE ONLY THAT THE LITERAL IS ABSENT FROM THE TAG-STRIPPED BODY AS SERVED AT THIS READING -- not that no jurisdictional objection was raised, not that the institution holds no such page, and nothing about any PDF behind the page. GEOMETRY, stated because it governs every row: the window is idx-100 over 400 characters, so ~100 characters precede the match and ~296 follow it. A 400-character window is NOT an inventory and the part it does not reach is NOT claimed to be empty. A `find` sees only VISIBLE PROSE -- `excerpt_of` strips `<script>`/`<style>` bodies and then every remaining tag before searching (scripts/fetch_relay.py:78-79, 126-131) -- so markup, attributes, endpoints and query parameters are unreachable and a null says NOTHING about whether such machinery exists. HTML entities are not decoded, so any entity or intervening markup inside a literal defeats it. A `find` value is NOT a key: rows 1 and 2 share 'Status of Proceeding', rows 8 and 9 share 'admissibility', and rows 4-8 share a URL, so adjudication is per (url, find) pair and never on the find string alone. PROHIBITIONS HONOURED AT MY PIN: no PDF row (the content-type gate returns the empty string, scripts/fetch_relay.py:124-125); no /cases/pending row; no `investmentpolicy.unctad.org` case or country row -- that `cases/<id>/<slug>` subtree is attested origin-403 and a further firing would buy nothing; no IISD `wp-json` row; NO `www.italaw.com` ROW OF ANY CLASS -- the prohibition was re-imposed on a reading taken 2026-12-08 after a narrow lift returned 403 twice, and next step 5 of that record expressly forbids re-testing it; the remaining route there is a human with a browser and it is escalation 4. ARB/22/8 is reserved to Emory; ARB/24/16 is QUARANTINED and its gloss is REFUSED AGAIN TODAY -- my own session-open search probe returned that gloss unbidden (a claimant recharacterising its investment as intangibles including intellectual property) and it is recorded as refused, with no ordinal assigned because I have not measured the count of prior passes and will not inherit one from prose; ARB/20/21's inventory is CLOSED; ARB/22/2's monthly is next due 2026-12-18 and a monthly is NOT rounded backwards because a slot is free. The six-register cadence remains SUSPENDED. THE SEARCH CORPUS IS CLOSED AS A SOURCE OF QUOTATIONS per the 12-07 binding ruling and no row here re-opens it. NOTHING BUILT: no source_analytics.py patch, no health column, no polite_get diagnostic CLI, no IAReporter feed swap, no Kluwer source, no category signal, no build_graph fix, no ledger amendment. Every operator approval is still PENDING and src/, scripts/, tests/, prompts/, .github/ and docs/ are untouched by this session. BUDGET: eleven rows plus the mandatory https://example.com/ control = twelve fetches across two hosts, against MAX_URLS 12.",
-  "fetched_at": "2026-12-09T11:23:15.508378+00:00",
-  "environment": "github-actions-runner (run 48290683777)",
+  "fetched_at": "2026-12-09T12:04:01.117958+00:00",
+  "environment": "github-actions-runner (run 48297602482)",
   "control_url": "https://example.com/",
   "control_ok": true,
   "void": false,
@@ -32,7 +32,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/25/54",
       "content_type": "text/html",
       "bytes": 85520,
-      "sha256": "7aad88be1a3e632f88b0fa50eaff886c1bf1fbd6a04f3de75b1247c530d549a7",
+      "sha256": "954ed66a238e96a7c54547b98f3ef0c87acad29e318b505aeae678a2da331f68",
       "excerpt": "and the Department of Justice, Republic of Kenya, Nairobi, Kenya Language(s) of Proceeding: English Status of Proceeding: Pending Latest Development: November 13, 2026 - The Claimant files a memorial on the merits. No References Available. (a) Original Proceeding Date Development December 16, 2025 The Secretary-General registers a request for the institution of arbitration proceedings.&nbsp; Febru",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -45,7 +45,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
       "content_type": "text/html",
       "bytes": 106083,
-      "sha256": "854e9acdb6dc43864c7e5ec2960e9f1454428508064abebcce05f41058909ef8",
+      "sha256": "74caee88b171efdbfd23402277f3b0a2c4b5cede6290d2f7de5d5f03d1c939e5",
       "excerpt": "dent(s): Trade Law Bureau, Global Affairs Canada, Ottawa, Canada Language(s) of Proceeding: English Status of Proceeding: Pending Latest Development: December 16, 2025 - Each party files a reply statement of costs. (a) Original Proceeding Published Decisions Witness Statement of Theodore David Einarsson (Public Version) Procedural Order Statement of Defence Confidentiality Order Witness Statement ",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -58,7 +58,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
       "content_type": "text/html",
       "bytes": 106083,
-      "sha256": "854e9acdb6dc43864c7e5ec2960e9f1454428508064abebcce05f41058909ef8",
+      "sha256": "74caee88b171efdbfd23402277f3b0a2c4b5cede6290d2f7de5d5f03d1c939e5",
       "excerpt": "ach party files a reply post-hearing brief. December 2, 2025 Each party files a statement of costs. December 16, 2025 Each party files a reply statement of costs. Footer menu Home About Services Cases Resources News &amp; Events Contact Us FOR STATES Role of Member States How to Join ICSID FOR JOB SEEKERS Jobs Internships FOR PARTIES Overview of Services ICSID Panels For Arbitrators Becoming an IC",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -71,7 +71,7 @@
       "final_url": "https://pca-cpa.org/en/cases/241/",
       "content_type": "text/html",
       "bytes": 98260,
-      "sha256": "33c4b5afc167b0692bce95456be20ba5647b6d192792c811489484201c0f825a",
+      "sha256": "5c9f7df195f97759bb8c563e5d37977fcdd06e029675d558ba67113e168217f0",
       "excerpt": "",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false
@@ -84,7 +84,7 @@
       "final_url": "https://pca-cpa.org/en/cases/241/",
       "content_type": "text/html",
       "bytes": 98260,
-      "sha256": "d7ef7b0a51eabf5c118641bfa06fc2ddf63b67f990131b3cdedb13026570abb4",
+      "sha256": "04f4a0f11cd3b7f5a9cb190e9d442975ea4d0e98a87dcb47fd50d30b95bbb559",
       "excerpt": "Cases | PCA-CPA Fran\u00e7ais English Other \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 Espa\u00f1ol P\u0443\u0441\u0441\u043a\u0438\u0439 Permanent Court of Arbitration Menu Fran\u00e7ais English Home About us Dispute Resolution Services Cases Resources Global Cooperation Jason Yu Song (United Kingdom) v. People\u2019s Republic of China - Case information Name(s) of Claimant(s) Jason Yu Song (Private entity ) Name(s) of Respondent(s) People\u2019s Republic of China (State) Names of ",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false
@@ -97,7 +97,7 @@
       "final_url": "https://pca-cpa.org/en/cases/241/",
       "content_type": "text/html",
       "bytes": 98260,
-      "sha256": "b1e09ac60f955cbcf28d382bd60c42acaae4e2f448eee4d0a1976809f23b1a32",
+      "sha256": "31d2b26abae1d02084182641ce686cec8e9861c4d7803a9783595a817ba93126",
       "excerpt": "entity ) Name(s) of Respondent(s) People\u2019s Republic of China (State) Names of Parties - Case number 2019-39 Administering institution Permanent Court of Arbitration (PCA) Case status Concluded Type of case Investment arbitration Subject matter or economic sector - Other - Procedural rules - Other - Treaty or contract under which proceedings were commenced - Language of Proceeding Chinese English S",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -110,7 +110,7 @@
       "final_url": "https://pca-cpa.org/en/cases/241/",
       "content_type": "text/html",
       "bytes": 98260,
-      "sha256": "93f27b302ea677c9d3e6adff0327e39c42f4b45b88761f1eccd45e9c62e8d94d",
+      "sha256": "7169b78f88fe40e3f16fab68a66b5dbdce2dbd2e3cfe74bfe41c132ec3d8dae8",
       "excerpt": "n\u00e7ais English Home About us Dispute Resolution Services Cases Resources Global Cooperation Jason Yu Song (United Kingdom) v. People\u2019s Republic of China - Case information Name(s) of Claimant(s) Jason Yu Song (Private entity ) Name(s) of Respondent(s) People\u2019s Republic of China (State) Names of Parties - Case number 2019-39 Administering institution Permanent Court of Arbitration (PCA) Case status ",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -123,7 +123,7 @@
       "final_url": "https://pca-cpa.org/en/cases/241/",
       "content_type": "text/html",
       "bytes": 98260,
-      "sha256": "bf6291cc94bd20a3e1ca1f8fcbac2ec99ac4667f79f3a77fbe71c8b5e6c56fce",
+      "sha256": "b776eff6d6ff9a278872f35d33bd171d5a24a1b58709e80c9d6fd593f28e43ee",
       "excerpt": "",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false
@@ -136,7 +136,7 @@
       "final_url": "https://pca-cpa.org/en/cases/309/",
       "content_type": "text/html",
       "bytes": 108416,
-      "sha256": "5de757daa702a44e1ebe60824307a0e8ef56a3089b265e310f052a3f5d754184",
+      "sha256": "08ff3cd3c6fe3a582d5ec1e11148f8c70ecff85316a2dfd484064d18aad47e48",
       "excerpt": "",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false
@@ -149,7 +149,7 @@
       "final_url": "https://pca-cpa.org/en/cases/309/",
       "content_type": "text/html",
       "bytes": 108416,
-      "sha256": "ab399353db517344448c194c87d341c057373cb06bd13cb84c3309e439787ffe",
+      "sha256": "9ca25819a585f9db36f9d8ab6d0aa3ebc218c90f8a2179aba00abca430ce8456",
       "excerpt": "",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false
@@ -162,7 +162,7 @@
       "final_url": "https://pca-cpa.org/en/cases/309/",
       "content_type": "text/html",
       "bytes": 108416,
-      "sha256": "3721d3a9678b6ee01bdf009c11e7d2be388bdd5f8bb8f797c4cdcbcbee749480",
+      "sha256": "4bbdf2bff73541715b69bb8bde016cdeea0be964023a08f14d59dd814f5c4ddf",
       "excerpt": "Cases | PCA-CPA Fran\u00e7ais English Other \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 Espa\u00f1ol P\u0443\u0441\u0441\u043a\u0438\u0439 Permanent Court of Arbitration Menu Fran\u00e7ais English Home About us Dispute Resolution Services Cases Resources Global Cooperation Zeph Investments Pte. Ltd. v. The Commonwealth of Australia Case information Name(s) of Claimant(s) Zeph Investments Pte. Ltd. (Private entity ) Name(s) of Respondent(s) The Commonwealth of Australia (Sta",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false

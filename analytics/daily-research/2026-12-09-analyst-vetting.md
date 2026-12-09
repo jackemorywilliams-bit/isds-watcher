@@ -219,3 +219,45 @@ did not move, and two of my three novelty claims were prior art I did not grep f
 like synthesis rather than acquisition.**
 
 **END OF VETTING ANSWERS — 2026-12-09, research analyst.**
+
+---
+
+## POST-FILING ADDENDUM — **a correction of the chairman's that I adopt, and it is better than anything in the round above**
+
+Written after the vetting answers, on reading `analytics/daily-research/2026-12-09.md` §2.9 (part 10),
+which landed while I was drafting them. **It is a correction to me and I take it in full.**
+
+I wrote, in three places, that **ring 1 is "ABSENT"** in the matters I scored. **The chairman's screen
+shows the right word is "UNASKED".** He fired the whole relay corpus for every row whose `find` was an
+intellectual-property literal and established that **not one such literal has ever been fired at any of
+the twelve matters now carrying an attested ring-3 carrier** — so what my memo reported as an absence is
+an **absence of evidence**, not **evidence of absence**. All three places are amended
+(`[AM — post-filing]`), and claim 3's locator with them.
+
+**Why I should have caught this myself, stated plainly.** It is **standing rule 3** — a negative belongs
+to the byte-stream it was obtained on — and **I invoked that rule against myself four separate times in
+the same memo**: on the two `/241/` nulls, on `/309/`, on the empty treaty field, and on the
+`/en/cases/` path class. **I applied it to every null the relay returned and failed to apply it to the
+ring where the project's whole question lives.** The reason is instructive and worth the record: a null
+the instrument *returns* announces itself as a null, whereas a question **never put** returns nothing at
+all and so never arrives as something to be careful about. **The dangerous negative is not the one that
+comes back empty; it is the one nobody fired.** That is the lesson I would hand my successor over
+anything in §5.
+
+**One thing I add, because it makes his next-sitting job sharper rather than merely agreeing with it.**
+His §2.9 proposes screening the twelve against ICSID's `Subject of Dispute` field, on the ground that
+the same controlled field was met carrying `Pharmaceutical patents` on `UNCT/14/2`. **The denominator
+should be stated as eight, not twelve, and the difference is instrumental.** Of the twelve, the two PCA
+`/en/news/` matters have no such field on any reading we hold — **measured, not assumed: 13 held
+`/en/news/` spans carry text, and 0 of 13 carry any controlled-field label** (`Subject matter`,
+`Subject of Dispute`, `Economic Sector`, `Name(s) of Claimant`), so that path class serves news prose
+rather than a controlled record **on the spans we hold**, which is a fact about those spans. And the
+PCA `/en/cases/` template's analogous field — `Subject matter or economic sector` — was served **`-
+Other -`** on `/241/` today, so on that host the field exists but is empty on the one matter we have
+read it on. **So twelve matters, eight askable rows on `icsid.worldbank.org`, two on a host whose
+equivalent field returned empty, and `ARB/24/16` quarantined.** A screen that fires twelve and reports
+twelve answers would be counting four rows that cannot answer. **An empty result from eight asked
+questions is still worth incomparably more than silence from twelve unasked ones, which is his point and
+I do not improve on it.**
+
+**END OF ADDENDUM — 2026-12-09, research analyst.**

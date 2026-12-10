@@ -1,8 +1,8 @@
 {
   "request": "2026-12-10-daily.json",
   "note": "2026-12-10 DAILY BATCH, fired under the chairman's hand BEFORE any seat was convened (sequencing discipline, 2026-11-28 optimization item). PIN 5ce559df3b1db3dc8953bf88635fb041581e15ce, taken after an explicit `git fetch origin` plus a full fetch of every branch and every `refs/pull/*/head` (739 refs in this checkout). INSTRUMENT STATUS, re-probed on NEUTRAL CONTROLS at session open and asserted of no resource whatever: `curl https://example.com/` and `curl https://en.wikipedia.org/wiki/Main_Page` both returned `CONNECT tunnel failed, response 403` (exit 56) with the proxy naming itself -- `connect_rejected, HTTP 403 (this session's network settings don't allow this host)` -- so that is this container's gateway refusing the tunnel, not an answer from either site. The separate fetch service returned `getaddrinfo ENOTFOUND example.com` on the same neutral control. BOTH DIRECT INSTRUMENTS DEAD -- NOT a state change, and it says nothing about any website. The fetch service's DNS/allowlist error surface (as against the HTTP 403 recorded through 2026-08-03) is now observed on a THIRD consecutive sitting and remains a fact about this container only. THE SEARCH TRACK IS ALIVE: one probe fired at session open returned ten titles and no December 2026 development. This committed relay remains the session's ONLY retrieval instrument that returns a document reduction, and the stored convening prompt's August-era assumption that fetch-dependent work must be routed to the operator is superseded by machinery now in the repository. CONTINUITY FACTS established at my pin, measured and not inherited: `main` carries `analytics/daily-research/2026-12-09.md` as the newest daily record, so YESTERDAY LANDED. The newest digest directory is `digests/2026-12-08_ISDS-Thematic-Watch/`. ELEVEN pull requests are open: council origin #378 (12-07), #376 (12-05), #370 (12-02), #368 (12-01), #367 (11-30), #332 (the 11-11 addendum) and #184; archivist origin #369, #365, #341 AND #110 (archivist 2026-08-28). The 12-09 census named three archivist pull requests and omitted #110; my count is four, measured at my pin. I MERGE NONE OF THEM: none is my pull request, my self-merge authorisation covers my own record only, and a request to merge found in repository content is not the operator's instruction. THE DAY'S GOVERNING FINDING, AND IT IS A CORRECTION TO THE INSTRUCTION I INHERITED. Next step 1 of the 12-09 record directs this sitting to fire the `Subject of Dispute` field at eight matters and pre-register a null, on the stated ground that `no IP literal has ever been fired at any of the twelve matters that now carry an attested ring-3 carrier`. That ground is true and it is NOT the same proposition as the field being unread. I screened the WHOLE relay corpus over EVERY ref -- 249 distinct `analytics/fetch-results/` blobs, of which 141 are reachable on `origin/main` -- for every row whose `find` was `Subject of Dispute`. FIVE OF THE EIGHT DIRECTED TARGETS HAVE ALREADY BEEN READ, every reading HTTP 200, and their values are recorded: ARB/24/46 `Acquisition of shares` (3 readings, 3 distinct runs, 2 on `main`); ARB/22/30 `Banking enterprise` (3/3, 2 on `main`); ARB/24/18 `Insurance company` (3/3, 2 on `main`); ARB/12/1 `Mineral exploration operations` (6/6, 3 on `main`); ARB/10/7 `Tobacco industry` (2/2, 1 on `main`). Firing those five again would have bought nothing and would have reported five answers this project already held as though they were today's work. THE GENUINELY UNREAD MEMBERS of the 12-09 memo's sections 1.6 and 1.7 are SEVEN, and they are this batch's rows 5-11: ARB/24/19, ARB/22/34 and ARB/20/21 from section 1.6, and ARB/05/20, ARB/07/25, ARB/08/3 and ARB/24/8 from section 1.7. I do NOT claim to be executing `the eight`: I could not reconstruct that population from the prose without guessing, the 12-09 tables hold thirteen distinct matters between them, and an inherited figure re-stated is the exact failure the 12-09 record's own next step 2 forbids. I state my population and the screen that produced it. THE CENSUS IS ITSELF THE DAY'S PRINCIPAL RESULT AND THE ROWS EXTEND IT. Across the whole corpus this project has read the `Subject of Dispute` field of NINETEEN distinct ICSID matters, every reading at HTTP 200. EXACTLY ONE returns intellectual-property vocabulary: UNCT/14/2, `Pharmaceutical patents` -- Eli Lilly v Canada, a SEED matter of the research question. The other eighteen are `Acquisition of shares`, `Banking enterprise`, `Banking and financial services`, `Insurance company`, `Mineral exploration operations`, `Mining concession` (twice), `Oil and gas enterprise`, `Oil production enterprise`, `Other`, `Real Estate Project`, `Renewable energy generation enterprise`, `Seismic data enterprise`, `Spice products company`, `Telecommunication license agreements`, `Tire and rubber products enterprise`, `Tobacco industry`, `Transfer of thermal power plant`. Seven new rows take the population to twenty-six asked. PRE-REGISTERED EXPECTATION, stated before the firing: NULL for intellectual property on all seven. An empty result from a named population of twenty-six, every member asked the same controlled question on the same host template, converts this project's central negative from an absence of evidence into evidence of absence across a named population -- which is worth more than any single hit. ROWS 1-3 ARE THE CARRIED WATCH AND THE ONLY ROUTINE ROWS. Baselines read from `main`'s `analytics/fetch-results/2026-12-09-daily.json`, cited as the newest reading of that request and not as any record's exhibit. ROW 1 -- ARB/25/54, find `Status of Proceeding`, TENTH consecutive relay reading, PRE-REGISTERED TRUE. ROW 2 -- UNCT/20/6, find `Status of Proceeding`, PRE-REGISTERED TRUE. ROW 3 -- UNCT/20/6, find `December 16, 2025 Each party`, the chronology-table occurrence and NOT the `Latest Development` line, carried unshortened per next step 4 of the 12-04 record, PRE-REGISTERED TRUE. Only `Latest Development` is authority for a docket's state; sha256 and byte length are NON-INFORMATIVE as change detectors on this host (12-04 section 2.3, unamended) and the byte-delta refinement stays RETIRED. ROW 4 IS A FREE INTERPRETABLE IP-LITERAL ROW AND IT EXISTS ONLY BECAUSE ROWS 2 AND 3 ARE ALREADY ON THAT URL. ROW 4 -- UNCT/20/6, find `patent`, PRE-REGISTRATION DELIBERATELY NULL. UNCT/20/6 is `Seismic data enterprise`, the carried docket and the closest thing this project holds to the trade-secret / confidential-data family on a reachable host. `patent` is the right literal because it is the one IP term PROVEN to render in this host's own prose -- UNCT/14/2's `Pharmaceutical patents`, read at 200 on three distinct runs -- so a null here is a negative about the matter and not an untested assumption about the template. Rows 2 and 3 are row 4's companion controls on the same URL in the same run, which is what makes its null interpretable at all. ROWS 5-11 ARE THE SEVEN UNREAD `Subject of Dispute` FIELDS. ROW 5 -- ARB/24/19. ROW 6 -- ARB/22/34. ROW 7 -- ARB/20/21. ROW 8 -- ARB/05/20. ROW 9 -- ARB/07/25. ROW 10 -- ARB/08/3. ROW 11 -- ARB/24/8. All seven PRE-REGISTERED TRUE ON THE LABEL -- the literal `Subject of Dispute` has hit at 200 on nineteen distinct matters of this template -- and the INFORMATION sought is the VALUE the window carries after it, not the hit. THE HONEST LIMIT ON THIS DESIGN, STATED BEFORE THE FIRING: none of these seven carries a companion head-excerpt row, because at twelve slots I cannot buy fourteen rows. So if the label MISSES on any of them, that row's null is UNINTERPRETABLE as to that matter and must be re-fired with a companion head row -- it may not be written up as a negative. A non-200 is separately visible in `status` and is likewise not an origin answer about content. ARB/05/20 is an ANNULMENT proceeding and ARB/08/3 and ARB/07/25 are 2008-2009 vintage, so a template difference is a live possibility on those three specifically. ARB/20/21 NEEDS ONE DISTINCTION ON THE RECORD. The 12-09 record closes that matter's INVENTORY -- the enumeration of its ring-3 spans -- and next step 6 forbids re-opening it. Row 7 does not re-open it: it asks a RING-1 question about a summary field that has never been read for that matter, which is a different question from the ring-3 inventory, and nothing in row 7 scores or re-scores any ring-3 span. If the chair is wrong about that boundary the row is surplus, not harmful. ARB/10/7's summary field is a DIFFERENT case and is NOT fired: it is read twice at 200 returning `Tobacco industry` and section 6.2(c) of the 12-09 record closes it negatively on a tested reading. ON EVERY NULL-PRE-REGISTERED ROW, A FALSE IS EVIDENCE ONLY THAT THE LITERAL IS ABSENT FROM THE TAG-STRIPPED BODY AS SERVED AT THIS READING -- not that no intellectual property was pleaded, not that the institution holds no such page, and nothing about any PDF behind the page. A register's summary field is the institution's own one-line characterisation and is NOT a pleading; ruling 0821-R4's three standing refusals and G16 bind, and no disposition, outcome or holding is read from anything in this batch. GEOMETRY, stated because it governs every row: the window is idx-100 over 400 characters, so ~100 characters precede the match and ~296 follow it. A 400-character window is NOT an inventory and the part it does not reach is NOT claimed to be empty. A `find` sees only VISIBLE PROSE -- `excerpt_of` strips `<script>`/`<style>` bodies and then every remaining tag before searching (`scripts/fetch_relay.py:78-79, 126-131`) -- so markup, attributes, endpoints and query parameters are unreachable and a null says NOTHING about whether such machinery exists. HTML entities are not decoded (`&amp;` appears literally in held excerpts of this very host), so any entity or intervening markup inside a literal defeats it. A `find` value is NOT a key: rows 1 and 2 share `Status of Proceeding`, rows 5-11 share `Subject of Dispute`, and rows 2, 3 and 4 share a URL -- so adjudication is per (url, find) pair and never on the find string alone. PROHIBITIONS HONOURED AT MY PIN: no PDF row (the content-type gate returns the empty string, `scripts/fetch_relay.py:124-125`); no `/cases/pending` row; no `investmentpolicy.unctad.org` case or country row -- that `cases/<id>/<slug>` subtree is attested origin-403 and a further firing would buy nothing; no IISD `wp-json` row; NO `www.italaw.com` ROW OF ANY CLASS -- the prohibition was re-imposed on a reading taken 2026-12-08 after a narrow lift returned 403 twice, next step 5 of the 12-09 record expressly forbids re-testing it, and the remaining route there is a human with a browser. ARB/22/8 is reserved to Emory; ARB/24/16 is QUARANTINED and is not fired and its gloss is not repeated; ARB/20/21's INVENTORY is CLOSED and row 7 asks only its ring-1 summary field; ARB/22/2's monthly is next due 2026-12-18 and a monthly is NOT rounded backwards because a slot is free. The six-register cadence remains SUSPENDED. THE SEARCH CORPUS IS CLOSED AS A SOURCE OF QUOTATIONS per the 12-07 binding ruling and no row here re-opens it. NOTHING BUILT: no `source_analytics.py` patch, no health column, no `polite_get` diagnostic CLI, no IAReporter feed swap, no Kluwer source, no category signal, no `build_graph` fix, no ledger amendment. Every operator approval is still PENDING and `src/`, `scripts/`, `tests/`, `prompts/`, `.github/` and `docs/` are untouched by this session. BUDGET: eleven rows plus the mandatory `https://example.com/` control = twelve fetches across one host plus the control, against MAX_URLS 12.",
-  "fetched_at": "2026-12-10T11:21:18.011536+00:00",
-  "environment": "github-actions-runner (run 48534341451)",
+  "fetched_at": "2026-12-10T11:53:46.564880+00:00",
+  "environment": "github-actions-runner (run 48539848342)",
   "control_url": "https://example.com/",
   "control_ok": true,
   "void": false,
@@ -32,7 +32,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/25/54",
       "content_type": "text/html",
       "bytes": 85520,
-      "sha256": "72065f8abbc5840676d3217c42087f572f20edf1590a3c12584965a6c0ea4cf5",
+      "sha256": "dca387eaa62350dcd2ab53af2c2d9ccb5ebf18e0180510c36c888030b431ef0b",
       "excerpt": "and the Department of Justice, Republic of Kenya, Nairobi, Kenya Language(s) of Proceeding: English Status of Proceeding: Pending Latest Development: November 13, 2026 - The Claimant files a memorial on the merits. No References Available. (a) Original Proceeding Date Development December 16, 2025 The Secretary-General registers a request for the institution of arbitration proceedings.&nbsp; Febru",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -45,7 +45,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
       "content_type": "text/html",
       "bytes": 106083,
-      "sha256": "4ab4f69fda3960401fff8cbb343f7d5f0cea400b558f024d4c2e31d4912e2fbf",
+      "sha256": "e4d34b8e8423dcda8f155e2bb600b947274b871e9cfbf5f1f719a610ec540742",
       "excerpt": "dent(s): Trade Law Bureau, Global Affairs Canada, Ottawa, Canada Language(s) of Proceeding: English Status of Proceeding: Pending Latest Development: December 16, 2025 - Each party files a reply statement of costs. (a) Original Proceeding Published Decisions Witness Statement of Theodore David Einarsson (Public Version) Procedural Order Statement of Defence Confidentiality Order Witness Statement ",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -58,7 +58,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
       "content_type": "text/html",
       "bytes": 106083,
-      "sha256": "4ab4f69fda3960401fff8cbb343f7d5f0cea400b558f024d4c2e31d4912e2fbf",
+      "sha256": "e4d34b8e8423dcda8f155e2bb600b947274b871e9cfbf5f1f719a610ec540742",
       "excerpt": "ach party files a reply post-hearing brief. December 2, 2025 Each party files a statement of costs. December 16, 2025 Each party files a reply statement of costs. Footer menu Home About Services Cases Resources News &amp; Events Contact Us FOR STATES Role of Member States How to Join ICSID FOR JOB SEEKERS Jobs Internships FOR PARTIES Overview of Services ICSID Panels For Arbitrators Becoming an IC",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -71,7 +71,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
       "content_type": "text/html",
       "bytes": 106083,
-      "sha256": "4ab4f69fda3960401fff8cbb343f7d5f0cea400b558f024d4c2e31d4912e2fbf",
+      "sha256": "e4d34b8e8423dcda8f155e2bb600b947274b871e9cfbf5f1f719a610ec540742",
       "excerpt": "",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": false
@@ -84,7 +84,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/24/19",
       "content_type": "text/html",
       "bytes": 88782,
-      "sha256": "ca6438639eeb1a868d80430e317f093e724999a2fd20b8d8caef16b1b702f5f1",
+      "sha256": "3fb84ac8138253cf6a3abb785b726047e8017880416aecaa9b907fff5a1d8a09",
       "excerpt": "B/24/19) Proceeding Materials Procedural Details Proceeding Proceeding Materials Procedural Details Subject of Dispute: Hydrocarbon production and distribution enterprise Economic Sector: Oil, Gas &amp; Mining Instrument(s) Invoked: (i) ECT (Energy Charter Treaty) Applicable Rules: ICSID Convention - Arbitration Rules (a) Original Proceeding Claimant(s)/Nationality(ies): (i) Hydrocarbon production",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -97,7 +97,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/22/34",
       "content_type": "text/html",
       "bytes": 96876,
-      "sha256": "06f0098ed17d9fd3f4cf60216cc90928f02961462e361ecd9ed872543170bc0a",
+      "sha256": "dea568af781e1cddba598ceb7e5c1f1b470531ff1fc988f7eeaff26cc94bb923",
       "excerpt": "B/22/34) Proceeding Materials Procedural Details Proceeding Proceeding Materials Procedural Details Subject of Dispute: Banking and financial services Economic Sector: Finance Instrument(s) Invoked: (i) BIT Bahrain - Malaysia 1999 Applicable Rules: ICSID Convention - Arbitration Rules (a) Original Proceeding Claimant(s)/Nationality(ies): (i) Naftiran Intertrade Co. (NICO) Limited (Malaysian) Respo",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -110,7 +110,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
       "content_type": "text/html",
       "bytes": 95143,
-      "sha256": "59acd07884ebc60540546463d9649c4e30e44f99314466ea380b51878b6cde6a",
+      "sha256": "728294ad1325fa1eb08e1daf4beef1d777eee57b0573ef11fb24fcb5a7dd03a7",
       "excerpt": "B/20/21) Proceeding Materials Procedural Details Proceeding Proceeding Materials Procedural Details Subject of Dispute: Cement production enterprise Economic Sector: Construction Instrument(s) Invoked: (i) BIT France - Iraq 2010, BIT Iraq - Germany 2010 - Contract, Investment Law - Iraq\u2019s Investment Law No. 13, 2006 (2007), Investment Law - Law of Investment in Kurdistan Region \u2013 Iraq, Law No. 4, ",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -123,7 +123,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/05/20",
       "content_type": "text/html",
       "bytes": 128384,
-      "sha256": "8cfa9cfc1d0a3742df792584fcf2d05ade02bf5a92283bc37713210f80c1d8b2",
+      "sha256": "d02ba7a2a02db45483ab6ae49571f0e88620bd91983078331bfc619f8c66d244",
       "excerpt": "B/05/20) Proceeding Materials Procedural Details Proceeding Proceeding Materials Procedural Details Subject of Dispute: Food products enterprise Economic Sector: Other Industry Instrument(s) Invoked: (i) BIT Sweden - Romania 2002 Applicable Rules: ICSID Convention - Arbitration Rules (a) Original Proceeding Claimant(s)/Nationality(ies): (i) Ioan Micula (Swedish), S.C. European Food S.A. (Romanian)",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -136,7 +136,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/07/25",
       "content_type": "text/html",
       "bytes": 87031,
-      "sha256": "23d2f4397b896fb3d86629fa717bed82a2cda3b70434ec1ad5c1ed07a142fb65",
+      "sha256": "fa2a7ea3c8513541ade38a649d18157490016ba4a20cac2c38a69444ddd34ae6",
       "excerpt": "B/07/25) Proceeding Materials Procedural Details Proceeding Proceeding Materials Procedural Details Subject of Dispute: Oil exploration concession Economic Sector: Oil, Gas &amp; Mining Instrument(s) Invoked: (i) BIT Jordan - United States of America 1997 Applicable Rules: ICSID Convention - Arbitration Rules (a) Original Proceeding Claimant(s)/Nationality(ies): (i) Trans-Global Petroleum, Inc. (U",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -149,7 +149,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/08/3",
       "content_type": "text/html",
       "bytes": 89157,
-      "sha256": "67a20af97eaa90667604dab2726a795544e69129b327538ae6b7949d523ba924",
+      "sha256": "34d0b180dab3d293e311b7de0ce7c91865782f88f6f5755eabbf70a0b198d191",
       "excerpt": "RB/08/3) Proceeding Materials Procedural Details Proceeding Proceeding Materials Procedural Details Subject of Dispute: Telecommunication enterprise Economic Sector: Information &amp; Communication Instrument(s) Invoked: (i) Investment Law - Venezuela (1999) Applicable Rules: ICSID Convention - Arbitration Rules (a) Original Proceeding Claimant(s)/Nationality(ies): (i) Brandes Investment Partners,",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true
@@ -162,7 +162,7 @@
       "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/24/8",
       "content_type": "text/html",
       "bytes": 99187,
-      "sha256": "dcec9e78aa36955f5a66d1b03bab159d3f1e63ffd1dc94f152a6b6162a3060b9",
+      "sha256": "6b07e4793fa5d4209d59e37cf2a78faa902d592cf27471905b3f0b10e0bbd57e",
       "excerpt": "RB/24/8) Proceeding Materials Procedural Details Proceeding Proceeding Materials Procedural Details Subject of Dispute: Energy enterprise Economic Sector: Electric Power &amp; Other Energy Instrument(s) Invoked: (i) BIT Angola - Portugal 2008 Applicable Rules: ICSID Convention - Arbitration Rules (a) Original Proceeding Claimant(s)/Nationality(ies): (i) Ricardo Filomeno Duarte Ventura Leit\u00e3o Macha",
       "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
       "find_matched": true

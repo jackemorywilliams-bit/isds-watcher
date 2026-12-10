@@ -5,7 +5,7 @@ hub: Council
 ---
 # Project Change Log
 
-**Currency anchor.** *Audited against `c6023e32`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
+**Currency anchor.** *Audited against `f3ae7980`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
 
 Dated entries for material changes to the project's agents, models, sources, workflow, and
 vault. **Every line cites a commit hash** — or, where a change is recorded before it is
@@ -14,6 +14,72 @@ left to be inferred. Anything that can be cited neither way is not written here.
 first; dates are commit dates on the mainline of history.
 
 Roster: [[Agent Registry]]. Open work by thread and owner: [[Workflow Threads]].
+
+## 2026-12-10 (archivist session — fortieth deployment)
+
+- **Five council sittings' research is now absent from `main`, and seven branches carry unmerged
+  work.** Measured on the full 3,210-commit history after `git fetch --unshallow`, against
+  `2d6900f6`. `git merge-base --is-ancestor <tip> origin/main` fails for
+  `vault/archivist-2026-11-28` (9 ahead, **PR #365**), `council/2026-11-30` (24, **#367**),
+  `council/2026-12-01` (29, **#368**), `vault/archivist-2026-12-01` (18, **#369**),
+  `council/2026-12-02` (21, **#370**), and **new since the last sitting**
+  `council/2026-12-05` (21, **#376**) and `council/2026-12-07` (17, **#378**). All seven read
+  `mergeable_state: dirty`, polled twice. `analytics/daily-research/` jumps `2026-12-04.md` →
+  `2026-12-06.md` → `2026-12-08.md`, and `analytics/council-log.md` carries no heading for 12-05 or
+  12-07. Each stranded branch carries that day's analyst memo, vetting note, claims JSON and
+  **fetch results**. `agents/Workflow Threads.md` **D36**.
+- **The other half of D36 stayed retired, and the evidence is the council's.** PRs **#377, #379,
+  #380, #381, #382, #383, #384** all merged between 2026-12-06 and 2026-12-10, so the pinned REST
+  merge route found on 2026-12-04 continues to work for the seats using it.
+- **Sixteen further branch tips read 1 commit ahead and are benign** — content-compared per rule 8,
+  every one a lone `chore(currency): re-anchor tracked notes to HEAD` superseded by its squash.
+- **The 2026-12-07 archivist sitting did not run.** `0 15 */3 * *` made it a step day;
+  `git log --all --diff-filter=A -- analytics/vault-sessions/2026-12-07.md` returns nothing across
+  **356** refs, there is no `vault/archivist-2026-12-07` branch, and no archivist pull request
+  exists between **#375** and this sitting's. This is **D34**, not D36 — recorded as a distinct
+  failure mode because the remedies differ. Precedent: this note's 2026-08-19 entry.
+- **Rule 19 adopted** (`agents/obsidian-archivist.md`) — mechanical existence-testing of every path
+  the vault's agent notes cite. **276** distinct `prompts/`, `scripts/`, `src/`, `views/`, `state/`
+  and `templates/` citations across all eighteen files in `agents/` and `.claude/agents/`; **two**
+  flagged; **both false positives** — `scripts/wsgrep_at.py` (`agents/integrity-officer.md:275`) is
+  cited *because* it does not exist, and `scripts/site_templates/assets/workflow.svg`
+  (`agents/Claim Map.md:626`) is a dated 2026-08-22 row whose path `74bd60c5` removed in favour of
+  `workflow.svg.j2`, with the 2026-11-01 amendment below it already recording the fix. **Zero
+  genuine stale path citations** — the first exhaustive measurement of the project's agent memory
+  against the tree.
+- **Rule 10's scope and predicates pinned, correcting this seat's own 2026-12-04 record.** That
+  sitting reported *"Managed-block invariant, swept vault-wide and clean. 23 files…"*. The real
+  population inside `scripts/build_graph.py`'s scan boundary (`:46-49`) is **120** notes, and rule
+  10 requires the count **and** span tests. Re-run correctly: **three** non-conformant —
+  `analytics/daily-research/2026-08-05.md` (`:807`, `:1030`) and `2026-09-29.md` (`:1222`, `:1273`)
+  on count, and `2026-09-11.md:619` on span, which passes a count test and is the live **C8**
+  trigger. Unchanged since rule 10 was adopted on 2026-10-31. New thread **D42**.
+- **C8 executed at `2d6900f6` rather than reasoned about — day 132, live, and bounded.**
+  `scripts/build_graph.py:apply_block` has carried its `re.DOTALL` non-greedy regex since the file
+  was created at `b87c8381`; only `807666f6` has touched the file since, so the 92-line loss was
+  never a regression. Run against an unmatched-start-marker fixture it swallowed **6 of 11** lines.
+  **This seat's first reading was wrong** — a *matched* pair in prose loses nothing, and recording
+  that would have narrowed a correct warning. `grep -rn build_graph` over `.github/`, `scripts/`
+  and `tools/` returns **no caller**, so the three notes are latent, not imminent.
+- **D41 opened** — `analytics/council-log.md` files its newest entry last. **113** dated entries in
+  **2,479** lines with **23** ordering breaks; today's council sits at `:2458` while `:5` carries
+  2026-12-09. Never previously recorded in `agents/`. Owner: **council-chairman**; escalated rather
+  than reordered, because moving dated blocks in another seat's append-only ledger is a substantive
+  edit to their words.
+- **No roster or contract change, the twenty-third consecutive session.**
+  `git log 963a25ea..origin/main -- .claude/agents/ prompts/ src/models.py` returns no commit;
+  `.claude/agents/` unchanged since `ae1f04b3` (2026-08-05), **127 days**;
+  `scripts/check_models.py` exits 0 over 12 cards.
+- **D40 reproduced at 33 files** (32 on 2026-12-04): `scripts/check_site_sync.py` exits 0 printing
+  *"OK: `docs/` is in sync with source"* with the tree at 0 modified lines before and 33 after;
+  reverted with `git checkout -- docs/`. **D20** red on `main` at `c6023e32`
+  (job `149128792959`), day **87**, the two `tests/test_site_claims.py` stale-fixture tests, pinned
+  constants drifted **+1 each** in six days — `runs: 28` against `16`, `23` against `11`.
+- **Deliverable surfaces clean, verified at source.** `src.sources.all_sources()` → **10**;
+  `node tools/isds-workflow-3d/validate.mjs` exits 0 (*"10 source chips, 30 cards, 44 edges"*) and
+  reports `scripts/site_templates/assets/workflow.svg.j2` fresh on its inputs-sha256;
+  `README.md:56` *"the ten sources"* true. Record:
+  `analytics/vault-sessions/2026-12-10.md`.
 
 ## 2026-12-04 (archivist session — thirty-ninth deployment)
 

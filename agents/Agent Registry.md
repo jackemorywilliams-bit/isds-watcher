@@ -566,6 +566,52 @@ table rather than restate the list from memory.
 
 ## Change log
 
+- **2026-12-10 (archivist session — fortieth deployment)** — **No roster change and no contract
+  change, the twenty-third consecutive session.** Audited against `2d6900f6` (`origin/main`) on the
+  complete **3,210**-commit history after `git fetch --unshallow`; the clone arrived shallow at
+  **152** with `HEAD` detached, the **thirty-second** consecutive recurrence. **The currency query
+  was run from `963a25ea`, the anchor of the last sitting that LANDED (2026-12-04), not from the
+  machine anchor** — which reads `c6023e32`, today's council merge, and measures nothing about this
+  seat. True window **112** commits. **D10**, twelfth session running, and the warning at the head
+  of this note is why.
+  **No contract drift.** `git log 963a25ea..origin/main -- .claude/agents/ prompts/ src/models.py`
+  returns **no commit**; `.claude/agents/` unchanged since `ae1f04b3` (2026-08-05), **127 days**.
+  All nine definitions re-read against their vault notes. `src/models.py` unchanged:
+  `CHAIRMAN_MODEL`/`HEAVY_MODEL` `claude-opus-5`, `UTILITY_MODEL`/`FALLBACK_MODEL`
+  `claude-opus-4-8`, `DIGEST_CLASSIFIER_MODEL` `claude-haiku-4-5-20251001`.
+  `scripts/check_models.py` exits **0** over 12 flowchart cards. **No model drift.**
+  - **D6, tenth observation — and it stays an observation.** `get_session` returns
+    `configured_model`, `session_context.model` and `external_metadata.last_served_model` all as
+    `claude-opus-5`, against `.claude/agents/obsidian-archivist.md:3` stating Claude Opus 4.8.
+    **Model lines stay as written**, per 2026-08-16 and settled 2026-10-04: the routine's model
+    comes from the trigger and the definition governs the subagent seat.
+  - **D5 re-run, still 1 of 9**, measured file by file: only
+    `.claude/agents/integrity-officer.md` names its own vault note. Day **119**.
+  - **The sitting of 2026-12-07 did not happen.** `0 15 */3 * *` made it a step day; there is no
+    record for it on any of **356** refs, no branch, and no archivist PR between **#375** and this
+    one. **D34, not D36** — and distinguishing the two mattered, because the remedies differ.
+  - **Rule 19 adopted** in [[obsidian-archivist]] — every path the vault's agent notes cite is
+    existence-tested mechanically, and every flag is read before it is written up. **276**
+    citations across all eighteen files in `agents/` and `.claude/agents/`; **two** flagged;
+    **both false positives**, one a deliberately-cited non-existent file (integrity-officer
+    taxonomy 29), one a dated 2026-08-22 row whose path `74bd60c5` later removed. **Zero genuine
+    stale path citations in the project's agent memory** — the first exhaustive measurement of that.
+  - **Rule 10's scope and predicates pinned, against this seat's own prior sitting.** The
+    2026-12-04 sweep ran the count test over **23** files and reported *"swept vault-wide and
+    clean"*; the real boundary is **120** notes and the rule requires count **and** span. Re-run
+    correctly: **three** non-conformant notes, the same three rule 10 was adopted on forty days ago.
+    [[Workflow Threads]] **D42**.
+  - **D41 opened** — `analytics/council-log.md` carries its newest entry last. Owner:
+    council-chairman. Not previously in the vault.
+  - **Deliverable-drift sweep, clean and checked at source, not by commit count.** Across the
+    112-commit window `README.md`, `METHODOLOGY.md`, `COUNCIL.md`, `scripts/site_templates/`,
+    `prompts/`, `scripts/`, `.github/`, `moc/` and `views/isds-workflow-3d/workflow.json` moved
+    **zero** times; `docs/` once (`8d17f310`, automated weekly digest) and `HANDOFF.md` once
+    (`ec40ceda`, the 12-04 sitting's own). `src.sources.all_sources()` returns **10**;
+    `node tools/isds-workflow-3d/validate.mjs` exits 0 at 10 chips / 30 cards / 44 edges and reports
+    the SVG template fresh; `README.md:56` *"the ten sources"* true.
+  - **D40 reproduced at 33 files** (was 32), reverted with `git checkout -- docs/`. **D20** red on
+    `main` at `c6023e32`, day **87**, pinned constants drifted +1 each in six days.
 - **2026-12-04 (archivist session — thirty-ninth deployment)** — **No roster change and no
   contract change, the twenty-second consecutive session.** Audited against `963a25ea`
   (`origin/main`) on the complete **3,097**-commit history after `git fetch --unshallow`; the clone

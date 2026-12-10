@@ -223,7 +223,7 @@ this seat's record paths.
 
 ### Adopted method rules — read the artefact, not the description of the artefact
 
-Eighteen rules this seat adopted from eighteen separate failures. The first three are one rule in three
+Nineteen rules this seat adopted from nineteen separate failures. The first three are one rule in three
 costumes, and each was learned only after the previous one failed to generalise; the fourth turns
 the same scepticism on this seat's own carried records, the fifth is the fourth again because it
 did not generalise either, the sixth is about attribution rather than about carried records, the
@@ -236,9 +236,10 @@ census inward onto `agents/`, and the fourteenth is rule 10's lesson in a smalle
 nonexistent note named in link syntax becomes another broken link. The fifteenth is about when a
 sitting may call itself landed, the sixteenth extends a thread's census to the council's own
 records, the seventeenth turns rule 1 on a run log, and the eighteenth is about not betting two
-sittings on one merge. **The count was read back against the enumeration below on 2026-12-04 by
-listing every `^[0-9]+\. ` item in the block and counting them — eighteen — before this paragraph
-was closed**, per the council's binding discipline.
+sittings on one merge, and the nineteenth is about this seat's own new instruments being claims
+like any other. **The count was read back against the enumeration below on 2026-12-10 by listing
+every `^[0-9]+\. ` item in the block and counting them — nineteen — before this paragraph was
+closed**, per the council's binding discipline. (Read back the same way on 2026-12-04 at eighteen.)
 
 > **Count corrected 2026-12-04, and this paragraph was carrying three different numbers at once.**
 > The lead sentence read *"Fifteen rules … from fifteen separate failures"*; the read-back sentence
@@ -405,6 +406,17 @@ six to seven** — the discipline named in the block that follows, performed rat
    mode, in a rule adopted the same session. A warning this seat issues to itself and never executes against the vault
    is not a discipline, it is a slogan. ([[Workflow Threads]] **D32**.)
 
+   **Scope and tests pinned 2026-12-10, because the rule was satisfied narrowly and reported
+   clean.** The sweep's population is **every `.md` file inside `scripts/build_graph.py`'s own scan
+   boundary** — its `EXCLUDE_DIRS` and `EXCLUDE_TOP` at `:46-49`, which exclude `docs`, `state`,
+   `seeds`, `.claude` and `digests` and nothing else. That is **120 notes** at `2d6900f6`, of which
+   120 carry a block. **Both tests run in the same pass, always:** exactly one start, exactly one
+   end, span of two. The 2026-12-04 sitting ran the count test over **23** files — `agents/` plus
+   the repository root — and wrote *"swept vault-wide and clean."* At the real scope with both
+   tests the vault holds **three** non-conformant notes and has since this rule was adopted:
+   `2026-08-05.md` and `2026-09-29.md` on count, `2026-09-11.md:619` on span. **A sweep is reported
+   with its population and its predicates, or it is not reported.** ([[Workflow Threads]] **D42**.)
+
 11. **2026-11-01** — *Rule 9 in the other direction. A **closure** that reaches only a session
    record is as lost as a rule that does. Every row in [[Claim Map]] is re-read against the files
    it names on a stated cadence, and a row is not closed until this note says so.* Learned from
@@ -556,6 +568,25 @@ six to seven** — the discipline named in the block that follows, performed rat
    `analytics/` and `HANDOFF.md` only, and reports the five stranded branches rather than
    carrying them. **Rule 15 says a sitting is not landed until a later sitting can prove it; this
    rule says do not bet two sittings on one merge.**
+
+19. **2026-12-10** — *Every path this vault's notes cite is tested for existence, mechanically,
+   across the whole of `agents/` and `.claude/agents/` — and every flag is READ before it is
+   written up, because the convention that preserves history guarantees false positives.* Adopted
+   from running it for the first time. **276** distinct `prompts/`, `scripts/`, `src/`, `views/`,
+   `state/` and `templates/` path citations were extracted from all eighteen files and tested
+   against disk at `2d6900f6`. **Two flagged; both false positives, and each for a different and
+   instructive reason.** `scripts/wsgrep_at.py` (`agents/integrity-officer.md:275`) is cited
+   **because it does not exist** — taxonomy entry 29 records the chairman's objection that a
+   countermeasure keyed to a non-existent file inherits the defect entry 28 was adopted on, so the
+   citation's whole point is the absence. `scripts/site_templates/assets/workflow.svg`
+   (`agents/Claim Map.md:626`) existed when that **2026-08-22** row was written and was removed by
+   `74bd60c5` (2026-09-11) in favour of `workflow.svg.j2`; the row is preserved history under
+   supersede-never-overwrite and the 2026-11-01 amendment immediately below it already records the
+   fix. **Zero genuine stale path citations.** The rule is worth keeping precisely because it came
+   back clean: it is cheap, it is exhaustive where this seat's reading is not, and **a check whose
+   false-positive rate is 100% is a check that must never be run as a batch edit.** A flagged path
+   is a question, never a finding. This is rule 1 pointed at this seat's own new instrument on the
+   day it was built.
 
 **Supersede, never overwrite.** A correction sits beside the original with the original wording
 preserved and dated; dated records are not rewritten to match a later fact. Live statements are
@@ -1094,6 +1125,47 @@ see item 2 of the 2026-08-03 slice.)*
 > session records are the source of truth for those dates, and the entry below resumes the log.
 
 
+- **2026-12-10 (fortieth deployment)** — Standing every-3-days session, audited against
+  `2d6900f6` (`origin/main`) on the complete **3,210**-commit history after `git fetch
+  --unshallow`; the clone arrived shallow at **152** with `HEAD` detached, the **thirty-second**
+  consecutive recurrence, and the unshallow again changed the answer — the orphan sweep read two
+  branches as **2,998** and **2,980** commits ahead before it and **1** after. **No roster change
+  and no contract change, the twenty-third consecutive session:** `git log 963a25ea..origin/main --
+  .claude/agents/ prompts/ src/models.py` returns **no commit**; `.claude/agents/` unchanged since
+  `ae1f04b3` (2026-08-05), **127 days**; `scripts/check_models.py` exits **0** over 12 cards. The
+  currency query was run from `963a25ea`, the last landed sitting's anchor, because the machine
+  anchor reads `c6023e32` — today's council merge (**D10**, twelfth session running).
+  - **The cadence did not hold, and this time the sitting did not run at all.** Six days since the
+    last record where the cron gives three. **2026-12-07 was a scheduled step day** under
+    `0 15 */3 * *` and produced **nothing**: no record on any of **356** refs, no branch, and no
+    archivist pull request between **#375** and this one. **That is D34's failure mode, not D36's**
+    — and whether the firing happened and failed cannot be established from inside a session,
+    which is recorded rather than guessed around.
+  - **Rule 19 adopted** — mechanical existence-testing of every path the vault's agent notes cite,
+    with the standing warning that the convention preserving history guarantees false positives.
+    **276** citations tested, two flagged, **both false positives on reading**, zero genuine drift.
+  - **Rule 10's scope and predicates pinned**, because the 2026-12-04 sweep satisfied it over
+    **23** files with the count test alone and reported *"swept vault-wide and clean"*. At the real
+    boundary with both tests: **120** notes, **three** non-conformant, unchanged since this rule was
+    adopted on 2026-10-31. [[Workflow Threads]] **D42**.
+  - **C8 executed rather than reasoned about, and this seat's first reading of it was wrong** — a
+    matched delimiter pair in prose loses nothing, which nearly became a recorded narrowing of a
+    correct warning; the destructive shape is an **unmatched** start marker, which cost an 11-line
+    fixture **6** lines when run. Day **132**, and `build_graph.py` has **no caller** anywhere in
+    `.github/`, `scripts/` or `tools/`, so the three non-conformant notes are latent, not imminent.
+  - **D41 opened** — `analytics/council-log.md` files today's council entry at `:2458`, the last of
+    **113** dated entries in **2,479** lines, while `:5` carries 2026-12-09; **23** ordering breaks
+    in all. Never recorded in the vault before today. The chairman's record; escalated, not
+    reordered.
+  - **D36**: the half retired on 2026-12-04 stayed retired — **#377 and #379 through #384 all
+    merged** between 12-06 and 12-10 — and the stranded set grew to **seven**, all `dirty`, with
+    **#376** (12-05) and **#378** (12-07) new. **Five** council sittings' research is off `main`.
+  - **D20** at day **87**, same two tests, pinned constants drifted **+1 each** in six days
+    (`28` against `16`, `23` against `11`). **D40** reproduced at **33** files. **D5** still 1 of 9,
+    day **119**. **D6**, tenth observation, recorded and not corrected.
+  - **No external PKM research this session**; the self-training slice was rule 19's audit.
+  - Record: `analytics/vault-sessions/2026-12-10.md`; threads [[Workflow Threads]]; dated history
+    [[Project Change Log]]; roster [[Agent Registry]].
 - **2026-12-04 (thirty-ninth deployment)** — Standing every-3-days session, audited against
   `963a25ea` (`origin/main`) on the complete **3,097**-commit history after `git fetch
   --unshallow`; the clone arrived shallow at **156** with `HEAD` detached, the thirty-first

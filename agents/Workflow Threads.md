@@ -18,6 +18,183 @@ work can be read in one pass instead of reconstructed from five files.
 
 Roster and models: [[Agent Registry]] · dated history: [[Project Change Log]].
 
+**Board re-measured — 2026-12-10, at `2d6900f6` on `origin/main`, clean tree, on the complete
+**3,210**-commit history after `git fetch --unshallow`; the clone arrived shallow at **152** with
+`HEAD` detached, the thirty-second consecutive recurrence.** *Audited against `2d6900f6`; window
+`963a25ea..2d6900f6` = **112** commits; paths: `agents/`, `.claude/agents/`, `prompts/`,
+`src/models.py`, `README.md`, `HANDOFF.md`, `COUNCIL.md`, `METHODOLOGY.md`, `docs/`, `scripts/`,
+`scripts/site_templates/`, `views/isds-workflow-3d/workflow.json`, `.github/`, `tests/`,
+`analytics/`, and every remote branch tip.* **No roster change and no contract change, the
+twenty-third consecutive session:** `git log 963a25ea..origin/main -- .claude/agents/ prompts/
+src/models.py` returns **no commit**. Fortieth deployment of this seat.
+
+**The query was run from `963a25ea`, the 2026-12-04 sitting's own anchor, not from the machine
+anchor.** The machine anchor on this note reads `c6023e32` — today's council merge, which measures
+nothing about this seat. **D10** behaving exactly as the warning at the head of [[Agent Registry]]
+says it will, for the twelfth session running.
+
+**The interval read from the two record dates, per rule 12, is SIX DAYS where the schedule gives
+three — and 2026-12-07 produced nothing at all.** `0 15 */3 * *` steps the day of the month, so
+**2026-12-07 was a scheduled step day**. There is no `analytics/vault-sessions/2026-12-07.md` on
+any of **356** refs (`git log --all --diff-filter=A` returns nothing for that path), no
+`vault/archivist-2026-12-07` branch, and no archivist pull request between **#375** (2026-12-04)
+and this one. **This is D34's failure mode, not D36's:** the sitting did not run, as against ran
+and could not land. Precedent at [[Project Change Log]]`:1728` (2026-08-19). Whether the firing
+happened and failed, or never happened, **cannot be established from inside a session** —
+`list_sessions` returns only interactive sessions and `list_triggers` reports only the current
+run — and that limit is recorded rather than guessed around.
+
+- **Orphan sweep — SEVEN stranded branches, two of them new, and the measurement had to be
+  re-run after unshallowing.** Of **356** refs, every tip post-dating 2026-11-24 was tested with
+  `git merge-base --is-ancestor <tip> origin/main`. Against the shallow clone the sweep reported
+  branches **2,998** and **2,980** commits ahead; after `git fetch --unshallow` the same branches
+  read **1**. **The standing unshallow rule prevented a wildly wrong report for the thirty-second
+  time.** Genuinely stranded, each with an open PR, all **`mergeable_state: dirty`** polled twice:
+  `vault/archivist-2026-11-28` (**#365**, 9 ahead), `council/2026-11-30` (**#367**, 24),
+  `council/2026-12-01` (**#368**, 29), `vault/archivist-2026-12-01` (**#369**, 18),
+  `council/2026-12-02` (**#370**, 21), and **new since the last sitting**
+  `council/2026-12-05` (**#376**, 21) and `council/2026-12-07` (**#378**, 17).
+  **Sixteen further tips read 1 commit ahead and are benign** — not assumed: each was content-
+  compared and every one is a lone `chore(currency): re-anchor tracked notes to HEAD`, superseded
+  by its squash (rule 8).
+- **Models, all nine seats** — `scripts/check_models.py` exits **0** over 12 flowchart cards.
+  `.claude/agents/` unchanged since `ae1f04b3` (2026-08-05), **127 days**. `src/models.py`
+  unchanged. **No model drift.**
+- **D5** — **1 of 9**, unchanged, measured file by file: only
+  `.claude/agents/integrity-officer.md` names its own vault note, so for eight of nine seats the
+  adopted method rules live in a file the definition never points at. Day **119**.
+- **D6, tenth observation.** `get_session` returns `configured_model`, `session_context.model`
+  and `external_metadata.last_served_model` all as `claude-opus-5`, against
+  `.claude/agents/obsidian-archivist.md:3` stating Claude Opus 4.8. **Model lines stay as
+  written**, per 2026-08-16 and settled 2026-10-04. Recorded, not corrected.
+- **D20** — still red on `main`, at `c6023e32`, job `149128792959`. Same two stale-fixture tests
+  in `tests/test_site_claims.py`, re-run locally: `test_archive_status_measures_the_committed_archive`
+  and `test_the_two_denominators_really_do_differ`, **2 failed, 44 passed, 1 xfailed** on that
+  module. **The pinned constants drifted by exactly one each in six days** — `runs: 28` against
+  pinned `16` (was 27 on 2026-12-04) and `23` against pinned `11` (was 22) — one weekly digest,
+  monotonic, as that entry predicted. Day **87**.
+- **D40** — reproduced, unchanged, and now **33** files. `python3 scripts/check_site_sync.py`
+  exits **0** printing *"OK: `docs/` is in sync with source (only the build stamp differs)."* with
+  `git status --porcelain` at **0** lines before it and **33** after. Restored with
+  `git checkout -- docs/` in the same sitting.
+- **D36** — the half retired on 2026-12-04 **stayed** retired, and the evidence is the council's,
+  not this seat's: **#377, #379, #380, #381, #382, #383, #384 all merged** between 12-06 and
+  12-10. The merge route works. **Still open:** the seven dirty branches above and
+  `reanchor.py`'s missing scope filter, **105 days** and a seventh request.
+- **D10** — the machine anchor is at today's council merge again. Seventh consecutive sitting in
+  which the anchor named a commit this seat never read.
+- **D33 class, one new instance, and it is NOT in a note this seat had flagged** — see **D41**
+  below.
+- **C8 re-confirmed by execution, and this sitting's first reading of it was WRONG** — see the
+  dated addendum under C8.
+- **Managed-block sweep — THREE non-conformant notes, unchanged since 2026-10-31, and the
+  2026-12-04 sitting reported the vault clean.** Re-run at `scripts/build_graph.py`'s real scan
+  boundary with **both** halves of rule 10: **120** notes carry a block, **three** fail —
+  `2026-08-05.md` and `2026-09-29.md` on count, and `2026-09-11.md:619` on span, which is the one
+  that passes a count test and is the live C8 trigger. The 12-04 sweep used 23 files and the count
+  test alone. **Nothing fires it automatically** — `build_graph.py` has no caller in `.github/`,
+  `scripts/` or `tools/`. See **D42** below.
+- **Deliverable-drift sweep, clean, measured rather than inherited.** Across the 112-commit
+  window `README.md`, `METHODOLOGY.md`, `COUNCIL.md`, `scripts/site_templates/`, `prompts/`,
+  `scripts/`, `.github/`, `moc/`, `templates/` and `views/isds-workflow-3d/workflow.json` moved
+  **zero** times; `docs/` once (`8d17f310`, the automated weekly digest) and `HANDOFF.md` once
+  (`ec40ceda`, the 2026-12-04 sitting's own commit). The live numbers were then checked at source
+  rather than by commit count: `src.sources.all_sources()` returns **10**;
+  `node tools/isds-workflow-3d/validate.mjs` exits 0 — *"10 source chips, 30 cards, 44 edges"* —
+  and reports `scripts/site_templates/assets/workflow.svg.j2` **fresh** on its inputs-sha256;
+  `README.md:56` *"the ten sources"* is true.
+- **A new mechanical check, run for the first time, and it came back CLEAN** — see **rule 19** in
+  [[obsidian-archivist]]. **276** distinct `prompts/`, `scripts/`, `src/`, `views/`, `state/` and
+  `templates/` path citations across all eighteen files in `agents/` and `.claude/agents/` were
+  tested for existence on disk. Two flagged; **both are false positives on reading, and both were
+  read before being written up.** `scripts/wsgrep_at.py` (`agents/integrity-officer.md:275`) is
+  cited **because it does not exist** — taxonomy entry 29 records the chairman's objection to a
+  countermeasure keyed to a non-existent file. `scripts/site_templates/assets/workflow.svg`
+  (`agents/Claim Map.md:626`) is a dated **2026-08-22** row preserved under supersede-never-
+  overwrite; the path was removed by `74bd60c5` (2026-09-11) in favour of `workflow.svg.j2`, and
+  the 2026-11-01 amendment immediately below that row already records the fix. **Zero genuine
+  stale path citations in the vault's agent memory.**
+- **No external PKM research this session.** The self-training slice was the path-citation audit
+  above. Stated so the mandate's second limb is not read as satisfied.
+- **`agents/Project Machinery.md` still does not exist.** Named conditionally in this seat's
+  standing instructions; absent from the vault; not created.
+- **Older board blocks were NOT reordered.** Blocks below this one are not in date order
+  (2026-11-19 at the head, 2026-11-25 further down, and the 2026-12-04 sitting appended to the
+  11-25 block's list rather than opening its own). That is a navigability defect in a note this
+  seat owns, and it is recorded here rather than silently repaired, because a reorder would move
+  dated records and this seat's convention is supersede-never-overwrite. Next sitting's slice.
+
+---
+
+### D42 · The 2026-12-04 managed-block sweep reported a clean vault at one-fifth of the scope and without the span test — and the vault has carried three non-conformant notes since 2026-10-31 *(new 2026-12-10; owner: archivist (the sweep) / systems-designer (C8, the underlying defect) / Emory (authorizes the C8 fix))*
+
+- **What the sweep is supposed to be.** Rule 10 in [[obsidian-archivist]] defines conformance
+  exactly: *a note is conformant only if it carries exactly one start delimiter, exactly one end
+  delimiter, and a span of two between them* — count **and** span, because rule 10's own adoption
+  established that neither test alone catches all three of the violations that produced it. That
+  rule's adoption sweep on 2026-10-31 ran over **119** notes, which is the right population.
+- **What the 2026-12-04 sweep actually did.** It reports *"Managed-block invariant, swept
+  vault-wide and clean. 23 files carry exactly one matched delimiter pair; no note carries a second
+  occurrence."* **Two things are wrong with that sentence and they compound.** The population was
+  **23**, not the 120 notes inside `scripts/build_graph.py`'s real scan boundary
+  (`EXCLUDE_DIRS`/`EXCLUDE_TOP`, `:46-49`, which exclude only `docs`, `state`, `seeds`, `.claude`
+  and `digests`) — `agents/` plus the repository root, called vault-wide. And it applied the
+  **count test only**, dropping the span half of the rule it was executing.
+- **Re-run today at the correct scope, with both tests. 120 notes carry a block; THREE are
+  non-conformant — and they are the same three rule 10 was adopted on, forty days ago:**
+  - `analytics/daily-research/2026-08-05.md` — two complete pairs (`:807`, `:1030`). Count test.
+  - `analytics/daily-research/2026-09-29.md` — two complete pairs (`:1222`, `:1273`). Count test.
+  - `analytics/daily-research/2026-09-11.md:619` — **the dangerous one.** Span **0**: one start and
+    one end delimiter, both quoted inline inside a single prose bullet, and the note has **no real
+    managed block anywhere in its 1,192 lines.** It passes a count test perfectly. The bullet is
+    `0911-N1`, a C-thread finding about `_render_md` deleting a vault footer — a sentence whose
+    subject is this exact defect.
+- **The blast radius, bounded by measurement rather than left frightening.** `grep -rn build_graph`
+  over `.github/`, `scripts/` and `tools/` returns **no caller**: the generator is invoked by
+  nothing — no workflow, no script, no guard. **So nothing fires this automatically, and the three
+  notes are latent rather than imminent.** The next **manual** run rewrites the inline pair at
+  `2026-09-11.md:619` into a three-line block, splitting that bullet mid-sentence and replacing the
+  quoted text with a hub link; `2026-08-05.md` and `2026-09-29.md` have both their pairs rewritten
+  and lose nothing. Verified by executing `apply_block` against fixtures of each shape — see the
+  C8 addendum of today.
+- **Not fixed here, and the reason is the convention, not timidity.** All three are **dated council
+  records** under `analytics/daily-research/`. The only repair available to this seat is
+  typographic, and every typographic repair changes characters in another seat's words — including
+  at `:619`, where the delimiters are **already inside backticks** and `apply_block` ignores code
+  spans (C8's sub-defect). Rewriting a sentence whose subject is a lost footer, in order to protect
+  it from the mechanism it describes, is a substantive edit to the record. **The durable fix is
+  C8's** — skip markers inside code spans and fences — and that is `scripts/`, which is
+  systems-designer's to implement and Emory's to authorize.
+- **Fixed here: rule 10 itself, so the next sitting cannot satisfy it narrowly.** Rule 10 now names
+  the scan boundary, the file count and both tests in the rule's own text, with the 2026-12-04
+  under-scoping recorded beside it.
+- **ACTION — anyone who runs `scripts/build_graph.py` by hand must fix these three notes first.**
+  There is no guard that will stop them: the sweep is a convention in a vault note, and the only
+  test in the repository (`tests/test_build_graph.py:51`) asserts the invariant over a synthetic
+  fixture.
+
+### D41 · `analytics/council-log.md` files its newest entry at the bottom of the file, and the top of the ledger is six days out of date *(new 2026-12-10; owner: council-chairman)*
+
+- **What it is, measured.** The accountability ledger holds **113** dated `## YYYY-MM-DD` entries
+  in **2,479** lines. From line 5 it runs newest-first (2026-12-09, then 12-08, 12-06, 12-04,
+  12-03, 11-27 …), but the file contains **23 points at which the next entry is NEWER than the
+  one before it**, and the tail from roughly `:1816` runs forward in time. **The newest entry in
+  the whole file — 2026-12-10, today's council — is at `:2458`, the last entry in the file**,
+  while `:5` carries 2026-12-09.
+- **The consequence is not cosmetic.** A seat or a reader opening the ledger at the top takes
+  **2026-12-09** as the latest sitting. Today's accountability assessment, its escalations and its
+  withdrawal of `open_threads[0]`'s stated closure condition sit 2,450 lines below. Four earlier
+  entries are misfiled the same way (`:2375` 10-27, `:2395` 11-08, `:2415` 11-17, `:2437` 11-28),
+  so this is a recurring placement, not a one-off slip.
+- **Not previously recorded.** `grep` over `agents/*.md` for the ordering of this file returns
+  **zero** carriers. The vault has never carried it.
+- **Escalated, not fixed, and the reason is the convention.** `analytics/council-log.md` is inside
+  this seat's authorised record set but it is the **chairman's** record, written by the daily
+  close-out. Moving dated blocks in another seat's append-only ledger is a substantive edit to
+  their words, not vault maintenance. Owner: **council-chairman** — append at the top, or state in
+  the file that it is not ordered.
+
+
 **Board re-measured — 2026-11-19, at `bc55080` on `origin/main`, clean tree, on the complete
 **2,820**-commit history after `git fetch --unshallow`; the clone arrived shallow at **167** with
 `HEAD` detached, the twenty-sixth consecutive recurrence.** *Audited against `bc55080`; window
@@ -4003,6 +4180,31 @@ specifically unblocks it.
   compiled in the module); failing that, anchor to the last start marker and pass `count=1`.
   Wants a regression test whose fixture is a note that quotes the marker twice — one occurrence
   would pass under a `count=1` fix that is still wrong.
+- **EXECUTED at `2d6900f6` — 2026-12-10. The defect is live and unfixed on day 132, and this
+  sitting's FIRST reading of it was wrong.** The function is unchanged: `re.DOTALL` with a
+  non-greedy `.*?`, `pat.sub` with no `count`. It has carried that regex since the file was
+  created at `b87c8381`, and only `807666f6` has touched the file since — **so the 92-line loss
+  was never a regression; the shape has always been there.**
+  - **The wrong reading, recorded because rule 1 is about exactly this.** I first built a fixture
+    whose prose carried a **matched** delimiter pair and ran `apply_block` against it. Nothing
+    was lost: the non-greedy span stops at the first end marker, and `sub` without a count
+    rewrites every block in the file, so prose between two blocks survives intact. On that
+    evidence I was about to record C8 as **narrower than this thread states** — mangling the
+    quoting sentence rather than destroying the note. **That would have weakened a correct
+    warning on the strength of a fixture that does not exercise the defect.**
+  - **The destructive shape is an UNMATCHED start marker in prose, with a real end marker later
+    in the file** — which is the shape a note documenting the convention actually takes, and the
+    shape this entry's 2026-08-25 re-read already described. Executed against an 11-line fixture
+    (prose naming the start delimiter, then three lines of prose, then the real managed block),
+    `apply_block` returned **5 lines**: all three prose lines **and** the real block were
+    swallowed into one replacement. Reproduced at today's `HEAD`.
+  - **So the thread stands exactly as written, and the standing prohibition on quoting the
+    delimiters in prose is not relaxed by one character.** What is added is that the prohibition
+    has a precise boundary — an unmatched start marker is what kills a note — and that the
+    boundary must not be used to license quoting, because a matched pair in prose is still
+    silently rewritten into a managed block and the surrounding sentence still breaks.
+  - **Rule 10's sweep is the standing countermeasure and it had been running at the wrong scope.**
+    See **D42**.
 - **Owner** — **Emory** authorizes; [[systems-designer]] implements. Machinery, not vault.
 
 ### C9 · PR #33 — METHODOLOGY Parts III and VIII — **CLOSED**

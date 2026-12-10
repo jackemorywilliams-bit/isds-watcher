@@ -8,8 +8,16 @@
   is commented out in `src/config.py` and can be restored).
 - **Threshold:** 40. **Default classifier:** Claude Haiku (`MODEL_PROVIDER=claude`).
 
-**Currency anchor.** *Audited against `a015ff2a`; paths: `.github/workflows/`, `src/config.py`,
-`scripts/`, `.claude/agents/`.* **Re-anchored 2026-11-25 by the archivist on a measurement, not a
+**Currency anchor.** *Audited against `2d6900f6`; paths: `.github/workflows/`, `src/config.py`,
+`scripts/`, `.claude/agents/`.* **Re-anchored 2026-12-10 by the archivist on a measurement, not a
+stamp:** `git log a015ff2a..origin/main -- .github/workflows/ src/config.py scripts/
+.claude/agents/` returns **no commit** across a **259**-commit window, so nothing this file
+declares has moved and every statement in it is true as written. `.claude/agents/` is unchanged
+since `ae1f04b3` (2026-08-05), **127 days**. **Nothing below is amended, because nothing below
+needed amending.** *Previous anchor, and its own measurement, follow unedited.*
+
+**Currency anchor — superseded 2026-12-10, retained.** *Audited against `a015ff2a`; paths:
+`.github/workflows/`, `src/config.py`, `scripts/`, `.claude/agents/`.* **Re-anchored 2026-11-25 by the archivist on a measurement, not a
 stamp:** `git log 1ca3e196..a015ff2a -- .github/workflows/ src/config.py scripts/
 .claude/agents/` returns **no commit** across the 67-commit window, so nothing this file declares
 has moved and the content is true as written. **One behaviour of a declared workflow is newly

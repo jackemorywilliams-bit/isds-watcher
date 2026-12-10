@@ -1,0 +1,114 @@
+{
+  "candidate_claims": [
+    {
+      "claim_text": "On 2026-12-10 the council's committed relay read ICSID's case-detail register for seven ICSID matters with find='Subject of Dispute', all eleven rows plus the example.com control returning outcome ok, status 200, content_type text/html and a final_url byte-identical to the request, with control_ok true and void false, and the seven values returned were: ARB/24/19 'Hydrocarbon production and distribution enterprise', ARB/22/34 'Banking and financial services', ARB/20/21 'Cement production enterprise', ARB/05/20 'Food products enterprise', ARB/07/25 'Oil exploration concession', ARB/08/3 'Telecommunication enterprise', ARB/24/8 'Energy enterprise'.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/05/20",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "Subject of Dispute: Food products enterprise Economic Sector: Other Industry Instrument(s) Invoked: (i) BIT Sweden - Romania 2002 Applicable Rules: ICSID Convention - Arbitration Rules (a) Original Proceeding Claimant(s)/Nationality(ies): (i) Ioan Micula (Swedish), S.C. European Food S.A. (Romanian)",
+      "supporting_locator": "analytics/fetch-results/2026-12-10-daily.json records[8], blob 22c1cd463b02ebaf78340a38e683ffe1b1118034 at commit 8e51e72d1e3d02067807a9cc8c2f14ff546c1c18; page sha256 8cfa9cfc1d0a37..., 128,384 bytes, run 48534341451"
+    },
+    {
+      "claim_text": "None of the seven Subject of Dispute values read on 2026-12-10 contains intellectual-property vocabulary, and under gate G19 (analytics/insights.jsonl:102, 2026-08-24) that establishes nothing about whether any intellectual-property asset was pleaded as a covered investment in any of those seven proceedings; the honest form is 'not found in accessible sources'.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/24/8",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "interpretive",
+      "assertion_status": "candidate",
+      "supporting_quote": "Subject of Dispute: Energy enterprise Economic Sector: Electric Power &amp; Other Energy Instrument(s) Invoked: (i) BIT Angola - Portugal 2008",
+      "supporting_locator": "analytics/fetch-results/2026-12-10-daily.json records[11], blob 22c1cd463b02ebaf78340a38e683ffe1b1118034; gate at analytics/insights.jsonl:102"
+    },
+    {
+      "claim_text": "ICSID's case-detail Subject of Dispute value for ARB/24/19 was already held on origin/main from 2026-10-15, in a window anchored at find='Republic of Croatia' rather than at the field label, so the count of genuinely unread targets among the 2026-12-10 batch's seven was six and not seven at the value-carriage predicate; the value returned codepoint-identically 56 days later under a different anchor and a different byte-stream.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB%2F24%2F19",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "Subject of Dispute: Hydrocarbon production and distribution enterprise Economic Sector: Oil, Gas &amp; Mining",
+      "supporting_locator": "analytics/fetch-results/2026-10-15-c-analyst-register-to-docket.json, blob 6a977d3268 reachable on origin/main, run 38729993505, fetched 2026-10-15T12:06:41Z; re-read at blob 22c1cd463b02... records[5], run 48534341451, fetched 2026-12-10T11:21:18Z"
+    },
+    {
+      "claim_text": "Over every ref in this checkout (741 refs, 250 distinct analytics/fetch-results blobs) the project has read ICSID's Subject of Dispute field for 26 distinct ICSID matters under the predicate find=='Subject of Dispute' and for 30 distinct ICSID matters under the wider predicate that the literal 'Subject of Dispute:' appears in a returned excerpt whatever the find was; on origin/main alone (141 blobs) the same two predicates give 19 and 24.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/14/2",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "Subject of Dispute: Pharmaceutical patents",
+      "supporting_locator": "census over analytics/fetch-results/ at all refs, script retained at /tmp/claude-0/-home-user-isds-watcher/d8e6c994-37bf-547b-b77a-c3aa1967918c/scratchpad/census.py; UNCT/14/2 value at analytics/fetch-results/2026-08-25-daily.json blob 1e1b6704399a, run 32847701575"
+    },
+    {
+      "claim_text": "Exactly one of those 30 matters returns intellectual-property vocabulary in the field: UNCT/14/2, 'Pharmaceutical patents' (Eli Lilly v Canada, a seed matter). Per analytics/insights.jsonl:234 (2026-10-04) that ratio cannot be read as a population negative about pleadings, because no number of further readings of a classified subject-of-dispute label can raise this project's central negative.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/14/2",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "interpretive",
+      "assertion_status": "candidate",
+      "supporting_quote": "Subject of Dispute: Pharmaceutical patents",
+      "supporting_locator": "analytics/fetch-results/2026-08-25-daily.json blob 1e1b6704399a run 32847701575; bar at analytics/insights.jsonl:234"
+    },
+    {
+      "claim_text": "Today's whole-page IP-literal null on UNCT/20/6 is not the first this project holds on an ICSID case-detail page: over 741 refs and 250 relay blobs, 18 IP-literal find rows exist in the project's history and six are on an ICSID case-detail page, five of which were fired on 2026-09-14 at ARB/24/16 on one byte-stream of 98,122 bytes at status 200 with the literals patent, trademark, trade secret, copyright and know-how all returning find_matched false.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB%2F24%2F16",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "analytics/fetch-results/2026-09-14-daily.json, blob 753a45a45b40, run recorded in that blob's environment field, five records with find in {patent, trademark, trade secret, copyright, know-how}, each outcome ok / status 200 / find_matched false / bytes 98122; screen script at /tmp/claude-0/-home-user-isds-watcher/d8e6c994-37bf-547b-b77a-c3aa1967918c/scratchpad/ipl.py"
+    },
+    {
+      "claim_text": "The 2026-12-09 record's docket run lengths of 24 (ARB/25/54) and 51 (UNCT/20/6) do not reproduce at their own stated ref set: re-derived today at the identical named set of seven refs with the identical predicate they are 25 and 52, because the merge publishing that record re-fired its own relay request and added a reading, origin/main holding analytics/fetch-results/2026-12-09-daily.json as blob d155c34430e5 fetched 2026-12-09T12:04:01Z run 48297602482 against the council branch's blob 77fb814ac431 fetched 2026-12-09T11:23:15Z run 48290683777.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/25/54",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "Status of Proceeding: Pending Latest Development: November 13, 2026 - The Claimant files a memorial on the merits.",
+      "supporting_locator": "run-length re-derivation at /tmp/claude-0/-home-user-isds-watcher/d8e6c994-37bf-547b-b77a-c3aa1967918c/scratchpad/runlen.py; today's reading at blob 22c1cd463b02... records[1], page sha256 72065f8abbc584..., 85,520 bytes; the two 2026-12-09-daily.json blobs as named"
+    },
+    {
+      "claim_text": "A rule requiring a count over the relay corpus to state its ref set is insufficient to make that count reproducible, because a ref set is a set of moving pointers; the count must additionally state the commit each ref resolved to, which is the reasoning the same record's citation-durability ruling already applies to evidence cited by branch path.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/20/6",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "interpretive",
+      "assertion_status": "candidate",
+      "supporting_quote": "Status of Proceeding: Pending Latest Development: December 16, 2025 - Each party files a reply statement of costs.",
+      "supporting_locator": "demonstrated on the 24/51 versus 25/52 divergence above; rule at analytics/daily-research/2026-12-09.md section 6.4(iv); mechanism at analytics/daily-research/2026-12-09-analyst-memo.md section 2.2"
+    },
+    {
+      "claim_text": "The ICSID register's Subject of Dispute field reuses terms across distinct matters in at least two pairs: 'Banking and financial services' on both ARB/22/34 and ARB/23/3, and 'Mining concession' on both ARB/24/26 and ARB/26/36, taking the corpus from 17 matters with 16 distinct values to 30 matters with 28 distinct values. The reuse property itself is established prior art from 2026-09-18 (state/research_log.json open_threads[52]) and today adds only the second pair.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/22/34",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "lead",
+      "supporting_quote": "Subject of Dispute: Banking and financial services Economic Sector: Finance Instrument(s) Invoked: (i) BIT Bahrain - Malaysia 1999",
+      "supporting_locator": "ARB/22/34 at blob 22c1cd463b02... records[6], page sha256 06f0098ed17d9f..., 96,876 bytes; ARB/23/3 at analytics/fetch-results/2026-08-24-zz-subject-of-dispute.json blob 88e156e3e0af run 32729305805; prior art at state/research_log.json open_threads[52]"
+    },
+    {
+      "claim_text": "Les Laboratoires Servier and ors v Republic of Poland, pre-registered in analytics/insights.jsonl:234 on 2026-10-04 as a constructible proxy positive carrying the secrecy property, has never been fired as a relay row: the string 'Servier' appears in the note prose of five request files and in no records entry anywhere in the corpus, 67 days on. Every published locator returned for it at title level sits on a prohibited host, in a prohibited subtree, or outside the relay's ALLOWED_HOSTS.",
+      "source_url": "https://www.italaw.com/cases/1179",
+      "access_status": "unavailable",
+      "source_authority": "unknown",
+      "claim_type": "lead",
+      "assertion_status": "lead",
+      "supporting_quote": null,
+      "supporting_locator": "locator returned at title level by one bounded search query on 2026-12-10; body NOT opened and no row fired; host prohibition re-imposed 2026-12-08 and 2026-12-09 next step 5 forbids re-testing; allowlist at scripts/fetch_relay.py:48-70; the zero-rows measurement is over all 741 refs and 250 blobs of analytics/fetch-results/"
+    },
+    {
+      "claim_text": "No interface exposing what each ICSID claimant actually pleaded as its covered investment was identified by a bounded search on 2026-12-10, so the precondition analytics/insights.jsonl:234 sets for raising this project's central negative remains unmet, and the pleaded investment for matters on this register sits in Published Decisions documents that the relay cannot read because its content-type gate returns the empty string for a PDF.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database",
+      "access_status": "partial",
+      "source_authority": "primary",
+      "claim_type": "interpretive",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "search null recorded at section 5 Q3, no body opened; content-type gate at scripts/fetch_relay.py:124-125; the Published-Decisions point for ARB/10/7 at analytics/daily-research/2026-12-09.md section 2.9"
+    }
+  ]
+}

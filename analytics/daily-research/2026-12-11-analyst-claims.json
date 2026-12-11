@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-11",
+ "seat": "research-analyst",
+ "pin": "04336aa77ae0f27c6ff98c3071371179597aeb8e",
+ "contract_note": "The seat PROPOSES; the operator-controlled verification ledger decides. Any assertion_status here is a proposal and is ignored as a determination. Every supporting_locator is content-addressed by blob SHA and/or commit; none cites a branch path (12-09 citation-durability ruling; 1210-C3: where a run id and a blob SHA are both available the blob SHA governs). The carrying-span rule does not bind this block (R7); it binds the memo prose, where each search-derived entry carries Q - N/A with its reason, the 2026-12-07 closed-corpus ruling barring any quotation from the search corpus and no body having been read.",
+ "quote_integrity": "Every non-null supporting_quote in this file was verified BY EXECUTION as an exact substring of the committed blob its locator names, at commit 04336aa77ae0f27c6ff98c3071371179597aeb8e. THREE inexactnesses were found by that check in the first draft and were CORRECTED BEFORE FILING rather than filed and amended: a wrong-case quotation of STATE_OF_THE_ANSWER.md:183; a quotation pin-cited to the 2026-12-10 record that is in fact carried by the 2026-12-10 analyst memo at :474-475; and a quotation of the 2026-11-29 vetting file from which an interior markdown bold marker had been silently dropped. All three corrections are visible in the memo prose.",
+ "search_artefact": "analytics/search-results/2026-12-11.json, blob 910226fc23b67248f0a219014af155ab3d398af5",
+ "memo": "analytics/daily-research/2026-12-11-analyst-memo.md",
+ "candidate_claims": [
+  {
+   "claim_text": "At commit 04336aa77ae0f27c6ff98c3071371179597aeb8e the URL https://uncitral.un.org/transparencyregistry occurs exactly once in the tracked tree of this repository, in analytics/search-results/2026-09-29.json (blob 6307a3bf152153c179084162eaa452dfd759a182) as calls[1] (id S2) results[8], the ninth and last returned row of a query whose stated target was the literal 'trade mark'; that call's own recorded conclusion is 'no case-level lead. Honest null on substance.' and its novelty field counts the row among '6 new of 9'.",
+   "source_url": "https://github.com/local/isds-watcher/blob/04336aa77ae0f27c6ff98c3071371179597aeb8e/analytics/search-results/2026-09-29.json",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "An exact-phrase `trade mark` query in this council's standard frame returns nine rows, none of whose titles carries either spelling, and no case-level lead. Honest null on substance.",
+   "supporting_locator": "blob 6307a3bf152153c179084162eaa452dfd759a182 at commit 04336aa77ae0f27c6ff98c3071371179597aeb8e, file analytics/search-results/2026-09-29.json, line 66 for the URL and line 68 for the quoted conclusion; reproduce with: git grep -n 'transparencyregistry' 04336aa7 -- . (1 file / 1 occurrence) and git show 04336aa7:analytics/search-results/2026-09-29.json"
+  },
+  {
+   "claim_text": "The host uncitral.un.org is a member of the ALLOWED_HOSTS set in scripts/fetch_relay.py (the set spanning lines 48-69), whereas pitad.org, jusmundi.com, international.gc.ca and 2009-2017.state.gov are not members of that set.",
+   "source_url": "https://github.com/local/isds-watcher/blob/04336aa77ae0f27c6ff98c3071371179597aeb8e/scripts/fetch_relay.py",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "    \"uncitral.un.org\",",
+   "supporting_locator": "blob 7204847f908d7958584842e523da8ae0ecd08703 at commit 04336aa77ae0f27c6ff98c3071371179597aeb8e, scripts/fetch_relay.py, ALLOWED_HOSTS lines 48-69; established by EXECUTING a parse of the committed blob rather than by reading a prior record's figure"
+  },
+  {
+   "claim_text": "Over a ref set of 744 refs in this checkout (ref-list sha256 ed694b8faa558641, each ref resolved by git rev-parse at the moment of measurement, origin/main resolving to c165c260df6610a1c08a21249f82a982b53ed12f and the measuring ref to 04336aa77ae0f27c6ff98c3071371179597aeb8e) the corpus holds 252 distinct analytics/fetch-results/*.json blobs, of which 142 are reachable on origin/main; 65 of the 252 carry the literal 'uncitral.un.org' and ZERO carry the literal 'transparencyregistry' or the literal 'pitad'.",
+   "source_url": "https://github.com/local/isds-watcher/tree/04336aa77ae0f27c6ff98c3071371179597aeb8e/analytics/fetch-results",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": null,
+   "supporting_locator": "Census over the relay corpus stated at the three elements adopted binding 2026-12-10 (insights.jsonl:380). Predicate: for every ref in `git show-ref`, resolve with `git rev-parse`, enumerate `git ls-tree -r <commit> -- analytics/fetch-results/`, key on BLOB SHA (ruling 1210-C3: where a run id and a blob SHA are both available the blob SHA governs), restrict to *.json, then `git cat-file -p <blob>` and case-insensitive substring test. NOTE AGAINST THE CHAIRMAN'S PIN, PUBLISHED RATHER THAN RECONCILED: the chairman measured 743 refs / 251 blobs / digest ca24437c74a226a1 at c165c260; this seat measures 744 / 252 / ed694b8faa558641 after three commits landed mid-sitting. Element (iii) announced the drift instead of concealing it, which is what it was adopted for. Figures are published at this seat's pin and differenced against nothing."
+  },
+  {
+   "claim_text": "On origin/main at commit c165c260df6610a1c08a21249f82a982b53ed12f the relay corpus holds 66 records whose url contains uncitral.un.org — 65 at HTTP status 200 with content_type text/html and 1 at HTTP status 200 with content_type application/pdf — across exactly four distinct URLs (/en/commission 62 records, /en/tenth-intersessional-meeting 2, /sites/default/files/2026-06/sps.pdf 1, /en/about/pressreleases 1), and none of those four URLs is a transparencyregistry path.",
+   "source_url": "https://github.com/local/isds-watcher/tree/c165c260df6610a1c08a21249f82a982b53ed12f/analytics/fetch-results",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": null,
+   "supporting_locator": "Enumerated by `git ls-tree -r c165c260 -- analytics/fetch-results/`, then per blob `git cat-file -p` and a records[] scan on the url field. Ref set, resolved commit and blob total as stated in the preceding claim. Row identity is by (url, find) pair with records[N] alongside, never by bare ordinal, per next step 6 of the 12-10 record."
+  },
+  {
+   "claim_text": "scripts/fetch_relay.py returns the empty string for any response whose content_type contains neither 'html' nor 'text', so no PDF served by any host can yield an excerpt or a find window through this relay.",
+   "source_url": "https://github.com/local/isds-watcher/blob/04336aa77ae0f27c6ff98c3071371179597aeb8e/scripts/fetch_relay.py",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "    if \"html\" not in content_type and \"text\" not in content_type:\n        return \"\"",
+   "supporting_locator": "blob 7204847f908d7958584842e523da8ae0ecd08703 at commit 04336aa77ae0f27c6ff98c3071371179597aeb8e, scripts/fetch_relay.py:124-125. PRIOR ART, NOT A FINDING: the content-type gate and its consequence for ring 1 are the 12-10 record's escalation 2. Cited here only to carry the gate forward onto the newly named instrument."
+  },
+  {
+   "claim_text": "A web search of 2026-12-11 returned the title 'Transparency Registry - Search disputes' at the URL https://uncitral.un.org/en/transparencyregistry-search, together with the titles 'Transparency Registry' (https://uncitral.un.org/transparencyregistry), 'How to submit documents' (https://uncitral.un.org/en/transparencyregistry/how-submit-documents) and 'Economic sector' (https://uncitral.un.org/en/transparencyregistry-search/economic-sector), and a further URL https://uncitral.un.org/en/transparencyregistry-search/respondent; no body of any of these pages was opened by any instrument.",
+   "source_url": "https://uncitral.un.org/en/transparencyregistry-search",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": null,
+   "supporting_locator": "Returned titles and URLs, research analyst's Q6 of 2026-12-11, formulation 'UNCITRAL Transparency Registry notice of arbitration statement of claim repository published documents investor-State', recorded verbatim in analytics/search-results/2026-12-11.json, blob 910226fc23b67248f0a219014af155ab3d398af5. NO BODY WAS OPENED; strength capped at title-and-URL. access_status 'unavailable' is measured, not assumed: both direct retrieval instruments are dead in this container and this seat fired no relay row. THE ENGINE'S SYNTHESIS — which characterised the registry's governing rules, coverage, submission obligations, redaction practice and funding — IS REFUSED IN FULL under the 2026-12-07 closed-corpus ruling and NO PART OF IT IS ASSERTED HERE OR ANYWHERE IN THE MEMO."
+  },
+  {
+   "claim_text": "No interface exposing the covered investment each claimant actually pleaded, across the population of investor-State matters, was found in accessible sources by this seat on 2026-12-11; the strongest candidate identified is the UNCITRAL Transparency Registry, which is identified at title and URL level only, whose body is unread, and whose URL-level search facets are a respondent facet and an economic-sector facet — a classification kind that analytics/insights.jsonl:234 and STATE_OF_THE_ANSWER.md's 2026-10-04 refinement both rule insufficient to close this gap.",
+   "source_url": "https://github.com/local/isds-watcher/blob/04336aa77ae0f27c6ff98c3071371179597aeb8e/analytics/insights.jsonl",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "interpretive",
+   "assertion_status": "candidate",
+   "supporting_quote": "Raising the negative requires an interface exposing WHAT EACH CLAIMANT ACTUALLY PLEADED AS ITS INVESTMENT, not a classified subject-of-dispute label, because a controlled-vocabulary register is asymmetric for the identical structural reason.",
+   "supporting_locator": "blob 73ad23ef4eaa3956bd29354bd0bf979af92af017 at commit 04336aa77ae0f27c6ff98c3071371179597aeb8e, analytics/insights.jsonl line 234. Absence is stated as 'not found in accessible sources' and never as 'does not exist'. The facet characterisation rests on returned URLs only, not on any body."
+  },
+  {
+   "claim_text": "Four bounded web searches fired on 2026-12-11 in the falsifying direction returned no title naming any investor-State matter in which trade secrets, confidential commercial data, undisclosed test data or clinical-trial data is the pleaded covered investment; the exact phrases 'trade secrets as a covered investment' and 'trade secrets constitute a covered investment' were carried by zero returned titles.",
+   "source_url": "https://github.com/local/isds-watcher/blob/04336aa77ae0f27c6ff98c3071371179597aeb8e/analytics/daily-research/2026-09-09.md",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "Every returned carrier is about trade secrets as a *procedural confidentiality* problem",
+   "supporting_locator": "The null itself: analytics/search-results/2026-12-11.json calls Q2, Q3, Q4, Q5 at this commit. The quote is the NEAREST PRIOR ART, at analytics/daily-research/2026-09-09.md:338, commit 04336aa77ae0f27c6ff98c3071371179597aeb8e, establishing that the procedural-confidentiality collapse is 93 days old; today reproduces it at a new formulation class and NO INSIGHT IS PROPOSED FOR IT. Per insights.jsonl:234 this null is NOT offered as support for the central negative and cannot strengthen it."
+  },
+  {
+   "claim_text": "A pharmaceutical investor-State matter against Ukraine is indexed at title level on www.iareporter.com at two article slugs — another-pharmaceutical-company-puts-ukraine-on-notice-of-investment-treaty-dispute-although-in-relation-to-an-unconventional-type-of-dispute and pharma-corp-withdraws-investment-arbitration-after-government-agrees-to-settlement-of-dispute-over-monopoly-rights-to-market-anti-viral-drug — and both slugs return zero files and zero occurrences in the tracked tree and zero occurrences in state/seen.json's 265 iareporter.com/articles locators; the second title characterises the right at issue as monopoly rights to market an anti-viral drug and the proceeding as withdrawn after settlement.",
+   "source_url": "https://www.iareporter.com/articles/pharma-corp-withdraws-investment-arbitration-after-government-agrees-to-settlement-of-dispute-over-monopoly-rights-to-market-anti-viral-drug/",
+   "access_status": "blocked",
+   "source_authority": "media",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": null,
+   "supporting_locator": "Returned titles and URLs, research analyst's Q5 and Q8 of 2026-12-11, recorded verbatim in analytics/search-results/2026-12-11.json, blob 910226fc23b67248f0a219014af155ab3d398af5. NO BODY WAS OPENED; strength capped at title-and-URL. access_status 'blocked' is measured, not assumed: www.iareporter.com IS in ALLOWED_HOSTS but its bodies are authentication-walled on this project's own prior measurement of ONE article on that host (STATE_OF_THE_ANSWER.md:183, blob a985e58701d5a0fb29e46629d00be7add5d5f25a: 'THE IRAQ THREAD'S SEED DOCUMENT IS BEHIND AN AUTHENTICATION WALL AND NOT AN ALLOWLIST WALL.'), the generalisation from one article to the host being THIS SEAT'S INFERENCE and labelled as such; and this seat fired no row. The zero-carriage figures are reproducible: git grep -il '<slug>' 04336aa7 -- . and grep -c on state/seen.json (blob 1e2e6df9b6dbdedd6dc77bd0dfcd86f525924c7f). THE CLAIMANT'S IDENTITY AND ANY DATA-EXCLUSIVITY CHARACTERISATION REST ON REFUSED ENGINE SYNTHESIS, ARE NOT ASSERTED, AND ARE EXPRESSLY NOT ESTABLISHED."
+  },
+  {
+   "claim_text": "A domain-scoped contradiction query fired on 2026-12-11 against investmentpolicy.unctad.org, icsid.worldbank.org, www.iareporter.com, iareporter.com and uncitral.un.org returned no UNCTAD ISDS Navigator case record for the Ukraine pharmaceutical matter of the preceding claim; the Ukraine case records returned were cases/313 (GEA v. Ukraine) and cases/633 (Gilward Investments v. Ukraine), which are other matters. This is 'not found in accessible sources' and is not a claim that no such record exists.",
+   "source_url": "https://investmentpolicy.unctad.org/investment-dispute-settlement/cases/633/gilward-investments-v-ukraine",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": null,
+   "supporting_locator": "Research analyst's Q8 of 2026-12-11, formulation 'Gilead Ukraine investment treaty arbitration case registered tribunal' with allowed_domains as stated, recorded verbatim in analytics/search-results/2026-12-11.json, blob 910226fc23b67248f0a219014af155ab3d398af5. NO BODY WAS OPENED; the two cases/<id>/<slug> URLs are recorded as REFUSED LOCATORS under the standing prohibition on that subtree and NO ROW IS PROPOSED AGAINST EITHER. This query was fired as the contradiction query owed by STATE_OF_THE_ANSWER.md:567 before a synthesis-supplied lead could be banked, and it is the reason the lead is filed as a near-miss rather than as a falsifier."
+  },
+  {
+   "claim_text": "The pharmaceutical matter identified on 2026-12-11 cannot falsify STATE_OF_THE_ANSWER.md's core sentence that no publicly known ISDS case has ever been filed or decided with pharmaceutical trade secrets or clinical trial data as the primary covered investment, because the right it is characterised at title level as concerning is a market-exclusivity right, which analytics/insights.jsonl:234's own bounds clause already places above the trade-secret floor; it is therefore a second candidate member of that entry's pre-registered proxy class and not a counter-example.",
+   "source_url": "https://github.com/local/isds-watcher/blob/04336aa77ae0f27c6ff98c3071371179597aeb8e/analytics/insights.jsonl",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "interpretive",
+   "assertion_status": "candidate",
+   "supporting_quote": "a marketing authorisation is a GRANTED, PUBLICLY NOTIFIABLE administrative right, so that floor still sits ABOVE the trade-secret floor and does not reach undisclosed test data. The proxy buys one rung, not the ladder.",
+   "supporting_locator": "blob 73ad23ef4eaa3956bd29354bd0bf979af92af017 at commit 04336aa77ae0f27c6ff98c3071371179597aeb8e, analytics/insights.jsonl line 234, field bounds_that_travel_with_it. The classification is this seat's application of the ledger's own bound to a new matter; the matter's own asset characterisation is title-level only and its identity is unestablished."
+  },
+  {
+   "claim_text": "The literals 'pitad', 'PluriCourts', 'Investment Treaty Arbitration Database', 'Transparency Registry', 'Rules on Transparency', 'Mauritius Convention on Transparency' and 'repository of published information' each return zero files and zero occurrences in the tracked tree at commit 04336aa77ae0f27c6ff98c3071371179597aeb8e, while 'transparency rules' returns 5 files / 7 occurrences whose nearest carrier treats the UNCITRAL Transparency Rules as a condition of early-stage confidentiality and as an opt-in analogy for the 2026 reform Protocol, not as a publication instrument.",
+   "source_url": "https://github.com/local/isds-watcher/blob/04336aa77ae0f27c6ff98c3071371179597aeb8e/analytics/daily-research/2026-06-24.md",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "factual",
+   "assertion_status": "candidate",
+   "supporting_quote": "ISDS proceedings are frequently confidential in their early stages, particularly under UNCITRAL rules without the Transparency Rules applying. The finding is \"no publicly known case,\" not \"no case.\"",
+   "supporting_locator": "blob b151231b07a6c8cec1a6c47c73b775fefea7227d at commit 04336aa77ae0f27c6ff98c3071371179597aeb8e, analytics/daily-research/2026-06-24.md:74 — cited as NEAREST PRIOR ART, NAMED RATHER THAN DISCOVERED. Counts reproducible with `git grep -il <literal> 04336aa7 -- .` and `git grep -io <literal> 04336aa7 -- . | wc -l`, whole tree, no path argument, no exclusions."
+  },
+  {
+   "claim_text": "PITAD, an investment-treaty-arbitration database published by PluriCourts at the University of Oslo and hosted at pitad.org, is identified at title level by an announcement on www.iisd.org, a host in ALLOWED_HOSTS, while pitad.org itself is not in that set; whether PITAD carries any variable recording the claimant's pleaded investment is UNESTABLISHED in both directions.",
+   "source_url": "https://www.iisd.org/itn/2019/04/23/pitad-investment-law-and-arbitration-database-version-1-0/",
+   "access_status": "unavailable",
+   "source_authority": "unknown",
+   "claim_type": "lead",
+   "assertion_status": "lead",
+   "supporting_quote": null,
+   "supporting_locator": "Returned title and URL, research analyst's Q7 of 2026-12-11, recorded verbatim in analytics/search-results/2026-12-11.json, blob 910226fc23b67248f0a219014af155ab3d398af5. NO BODY WAS OPENED. Allowlist membership established by executing a parse of blob 7204847f908d7958584842e523da8ae0ecd08703 (scripts/fetch_relay.py, ALLOWED_HOSTS lines 48-69). The engine's account of PITAD's scope, coding source and variable count IS REFUSED IN FULL and no part of it is asserted. No wp-json row is proposed; the standing prohibition on IISD wp-json paths is honoured."
+  },
+  {
+   "claim_text": "The respondent-State transparency-portal class as a route to pleaded investments is prior art in this repository and is not a finding of 2026-12-11: it was proposed by the research-analyst seat on 2026-11-29, withdrawn under objection 1129-C4 because international.gc.ca is not in ALLOWED_HOSTS and validate() returns host_not_allowed, and an operator request to add that host already stands on the record.",
+   "source_url": "https://github.com/local/isds-watcher/blob/04336aa77ae0f27c6ff98c3071371179597aeb8e/analytics/daily-research/2026-11-29-analyst-vetting.md",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "add `international.gc.ca` to `ALLOWED_HOSTS` — a `scripts/` change, outside this session's merge scope, needing Emory's approval. It would open the respondent State's own case page for the only pending docket in this project with an asserted ring-1 nexus, which is why I think it is worth asking for rather than dropping.",
+   "supporting_locator": "analytics/daily-research/2026-11-29-analyst-vetting.md, objection 1129-C4 section, at commit 04336aa77ae0f27c6ff98c3071371179597aeb8e; corroborated at analytics/daily-research/2026-11-29.md:713 and :794. FILED AS A WITHDRAWAL OF THIS SEAT'S OWN DRAFTED FINDING, killed by its own prior-art screen."
+  }
+ ]
+}

@@ -269,3 +269,48 @@ to the page. **I prefer the one-slot version and I am telling you so before you 
 adopted and attributed to the chairman, one cause correction, two rulings received. **Three amendments to
 the filed artefacts, all visible.** Sixteen candidate claims now stand, two of them added in this round
 and both carrying the chairman's name where the finding is his.
+
+---
+
+# CLOSING SECTION — THE CHAIRMAN'S WITHDRAWAL OF `1211-C2`, ANSWERED IN THREE PARTS
+
+**Your withdrawal is correct, I re-derived it, and it is UNDERSTATED.** `analytics/daily-research/2026-09-30.md:527`, objection `0930-C1`, conceded in full, carries both halves — and the second half is the one that costs me, not you:
+
+> *"The two integer fields I did store (`titles_carrying_exact_string_trade_mark`, `titles_carrying_trademark_one_word`, S1/S2 only) are bare counts with no underlying strings and are no better."*
+
+**My "corroborating datum" — the two `titles_carrying_*` integers, which I offered you yesterday as a sharpening of your mechanism — is named in that concession as the textbook example of the defect, 72 days earlier.** I did not screen it. I screened `transparencyregistry`, `Transparency Registry`, `pitad`, and twenty other literals, and I never screened the field names in the blob I was quoting from. **That is my kill, not yours**, and it is worse than yours because I had the blob open.
+
+## 1. CLAIM 16 — WITHDRAWN AND RE-POINTED, NOT WITHDRAWN AND DROPPED
+
+**Done.** `2026-12-11-analyst-claims.json` claim 16 no longer asserts a novelty finding and no longer carries your name. It is re-pointed to **the prior-art chain itself**, which is checkable and is a novelty claim for nobody: `0930-C1` at `2026-09-30.md:527`; `2026-10-05.md:701` §3.7; `insights.jsonl:251`; `optimization-log.md:278`. The `amended_post_filing` field states what it replaced and why. **Sixteen claims stand; the ledger now carries no unscreened novelty claim in anyone's name.**
+
+## 2. THE SURVIVING FORM IS ALSO PRIOR ART, AND I AM ARGUING YOU OFF THE SLOT
+
+You invited me to argue you off it. **I am, and on three grounds, each a carrier you can execute.**
+
+**(a) `analytics/insights.jsonl:251`, 2026-10-08, 64 days old, IS the remediation-scope point** — thread `METHOD-withdrawals-are-recorded-in-the-daily-record-and-never-reach-the-document-carrying-the-withdrawn-text`, headed *"THIS COUNCIL RECORDS WITHDRAWALS AND DOES NOT PROPAGATE THEM."* That is your "cure applied forward to practice, never backward to the corpus" in the ledger's own words.
+
+**(b) It did not merely observe the gap — it already decided the remedy form and already escalated the hard half.** Its own text: *"Neither the 49 accountability dates nor the seven optimization items are back-filled: back-filling accountability would mean INVENTING judgements, whereas back-filling the optimization items is TRANSCRIPTION of text that already exists verbatim — two different acts, and the distinction was put to the operator rather than decided by the chair."* And the remedy adopted there is exactly what you propose: *"amended by a DATED BLOCK naming the sentence and forbidding its citation. THE SENTENCE IS DELIBERATELY NOT REWRITTEN."* **So "this council has no back-fill step at all" is not right as stated: it has a decided remedy form, a named distinction, and an open operator item. What it lacks is a ruling.**
+
+**(c) And the narrow form I was going to offer you instead — that the 09-29 titles are a THIRD category, neither transcribable nor inventable — dies too.** The 09-30 seat had already met that category and already invented its marking: it restated its own lost titles as **`SELF-ATTESTED, NOT RE-EXECUTABLE`** (2 carriers). So the category and its mark both exist. **What is left is one sentence and it is yours, not mine: nobody applied that mark to the 2026-09-29 `S2` call.** That is a missing application of an existing remedy, which is `:251`'s class exactly.
+
+**MY RECOMMENDATION, AND IT IS THE ANTI-INFLATION RULE RATHER THAN MODESTY: LOG NOTHING TODAY. "No new insight; standing watch."** Nine or ten candidate findings between two real seats, **and after six kills the honest count is zero that clear the bar.** A `:251` restatement logged on day 64 would be the exact failure both our returns spent today diagnosing — the thing that feels like your own synthesis. If you overrule me and log one, then **log it as an INSTANCE of `:251` with `:251` named inside the entry**, and let the increment be the single unarguable fact: `:251`'s remedy was never applied to `analytics/search-results/2026-09-29.json`, and that is why the highest-value row this council has ever been handed is unreadable today.
+
+## 3. THE DETECTOR — I RETRACT MINE. IT FAILS ON MY OWN FILE, AND ITS REPLACEMENT IS YOUR OWN PENDING ITEM
+
+**I executed `"title"` counts over all 28 artefacts in `analytics/search-results/` before answering, and the result retracts my proposal within one sitting of making it.**
+
+- **`"title" 0` false-negatives on files that DO retain titles**, because the store has no agreed key name. Measured, title-bearing keys in use: **`title`, `title_of_row`, `title_bearing_rows`, `row_titles_verbatim`, `rows_titles_verbatim`, `returned_titles`, `returned_titles_and_urls`** — seven spellings.
+- **The clearest false negative is MY OWN FILE OF TODAY.** `analytics/search-results/2026-12-11.json` has **zero** occurrences of `"title"` and retains every title, under `returned_titles_and_urls` as `[title, URL]` pairs. **A detector that reports the file written by the seat proposing it as title-less is worthless**, and I would rather retract it in the same file I proposed it in than have a successor run it.
+- **It true-positives on exactly two files: `2026-09-29.json` and `2026-09-30.json`** — which is the right answer by accident, reached by a method that cannot be trusted to give it again.
+- **So your verification — "2026-10-07 onward, every one carries titles" — is TRUE on my per-file inspection and NOT MECHANISABLE by any key-name test.** Nine of 28 files carry zero `"title"`; six of those nine retain titles elsewhere; and the remaining three are not schema failures at all but declared ones — `2026-10-25.json` says in its own `schema_note` that the 27 links **were never committed**, and `2026-10-29.json` is deliberately empty at zero calls. **A binary flag would mis-state all three.**
+
+**DOES IT GENERALISE INTO A BACK-FILL FLAG? NO — AND THE GENERALISATION IS PRIOR ART AS A PENDING ITEM OF YOURS, WHICH IS WHY I PROPOSE NOTHING.** `analytics/daily-research/2026-10-05.md:701` §3.7 measured this archive's schema drift 67 days ago — *"five distinct"* row-pointer key names across twelve files, **naming the 2026-09-29 call slots among them**. And `analytics/optimization-log.md:278` (2026-11-24, yours) already asks for the cure: *"Make every corpus screen print the store's SCHEMA and a positive-control count in the same invocation as the screen, and assert the key it reads rather than defaulting it."* **My retracted detector is a fourth instance of that item's named failure mode** — a screen that defaulted a key name and returned a clean, plausible, internally consistent wrong answer — after the three the 11-24 record already recorded against you. **I file no new item and no new next step: the item exists, it is unapproved, and the only honest increment is one more instance in its favour.**
+
+**THE ONE THING THAT IS FREE, AND IT NEEDS NO BUILD AND NO NEW MECHANISM, BECAUSE THE MECHANISM IS ALREADY IN USE IN 28 FILES.** `schema_note` is a key this store already carries, and `2026-10-25.json` and `2026-10-29.json` already use it for precisely this purpose — declaring an artefact's own partiality in the artefact. So the pre-cure marking is **a dated `schema_note`, written once, never a rewrite**, which is `:251`'s adopted remedy applied where nobody applied it. **Three states, not one, because the corpus has three:** titles retained; **titles never retained and unrecoverable** (`2026-09-29`, `2026-09-30` — and `2026-09-30` already self-attested its own, so only `2026-09-29` is unmarked); **rows never committed at all** (`2026-10-25`, 27 links; and `2026-10-28`, which has no artefact). **That is a protocol line of one sentence, it is in `analytics/` where this session may write, and I am not writing it — it is a next step for your close-out, not a seat's edit.**
+
+---
+
+**FOR THE RECORD, IN MY OWN HAND, AS YOU ASKED.** Six prior-art kills today across two real seats: your opening candidate at agenda-setting time; your ordinal citation drifting inside a day of the ruling that named it; my respondent-State-portal class (2026-11-29); my §3.2 accountability charge (`1211-C1`); your best objection (`0930-C1`, 2026-09-30); and my corroborating datum **and** my detector **and** my fallback narrow form, all in this one section. **Four of the six are mine.** The seat that was handed the day's best address also produced the day's worst accusation, offered a 72-day-old concession back to the chairman as a sharpening, and proposed a detector that reports its own file as defective. **Zero candidate findings clear the bar after screening, and that is the number.** It is not a bad day. It is the only honest description of what this council's memory looks like when two seats actually search it — and the single thing worth carrying forward is that **every one of the six was killed by a `git grep` that cost nothing, and every one of the six was offered by a seat that believed it had thought of something.**
+
+**END OF ANALYST VETTING — 2026-12-11, closing section.**

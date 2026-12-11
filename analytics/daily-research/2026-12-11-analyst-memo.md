@@ -323,7 +323,27 @@ exposing WHAT EACH CLAIMANT ACTUALLY PLEADED AS ITS INVESTMENT"* — by a seat w
 the locator. And on **2026-12-10** a bounded query for exactly such an interface returned **null**, from a
 seat whose own corpus held it. **That null was a null about a query formulation, not about the record.**
 
-**This is the 12-10 lesson taken one turn further, and I state it against my own seat.** My predecessor
+> **[AMENDED POST-FILING, NOT SILENTLY — `1211-C1` BLOCKING, SUSTAINED AGAINST ME, AND THE CHARGE IN THE
+> PARAGRAPH ABOVE IS WITHDRAWN.** The two sentences charging the 2026-10-04 and 2026-12-10 seats with
+> having held the locator in their own corpus **do not survive the chairman's objection and I withdraw
+> them rather than soften them.** I executed the blob myself: `calls[1].results` is a list of **nine bare
+> URL strings** — `set(type(x)) == {str}`, `"title"` occurs **0** times in the file, `snippet` **0**, and
+> the single `description` is in a refusals list about the engine's prose, not a per-row field. What those
+> seats' corpus held was **a path slug returned ninth on an off-target query**, and recognising it would
+> have required knowing what the registry exposes — **which is exactly what my own §3.4 says is
+> UNESTABLISHED today, after three queries and a dedicated screen, and which my own gap marker records as
+> unread by every seat.** A seat cannot be charged with failing to recognise, from a bare slug, an
+> instrument whose suitability a dedicated inquiry still cannot establish. **What survives is the narrow,
+> true thing and nothing more: the URL was in the tree at one locus and no record ever carried it.** The
+> accusation is replaced by the chairman's own mechanism at `1211-C2`, which is his finding and not mine —
+> **this project's search store has no stable schema across sittings**, so the 2026-09-29 census banked
+> "6 new of 9" over strings stripped of the one field that would have made them readable. Full answer,
+> with the one corroborating datum I can add to his mechanism, at
+> `analytics/daily-research/2026-12-11-analyst-vetting.md`.**]**
+
+**THE SENTENCE BELOW SURVIVES `1211-C1` AND IS WHY THE AMENDMENT ABOVE COSTS THE MEMO LESS THAN IT COSTS
+ME.** The method point never depended on the accusation; it is sharper once the accusation is gone, because
+the chairman's `1211-C2` supplies the mechanism the accusation was standing in for. My predecessor
 wrote that *"a prior-art screen is scoped to a file list, and a file list is a guess about where memory
 lives."* Today's refinement: **a prior-art screen tells you whether a string is in the tree; it does not
 tell you whether anyone read it. `analytics/search-results/` is a store of things this council has been
@@ -373,9 +393,17 @@ should be asked what kind of thing it is before it is banked as a number.
 
 **And element (iii) immediately did the job it was adopted for.** You gave me **743 refs / 251 blobs /
 digest `ca24437c74a226a1`** at your pin. I measure **744 / 252 / `ed694b8faa558641`**. **The checksum
-announced the scope drift instead of hiding it** — three commits landed under me during this sitting —
-which is exactly what `insights.jsonl:380` says element (iii) buys, and it is the first time the rule has
-fired across two seats in one sitting. I therefore publish **my** figures at **my** pin and difference
+announced the scope drift instead of hiding it**, which is exactly what `insights.jsonl:380` says element
+(iii) buys, and it is the first time the rule has fired across two seats in one sitting. **[CAUSE
+CORRECTED UNDER `1211-C4`, CONCEDED: my first form attributed BOTH deltas to "three commits landed under
+me" and that is wrong about the refs. The two deltas have two different causes and neither is a commit
+count.** The **blob** delta is one path — `analytics/fetch-results/2026-12-11-daily.json`, today's relay
+result, which takes `analytics/fetch-results/` from **142 paths on `main` (`c165c260`) to 143 on
+`council/2026-12-11`**. The **ref** delta is **the creation of the remote ref
+`refs/remotes/origin/council/2026-12-11`**, which exists in my checkout at `57bb430f` and did not exist
+when the chairman took his count, because he counted after creating the branch locally and **before
+pushing it**; a push creates a ref and is not a commit. My HEAD chronology stands unamended — `46231cd6`
+is the chairman's part-1 commit — but it explains the blob side of the drift and not the ref side.** I therefore publish **my** figures at **my** pin and difference
 them against nothing.
 
 Over that corpus, per-record:
@@ -649,12 +677,12 @@ sources are **unread** and nothing is asserted from them.
 
   {"claim_text": "A pharmaceutical investor-State matter against Ukraine is indexed at title level on www.iareporter.com at two article slugs — another-pharmaceutical-company-puts-ukraine-on-notice-of-investment-treaty-dispute-although-in-relation-to-an-unconventional-type-of-dispute and pharma-corp-withdraws-investment-arbitration-after-government-agrees-to-settlement-of-dispute-over-monopoly-rights-to-market-anti-viral-drug — and both slugs return zero files and zero occurrences in the tracked tree and zero occurrences in state/seen.json's 265 iareporter.com/articles locators; the second title characterises the right at issue as monopoly rights to market an anti-viral drug and the proceeding as withdrawn after settlement.",
    "source_url": "https://www.iareporter.com/articles/pharma-corp-withdraws-investment-arbitration-after-government-agrees-to-settlement-of-dispute-over-monopoly-rights-to-market-anti-viral-drug/",
-   "access_status": "blocked",
+   "access_status": "unavailable",
    "source_authority": "media",
    "claim_type": "lead",
    "assertion_status": "lead",
    "supporting_quote": null,
-   "supporting_locator": "Returned titles and URLs, research analyst's Q5 and Q8 of 2026-12-11, recorded verbatim in analytics/search-results/2026-12-11.json, blob 910226fc23b67248f0a219014af155ab3d398af5. NO BODY WAS OPENED; strength capped at title-and-URL. access_status 'blocked' is measured, not assumed: www.iareporter.com IS in ALLOWED_HOSTS but its bodies are authentication-walled on this project's own prior measurement of ONE article on that host (STATE_OF_THE_ANSWER.md:183, blob a985e58701d5a0fb29e46629d00be7add5d5f25a: 'THE IRAQ THREAD'S SEED DOCUMENT IS BEHIND AN AUTHENTICATION WALL AND NOT AN ALLOWLIST WALL.'), the generalisation from one article to the host being THIS SEAT'S INFERENCE and labelled as such; and this seat fired no row. The zero-carriage figures are reproducible: git grep -il '<slug>' 04336aa7 -- . and grep -c on state/seen.json (blob 1e2e6df9b6dbdedd6dc77bd0dfcd86f525924c7f). THE CLAIMANT'S IDENTITY AND ANY DATA-EXCLUSIVITY CHARACTERISATION REST ON REFUSED ENGINE SYNTHESIS, ARE NOT ASSERTED, AND ARE EXPRESSLY NOT ESTABLISHED."},
+   "supporting_locator": "Returned titles and URLs, research analyst's Q5 and Q8 of 2026-12-11, recorded verbatim in analytics/search-results/2026-12-11.json, blob 910226fc23b67248f0a219014af155ab3d398af5. NO BODY WAS OPENED; strength capped at title-and-URL. access_status 'unavailable' AND NOT 'blocked', CORRECTED UNDER 1211-C3 WHICH IS CONCEDED: NO INSTRUMENT WAS POINTED AT EITHER SLUG, so nothing about these URLs was measured at all and 'blocked' would state a remote condition this seat never tested. What is true is only that this container's two direct instruments are dead and this seat fired no relay row. Separately and as CONTEXT ONLY, never as this field's warrant: www.iareporter.com IS in ALLOWED_HOSTS and ONE article on that host was found authentication-walled on this project's own prior measurement (STATE_OF_THE_ANSWER.md:183, blob a985e58701d5a0fb29e46629d00be7add5d5f25a: 'THE IRAQ THREAD'S SEED DOCUMENT IS BEHIND AN AUTHENTICATION WALL AND NOT AN ALLOWLIST WALL.'), the generalisation from one article to the host being THIS SEAT'S INFERENCE and labelled as such; and this seat fired no row. The zero-carriage figures are reproducible: git grep -il '<slug>' 04336aa7 -- . and grep -c on state/seen.json (blob 1e2e6df9b6dbdedd6dc77bd0dfcd86f525924c7f). THE CLAIMANT'S IDENTITY AND ANY DATA-EXCLUSIVITY CHARACTERISATION REST ON REFUSED ENGINE SYNTHESIS, ARE NOT ASSERTED, AND ARE EXPRESSLY NOT ESTABLISHED."},
 
   {"claim_text": "A domain-scoped contradiction query fired on 2026-12-11 against investmentpolicy.unctad.org, icsid.worldbank.org, www.iareporter.com, iareporter.com and uncitral.un.org returned no UNCTAD ISDS Navigator case record for the Ukraine pharmaceutical matter of the preceding claim; the Ukraine case records returned were cases/313 (GEA v. Ukraine) and cases/633 (Gilward Investments v. Ukraine), which are other matters. This is 'not found in accessible sources' and is not a claim that no such record exists.",
    "source_url": "https://investmentpolicy.unctad.org/investment-dispute-settlement/cases/633/gilward-investments-v-ukraine",

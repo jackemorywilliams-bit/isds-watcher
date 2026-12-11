@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-11",
+  "seat": "research-analyst",
+  "measured_at_commit": "04336aa77ae0f27c6ff98c3071371179597aeb8e",
+  "closed_corpus_rule": "2026-12-07 binding ruling applied throughout. NO QUOTATION ANYWHERE IN THIS FILE OR IN THE SEAT'S MEMO RESTS ON A SEARCH RESULT. Only returned TITLES and URLs are recorded; every engine synthesis is REFUSED IN FULL and is neither transcribed nor relied on. The permitted product of a row is A LOCATOR FOR A HUMAN READ.",
+  "budget": {"authorised_by_chairman": 8, "fired": 8, "returned_unspent": 0,
+             "allocation": "1 standing monitored-author check (outside both assignments, declared), 4 to assignment (A) the falsifying search, 3 to assignment (B) the precondition question - of which the 8th was spent as the CONTRADICTION QUERY owed under STATE_OF_THE_ANSWER.md:567 before a synthesis-supplied lead could be banked, and is counted against (A)"},
+  "instrument": {
+    "fetch": "DEAD on both direct instruments. Taken from the chairman's session-open probe on a neutral control and NOT re-derived by this seat, per the standing rule. No curl, no WebFetch was attempted against any research host.",
+    "search": "ALIVE - WebSearch, this seat's only live external instrument.",
+    "relay": "NOT TOUCHED. The committed relay is the chairman's and had already fired today; this seat added no row."
+  },
+  "calls": [
+    {
+      "id": "Q1",
+      "assignment": "standing monitored-author protocol, fired FIRST per prompts/research_analyst.txt",
+      "query": "Anthea Roberts EJIL:Talk December 2026",
+      "result": "NO TITLE-LEVEL CARRIER FOR A NEW POST WAS RETURNED.",
+      "stated_at_exact_strength": "The engine returned no such title. That is NOT a fact about her author page, about ejiltalk.org, or about whether she has published. No body was read. Nothing is asserted.",
+      "synthesis": "REFUSED IN FULL",
+      "returned_titles_and_urls": [
+        ["from original intentions to unforeseeable change of circumstances", "https://research.ceu.edu/en/publications/from-original-intentions-to-unforeseeable-change-of-circumstances/"],
+        ["EJIL Analysis", "https://www.ejiltalk.org/category/ejil-analysis/?pagenum=3"],
+        ["Two Weeks in Review: 17-28 November 2025", "https://www.ejiltalk.org/two-weeks-in-review-17-28-november-2025/"],
+        ["Anthea Roberts", "https://www.justsecurity.org/author/robertsanthea/"],
+        ["Two Weeks in Review: 5-16 October 2026", "https://www.ejiltalk.org/two-weeks-in-review-5-16-october-2026/"]
+      ]
+    },
+    {
+      "id": "Q2",
+      "assignment": "(A) falsifying - formulation class 1: FILING-DOCUMENT DESIGNATOR (quoted document title a notice would carry) + asset vocabulary",
+      "query": "\"notice of arbitration\" \"trade secrets\" investment treaty arbitration 2026 claimant covered investment",
+      "result": "NO RETURNED TITLE NAMES A MATTER IN WHICH TRADE SECRETS ARE THE PLEADED COVERED INVESTMENT. One asset-naming lead appeared in SYNTHESIS ONLY and is refused on two independent grounds; see memo section 2.2.",
+      "synthesis": "REFUSED IN FULL. It named a matter and characterised its pleaded assets. The matter it named resolves, on this council's own relay-attested body, to ICSID Case No. ARB/24/16, which is under standing QUARANTINE and may be named as the address of a retrieval and never as the subject of a proposition. The literal is also prior art at 107 files. Nothing is banked.",
+      "returned_titles_and_urls": [
+        ["206 tech disputes and investment treaty arbitration 2026", "https://www.biicl.org/documents/206_tech_disputes_and_investment_treaty_arbitration_2026.pdf"],
+        ["ITN Issue 3, 2026", "https://www.iisd.org/itn/?p=17617"],
+        ["ITN Issue 1, 2026", "https://www.iisd.org/itn/?p=16934"],
+        ["Update on investor-State arbitrations: 400 cases filed under investment treaties since 2020", "https://investmentpolicy.unctad.org/news/hub/1793/20260401-update-on-investor-state-arbitrations-400-cases-filed-under-investment-treaties-since-2020"],
+        ["Investor-State Arbitration 2026", "https://chambers.com/practice-guides/guides/investor-state-arbitration-2026"],
+        ["italaw19600302 - Qatar Pharma v. Saudi Arabia - Judgment of the High Court of Justice of England and Wales, 2026 EWHC 2447 (Comm) - September 22, 2026", "https://www.italaw.com/sites/default/files/case-documents/ca/N13935/italaw19600302%20-%20Qatar%20Pharma%20v.%20Saudi%20Arabia%20-%20Judgment%20of%20the%20High%20Court%20of%20Justice%20of%20England%20and%20Wales%2C%202026%20EWHC%202447%20%28Comm%29%20-%20September%2022%2C%202026.pdf"],
+        ["italaw181269678 - Petrogas Exploration & Production v. Netherlands - Procedural Order No. 1, March 29, 2026", "https://www.italaw.com/sites/default/files/case-documents/pca/PCA-2025-47/italaw181269678%20-%20Petrogas%20Exploration%20%26%20Production%20v.%20Netherlands%20-%20Procedural%20Order%20No.%201%2C%20March%2029%2C%202026.pdf"]
+      ],
+      "prior_art_on_the_returned_leads": "Qatar Pharma 28 files, EWHC 2447 14 files, BIICL 59 files, Spentech 107 files - all prior art at commit 04336aa. Petrogas 1 file. No novelty claim is filed on any of them."
+    },
+    {
+      "id": "Q3",
+      "assignment": "(A) falsifying - formulation class 2: pharma-regulatory asset + the FILING EVENT, recency-windowed",
+      "query": "\"request for arbitration\" OR \"notice of intent\" pharmaceutical \"clinical trial data\" OR \"data exclusivity\" investment treaty claim 2026",
+      "result": "NO RETURNED TITLE NAMES A 2026 FILING WITH CLINICAL-TRIAL DATA OR DATA EXCLUSIVITY AS THE PLEADED COVERED INVESTMENT. Every returned title is practitioner or academic commentary, or a matter already in this repository.",
+      "synthesis": "REFUSED IN FULL. It supplied the seed for Q5 and that seed is treated as a SYNTHESIS-ONLY LEAD requiring the contradiction query owed by STATE_OF_THE_ANSWER.md:567, which was fired as Q8.",
+      "returned_titles_and_urls": [
+        ["Pharmaceuticals: a new frontier in investment treaty arbitration", "https://globalarbitrationreview.com/article/pharmaceuticals-new-frontier-in-investment-treaty-arbitration"],
+        ["pharmaceuticals a new frontier in investment treaty arbitration", "https://www.winston.com/en/insights-news/pharmaceuticals-a-new-frontier-in-investment-treaty-arbitration"],
+        ["Strong Medicine: Using Investment Treaties to Mitigate Foreign Regulatory Risk in the Life Sciences", "https://www.whitecase.com/insight-alert/strong-medicine-using-investment-treaties-mitigate-foreign-regulatory-risk-life"],
+        ["CRA Life Sciences Investment treaty disputes 2021", "https://media.crai.com/wp-content/uploads/2021/12/14164946/CRA-Life-Sciences-Investment-treaty-disputes-2021.pdf"],
+        ["By Valentina S. Vadi*", "https://jipel.law.nyu.edu/vol-5-no-1-4-vadi-2/"],
+        ["Industry: Pharmaceuticals", "https://globalarbitrationreview.com/industry/pharmaceuticals?page=1"],
+        ["Dual national's pharma claim against Venezuela gets underway", "https://globalarbitrationreview.com/article/dual-nationals-pharma-claim-against-venezuela-gets-underway"]
+      ]
+    },
+    {
+      "id": "Q4",
+      "assignment": "(A) falsifying - formulation class 3: THE TRIBUNAL'S OWN LIKELY WORDS as an exact phrase (a formulation class this council has not fired before)",
+      "query": "\"trade secrets as a covered investment\" OR \"trade secrets constitute a covered investment\" arbitration tribunal",
+      "result": "ZERO RETURNED TITLES CARRY EITHER EXACT PHRASE. Every return is commentary on trade secrets as a PROCEDURAL CONFIDENTIALITY problem (protective orders, confidentiality clubs) or treaty text, not on trade secrets as a covered investment.",
+      "stated_at_exact_strength": "This is a null about an exact-phrase formulation on one instrument on one date. It is NOT evidence that no tribunal has written those words, and it is not read as support for the central negative - which insights.jsonl:234 forbids the search track from supplying.",
+      "synthesis": "REFUSED IN FULL",
+      "returned_titles_and_urls": [
+        ["protecting trade secrets under international investment law what secrets investors should not tell states", "https://ip.mpg.de/en/publications/details/protecting-trade-secrets-under-international-investment-law-what-secrets-investors-should-not-tell-states.html"],
+        ["Paris Arbitration Week: Arbitration and Trade Secrets", "https://legalblogs.wolterskluwer.com/arbitration-blog/paris-arbitration-week-arbitration-and-trade-secrets/"],
+        ["Chapter 17: Investment - Text of the 2023 Canada - Ukraine Free Trade Agreement", "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/ukraine/text-texte/2023/17.aspx?lang=eng"],
+        ["preserving trade secrets in international arbitration", "https://www.bclplaw.com/print/v2/content/1503963/preserving-trade-secrets-in-international-arbitration.pdf"],
+        ["repository.law.uic.edu", "https://repository.law.uic.edu/ripl/vol15/iss2/3"],
+        ["convergence wto dispute settlement and investor state arbitration closer look", "https://cjil.uchicago.edu/print-archive/convergence-wto-dispute-settlement-and-investor-state-arbitration-closer-look"]
+      ],
+      "prior_art": "Daria Kim 12 files - the uic.edu locus is the Kim memo's own author and is PRIOR ART, not a find. The 2026-09-09 record at line 338 already established the procedural-confidentiality collapse for a query of this family; today's null REPRODUCES it at a new formulation class and no insight is proposed for it."
+    },
+    {
+      "id": "Q5",
+      "assignment": "(A) falsifying - backsourcing from the Q3 synthesis seed, title-level only",
+      "query": "Gilead Sciences Ukraine bilateral investment treaty notice of dispute sofosbuvir data exclusivity generic registration",
+      "result": "A PHARMACEUTICAL INVESTOR-STATE MATTER AGAINST UKRAINE IS INDEXED AT TITLE LEVEL ON FOUR HOSTS AND IS ABSENT FROM THIS REPOSITORY AT TWELVE SCREENED LITERALS. See memo section 2.3. THE CLAIMANT IDENTITY AND THE DATA-EXCLUSIVITY THEORY REST ON REFUSED SYNTHESIS AND ARE NOT ESTABLISHED.",
+      "synthesis": "REFUSED IN FULL",
+      "returned_titles_and_urls": [
+        ["another pharmaceutical company puts ukraine on notice of investment treaty dispute although in relation to an unconventional type of dispute", "https://www.iareporter.com/articles/another-pharmaceutical-company-puts-ukraine-on-notice-of-investment-treaty-dispute-although-in-relation-to-an-unconventional-type-of-dispute/"],
+        ["company sues ukraine bid corner hepatitis c drug market", "https://archive.kyivpost.com/business/company-sues-ukraine-bid-corner-hepatitis-c-drug-market.html"],
+        ["Jump to navigation", "https://italaw.com/node/5401"],
+        ["www.italaw.com", "https://www.italaw.com/cases/5401"],
+        ["17:26 30.01.2017", "https://en.interfax.com.ua/news/economic/399710.html"],
+        ["Government authorizes health minister to sign amicable agreement with Gilead", "https://en.interfax.com.ua/news/economic/400244-amp.html"],
+        ["ukraine protecting investments through entry agreements between pharma and government", "https://www.pharmexec.com/view/ukraine-protecting-investments-through-entry-agreements-between-pharma-and-government"],
+        ["letter gilead sciences attempts remove generic sofosbuvir ukraine", "https://msfaccess.org/letter-gilead-sciences-attempts-remove-generic-sofosbuvir-ukraine"]
+      ],
+      "allowlist_status_of_each_locator": "www.iareporter.com IN ALLOWED_HOSTS (scripts/fetch_relay.py:48-69, verified by execution at 04336aa). italaw.com and www.italaw.com are in ALLOWED_HOSTS but under this council's STANDING PROHIBITION, which is not re-opened and against which no row is proposed. archive.kyivpost.com, en.interfax.com.ua, www.pharmexec.com, msfaccess.org: NOT in ALLOWED_HOSTS.",
+      "note_on_the_two_italaw_rows": "The two italaw URLs carry NO CAPTION in their returned titles (\"Jump to navigation\" and \"www.italaw.com\"), so the case id 5401 is tied to no party name by anything returned. It is recorded as a weak locator with that weakness named."
+    },
+    {
+      "id": "Q6",
+      "assignment": "(B) precondition - the candidate instrument of the right KIND",
+      "query": "UNCITRAL Transparency Registry notice of arbitration statement of claim repository published documents investor-State",
+      "result": "A NAMED, TITLE-CARRIED, ALLOWLIST-RESIDENT CANDIDATE INSTRUMENT WAS IDENTIFIED. See memo section 3.",
+      "synthesis": "REFUSED IN FULL. The engine characterised the registry's governing rules, its coverage, its submission obligations, its redaction practice and its funding. NONE of that is transcribed, relied on or asserted anywhere. Every statement in the memo about this instrument rests on either (a) a returned title or URL, or (b) this repository's own measurable content.",
+      "returned_titles_and_urls": [
+        ["Transparency Registry - Search disputes", "https://uncitral.un.org/en/transparencyregistry-search"],
+        ["Transparency Registry - Search disputes", "https://uncitral.un.org/en/node/1060"],
+        ["Transparency Registry", "https://uncitral.un.org/en/node/805"],
+        ["Transparency Registry", "https://uncitral.un.org/transparencyregistry"],
+        ["Transparency Registry", "https://uncitral.un.org/en/node/5604"],
+        ["How to submit documents", "https://uncitral.un.org/en/transparencyregistry/how-submit-documents"],
+        ["How to submit documents", "https://uncitral.un.org/en/node/1069"],
+        ["Economic sector", "https://uncitral.un.org/en/transparencyregistry-search/economic-sector"],
+        ["uncitral.un.org", "https://uncitral.un.org/en/transparencyregistry-search/respondent"],
+        ["For information only - not an official document", "https://unis.unvienna.org/unis/en/pressrels/2014/unisl197.html"]
+      ],
+      "allowlist_status": "uncitral.un.org IS a member of ALLOWED_HOSTS - verified by executing a parse of scripts/fetch_relay.py at commit 04336aa, set spanning lines 48-69."
+    },
+    {
+      "id": "Q7",
+      "assignment": "(B) precondition - the coded-dataset instrument class, which has zero carriers in this repository",
+      "query": "PITAD PluriCourts Investment Treaty Arbitration Database coded type of investment claimed per case",
+      "result": "A SECOND CANDIDATE INSTRUMENT CLASS WAS NAMED AT TITLE LEVEL - an academic coded dataset. Its host is NOT on ALLOWED_HOSTS; its announcement sits on one that is. WHETHER IT CARRIES A PLEADED-INVESTMENT VARIABLE IS UNRESOLVED and is not asserted in either direction.",
+      "synthesis": "REFUSED IN FULL, including its account of the dataset's scope, its coding source and its variable count.",
+      "returned_titles_and_urls": [
+        ["PITAD Investment Law and Arbitration Database: Version 1.0", "https://www.iisd.org/itn/2019/04/23/pitad-investment-law-and-arbitration-database-version-1-0/"],
+        ["PITAD Investment Law and Arbitration Database: Version 1.0", "https://www.iisd.org/itn/en/?p=6084"],
+        ["pitad investment law and arbitration database", "https://researchprofiles.ku.dk/da/datasets/pitad-investment-law-and-arbitration-database/"],
+        ["uio.no", "https://jus.uio.no/ior/english/about/news/2015/database.html"],
+        ["Base de donnees PITAD sur l'arbitrage et le droit de l'investissement : version 1.0", "https://www.iisd.org/itn/fr/2019/04/23/base-de-donnees-pitad-sur-larbitrage-et-le-droit-de-linvestissement-version-1-0/"],
+        ["ISDS Navigator: About and Methodology", "https://investmentpolicy.unctad.org/pages/1057/isds-navigator-about-and-methodology"]
+      ],
+      "allowlist_status": "pitad.org is NOT a member of ALLOWED_HOSTS (verified by execution at 04336aa). www.iisd.org and iisd.org ARE members, so the ANNOUNCEMENT is relay-reachable while the DATASET is not. No wp-json row is proposed; the standing prohibition on IISD wp-json paths is honoured and the /itn/2019/04/23/... permalink is the proposed address, not the ?p= or wp-json forms."
+    },
+    {
+      "id": "Q8",
+      "assignment": "(A) falsifying - THE CONTRADICTION QUERY owed by STATE_OF_THE_ANSWER.md:567 before a synthesis-supplied lead may be banked. DESIGNED TO DESTROY the Q5 lead, not to confirm it: a primary-register-scoped search for a registered case.",
+      "query": "Gilead Ukraine investment treaty arbitration case registered tribunal",
+      "allowed_domains": ["investmentpolicy.unctad.org", "icsid.worldbank.org", "www.iareporter.com", "iareporter.com", "uncitral.un.org"],
+      "result": "THE CONTRADICTION QUERY PARTLY SUCCEEDED, AND IT IS WHAT KEEPS THE CENTRAL NEGATIVE STANDING. (i) NO UNCTAD ISDS NAVIGATOR CASE RECORD FOR THE MATTER WAS RETURNED despite the Navigator's own domain being in allowed_domains; the Ukraine case records that came back are OTHER matters (cases/313 GEA v. Ukraine, cases/633 Gilward Investments v. Ukraine). (ii) A SECOND IAReporter TITLE WAS RETURNED and it characterises the pleaded right, at title level, as MONOPOLY RIGHTS TO MARKET AN ANTI-VIRAL DRUG and the proceeding as WITHDRAWN AFTER SETTLEMENT - which places the asset in the MARKET-EXCLUSIVITY class that insights.jsonl:234's own bounds clause has ALREADY bounded as sitting ABOVE the trade-secret floor.",
+      "synthesis": "REFUSED IN FULL",
+      "returned_titles_and_urls": [
+        ["Pharma corp withdraws investment arbitration after Ukraine government agrees to settlement of dispute over monopoly rights to market anti-viral drug", "https://www.iareporter.com/articles/pharma-corp-withdraws-investment-arbitration-after-government-agrees-to-settlement-of-dispute-over-monopoly-rights-to-market-anti-viral-drug/"],
+        ["GEA v. Ukraine", "https://investmentpolicy.unctad.org/investment-dispute-settlement/cases/313/gea-v-ukraine"],
+        ["Gilward Investments v. Ukraine", "https://investmentpolicy.unctad.org/investment-dispute-settlement/cases/633/gilward-investments-v-ukraine"],
+        ["INTERNATIONAL CENTRE FOR SETTLEMENT OF INVESTMENT DISPUTES WASHINGTON, D.C.", "https://icsid.worldbank.org/sites/default/files/parties_publications/C9734/D%20-%20Statement%20of%20Claim%20-%2006.10.%202022/Legal%20Authorities/CL-0076-ENG%20-%20Tokio%20Tokeles%20v%20Ukraine.pdf"],
+        [",. t UKRAINE Treaty Series No. 24 (1993) Agreement", "https://investmentpolicy.unctad.org/international-investment-agreements/treaty-files/2365/download"]
+      ],
+      "collateral_observation_recorded_and_not_claimed": "One returned icsid.worldbank.org URL contains the path segment 'D - Statement of Claim - 06.10. 2022'. That is a URL-level observation about ICSID's parties_publications tree and nothing more; no body was opened, no matter is identified from it, and no proposition is built on it. It is logged here because a later seat would otherwise find it and read the silence as concealment."
+    }
+  ],
+  "method_note": "The two queries that earned their budget were Q6 and Q8. Q6 earned it by NAMING AN INSTRUMENT on an allowlisted host where the record said none was known. Q8 earned it by being DESIGNED TO DESTROY this seat's own best lead and partly succeeding - it is the reason the central negative stands tonight rather than being reported as shaken. Q2 and Q4 were honest nulls at two new formulation classes. THE DAY'S FORMULATION LESSON: the exact-phrase class in Q4 (the tribunal's own likely words) returned a CLEAN, INTERPRETABLE zero where the keyword classes returned noise - a zero on an exact phrase is a narrower and more useful null than a zero on a keyword conjunction, and it costs the same."
+}

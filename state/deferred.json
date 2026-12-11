@@ -1,1 +1,18 @@
-{}
+{
+  "gmail_scholar": {
+    "https://ipec.ac.in/wp-content/uploads/2026/12/IPEC-Journal-of-Management-Volume-1-Issue-1-December-2026.pdf#page=117": {
+      "attempts": 0,
+      "first_deferred": "2026-12-11T23:48:49.640430+00:00",
+      "intake": {
+        "at": "2026-12-11T23:48:49.640430+00:00",
+        "by": "scholar-intake",
+        "window_days": 3
+      },
+      "last_outcome": "intake",
+      "published": "2026-12-11T07:14:50+00:00",
+      "summary": "R Kaur\u00a0- IPEC JOURNAL OF MANAGEMENT \u2026 Article 39 (2) of TRIPS sets three essential requirements for protecting undisclosed information : the information must be secret ; it must \u2026 Unauthorised acquisition of confidential technological information may constitute trade secret \u2026 Save",
+      "title": "BEYOND THE ALGORITHM: INTELLECTUAL PROPERTY PROTECTION AND CORPORATE ESPIONAGE IN THE GLOBAL AI INDUSTRY\u2013A CRITICAL STUDY OF\u00a0\u2026",
+      "url": "https://ipec.ac.in/wp-content/uploads/2026/12/IPEC-Journal-of-Management-Volume-1-Issue-1-December-2026.pdf#page=117"
+    }
+  }
+}

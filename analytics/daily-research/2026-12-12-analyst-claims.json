@@ -1,0 +1,51 @@
+[
+  {
+    "claim_id": "1212-01",
+    "status": "candidate",
+    "ring": "instrument / precondition for ring 1",
+    "proposition": "The relay slot that the open thread `uncitral-transparency-registry-coverage-and-contents-unread` named as its own closing condition has now been spent with a `find` taken from attested served prose, and the returned 400-character window of https://uncitral.un.org/en/transparencyregistry-search carries United Nations site-wide search-widget and top-level navigation chrome and NO case caption, document title, case number or facet list.",
+    "source": "analytics/fetch-results/2026-12-12-daily.json records[1], blob 3f611f7e8986129e9b34eb0f6730f34dd26a5501 at commit 9f6cd06307ec1ff6c43335ff3913b4aeefdf02b4; fetched_at 2026-12-12T11:20:20Z, runner run 48967988270; HTTP 200, text/html, 69579 bytes, control_ok true, void false",
+    "carrying_span": "anol Navigation English [...] Search Menu Search Clear Submit Include files and documents Search Clear Search News Our work Global Health Local Human rights Peace and security Group Heading Covid-19 Events and news Get involved Live now [sequence repeated]",
+    "access_status": "available",
+    "strength": "SERVED PROSE, relay-attested. This is the ONLY proposition in today's return that is not capped at title level.",
+    "bounds_that_travel_with_it": "(a) IT DOES NOT CLOSE THE ROUTE. The chairman's pre-registered closing outcome -- served prose showing the facets to be a controlled classification vocabulary only -- was NOT reached; the window reaches no facet list at all. No sitting may record the route as closed on this batch. (b) IT DOES NOT MOVE THE GAP. Per-case document titles were the only outcome that would, and none appeared. (c) THE CONCLUSION IS THE CHAIRMAN'S, PRE-REGISTERED BEFORE FIRING AS OUTCOME (iii), AND THE CREDIT IS HIS, NOT MINE. (d) I did not adjudicate this batch; the chairman reserved that ruling.",
+    "amended_post_filing": null
+  },
+  {
+    "claim_id": "1212-02",
+    "status": "candidate",
+    "ring": "instrument / method",
+    "proposition": "The string `Include files and documents`, from which the 2026-12-12 relay row's `find` was taken, is United Nations host-wide masthead chrome rather than a Transparency Registry element: it occurs at the same masthead position in this project's own retained relay excerpts for three `uncitral.un.org` URLs that share no subject matter, and has been held in this repository since 2026-08-03.",
+    "source": "Executed at commit 9f6cd06307ec1ff6c43335ff3913b4aeefdf02b4: `git grep -ilF \"Include files and documents\"` returns 5 files / 8 occurrences. Carriers: analytics/fetch-results/2026-08-03-queued.json (blob 643adc1ee841f6d18cab83849955a23d1db1f1b5) records[1] -> https://uncitral.un.org/en/commission and records[3] -> https://uncitral.un.org/en/about/pressreleases; analytics/fetch-results/2026-08-11-daily.json (blob 15e0f28c1b2a8eddc939aa7dd18a6ac0a886d529) records[2]; analytics/fetch-results/2026-08-13-uncitral-digest-control.json (blob 7415b2694c3fdc0bc8262d54a6fe3776e0e68bf8) records[2] and records[3]; analytics/fetch-results/2026-12-12-daily.json records[1] and records[2]",
+    "carrying_span": "Commission Sessions | United Nations Commission on International Trade Law Skip to main content Welcome to the United Nations [...] Navigation English [...] Search Menu Search Clear Submit Include files and documents Se [analytics/fetch-results/2026-08-03-queued.json records[1].excerpt]",
+    "access_status": "available",
+    "strength": "SERVED PROSE on both sides of the comparison; executed counts, not inferred.",
+    "bounds_that_travel_with_it": "(a) NO NEW RULE IS CLAIMED. The defect is `boilerplate-preemption`, named at analytics/daily-research/2026-08-05.md:146, restated at :370 and logged at :977 as an insight under T-instrument-access-method, 129 days before today; the positive criterion that a find must span a boundary is at analytics/daily-research/2026-10-13.md:2118-2119; and scripts/fetch_relay.py:119-121 says in its own docstring that the opening of a page is almost always navigation chrome. THIS IS A NAMED PRIOR RULE GOING UNAPPLIED, NOT A DISCOVERY. (b) The cross-URL identity is of the string and its masthead POSITION; I opened no body and do not assert the three pages share an identical markup region. (c) The provenance half of the chairman's pre-registration is SOUND -- the find did come from executed served prose and not from a search title, which is what 2026-12-11.md section 5.8 item 1 required. It is the NOVELTY half -- 'about 290 characters of ground this council has never held' -- that does not survive.",
+    "amended_post_filing": null
+  },
+  {
+    "claim_id": "1212-03",
+    "status": "candidate",
+    "ring": "instrument / method, proposed as a screen and not as a rule",
+    "proposition": "The 2026-08-05 pre-flight question on `find` selection has a free proxy that a seat with no retrieval capability can execute: count a candidate `find`'s carriers in this project's own `analytics/fetch-results/` corpus, and reject it if it already appears in an excerpt for a different URL on the same host.",
+    "source": "Its one validated instance is claim 1212-02, which killed today's anchor at zero cost. The rule it serves is analytics/daily-research/2026-08-05.md:977 (blob 879ef8c47639d8a90ec3f25e64a009efb8dc58fd): 'Before firing a row, answer: is the first occurrence of this string in the tag-stripped body the occurrence I want?'",
+    "carrying_span": "`find` selects a position, not a proposition. A `find_matched: true` is a statement about where a string first occurs, and there are at least two ways for that position to be uninformative -- request-echo [...] and boilerplate-preemption [analytics/daily-research/2026-08-05.md:146 -- pincite corrected from :370 before filing on an executed line-level check]",
+    "access_status": "available",
+    "strength": "A METHOD PROPOSAL WITH ONE VALIDATED INSTANCE. The weakest item in this return and offered as such.",
+    "bounds_that_travel_with_it": "(a) THE ASYMMETRY IS THE WHOLE OF ITS HONESTY: A HIT IS CONCLUSIVE, A MISS LICENSES NOTHING. A string absent from the corpus may still be boilerplate on a page this council has never fetched; the screen can kill an anchor and can never bless one. (b) It is strictly WEAKER than the match_offset / body_chars instrumentation proposed at 2026-08-05.md:372, which remains PROPOSED AND UNBUILT and which I have not built. (c) IT MAY WELL BE RULED A RESTATEMENT of :977 and I will not contest that ruling; the asymmetry clause is the only part I would defend, on the ground that no prior record states it. (d) NOTHING IS BUILT: this is a proposal to the operator, not a change to any file in scripts/.",
+    "amended_post_filing": null
+  },
+  {
+    "claim_id": "1212-04",
+    "status": "lead",
+    "ring": "ring 1 near-miss / matter identity",
+    "proposition": "No claimant identity, case number or treaty for the pharmaceutical investor-State matter against Ukraine is indexed in any title returned on any host in ALLOWED_HOSTS by two domain-scoped calls on 2026-12-12; the publisher anonymises the matter in the article title itself, which reads `Pharma corp`, while maintaining a separate caption-keyed per-case index at iareporter.com/arbitration-cases/<slug> in which no pharmaceutical Ukraine matter was returned.",
+    "source": "analytics/search-results/2026-12-12.json calls S4 and S5, twenty returned rows with titles and URLs verbatim. ALLOWED_HOSTS read by executing ast.literal_eval over the assignment in scripts/fetch_relay.py (blob 7204847f908d7958584842e523da8ae0ecd08703, :48-69): 19 hosts.",
+    "carrying_span": "N/A -- AND THE REASON IS THE CLAIM. No body was opened and no title may be quoted as prose under the 2026-12-07 closed-corpus ruling. The returned row titles are recorded verbatim in the search-results artefact as DATA about what is indexed, not as prose. This claim is TITLE-AND-URL STRENGTH ONLY and is a NEGATIVE, which the cross-BIT consistency rule requires be recorded in the memo and never asserted as fact.",
+    "access_status": "unavailable",
+    "access_status_note": "Measured, not assumed, per the rule adopted from 1211-C3: both direct retrieval instruments are dead in this container and I fired no relay row, so no instrument was pointed at any of these resources.",
+    "strength": "A MEASURED NEGATIVE AT ONE INSTRUMENT, ONE DAY, TWO CALLS. 'Not found in accessible sources', NEVER 'no such record exists'.",
+    "bounds_that_travel_with_it": "(a) IT CANNOT FALSIFY THE CENTRAL NEGATIVE and is not offered as doing so: the right is characterised at title level as monopoly rights to market an anti-viral drug, the granted publicly notifiable administrative class that insights.jsonl:234's bounds clause places ABOVE the trade-secret floor, and the proceeding is characterised as withdrawn after settlement, which does not satisfy the 'filed or decided' limb. (b) THE CLAIMANT NAME AND THE DATA-EXCLUSIVITY THEORY REMAIN UNASSERTED. Both reached me again today through engine synthesis alone and both are refused again. (c) The /arbitration-cases/ path class is PRIOR ART of 2026-08-23 (analytics/daily-research/2026-08-23.md:433 and :237, logged as 0823-R11, blob 403bb45cafb3a89b1fb1760dacbe700c2ff064c2); only its application to this matter is mine, and that application returns a null. (d) Five ICSID case numbers, registration dates, an award date and treaty bases for OTHER Ukraine matters were offered by the engine's prose and ALL ARE REFUSED; none appears as a fact anywhere.",
+    "amended_post_filing": null
+  }
+]

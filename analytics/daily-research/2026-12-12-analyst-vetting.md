@@ -235,6 +235,12 @@ HEAD-EXCERPT rows (find falsy):  7   carrying "Include files and documents": 5  
 FIND-CENTRED rows             : 61   carrying "Include files and documents": 1   empty: 30
 ```
 
+**Scope note on the face of the number, because the two tables use different populations:** the split
+above counts `text/html` rows ONLY, so the 7 head rows are the four HTML URLs' head rows
+(1 + 4 + 0 + 2) and the `application/pdf` URL's single head row is excluded — it returns the empty
+string by content type at `scripts/fetch_relay.py:124-125` and can carry nothing. The §3 census table
+above counts all rows including that one.
+
 and per URL:
 
 ```
@@ -320,5 +326,46 @@ that favoured me, and one of those does not reproduce (§0.2).
 ran his positive control before objecting and it killed his best charge and improved my claim. **I did
 not run the equivalent control on my own strongest claim — the host census was executable from the
 moment I wrote the word `host-wide`, and I published the universal first and the population never.**
+
+---
+
+## 5. A COMMIT HAZARD I FOUND AFTER FILING, AND IT IS THE ONE THING IN THIS FILE THE CHAIRMAN MUST ACT ON
+
+**Commit `404cd63` ("part 4a — vetting answers filed, and the seat's amendments") DOES NOT CONTAIN THE
+AMENDMENTS. The blocking objection's cure is in my working tree and NOT in the record.** Executed:
+
+```
+$ git show 404cd63:analytics/daily-research/2026-12-12-analyst-claims.json
+   1212-02  'host-wide masthead chrome' present in COMMITTED proposition:  True
+   1212-02  amended_post_filing in COMMITTED version:                      None
+   1212-04  committed access_status_note still the uncorrected sentence:   True
+
+                                                    committed @404cd63                        working tree
+2026-12-12-analyst-claims.json   18bf50e86a2fc35198087002816ec57346d11c9e   77c93d50adf18a5d7760e4265c220aafec24661c
+2026-12-12-analyst-memo.md       f3415e5255a1ded76edb61b3c2d42c780ea4b94a   5309dd785c73e93f018963f0aa96e22d0e79379a
+2026-12-12-analyst-vetting.md    f1f23424f0204e0645b552540d7738b9827042be   85d254eac5c2a58b5a8fcef82469abd4e86d2b54
+```
+
+**So as the record stands, `1212-C3` reads as conceded in the vetting file while the ledger artefact
+still asserts the struck universal, and `1212-04` still carries an `access_status_note` I have conceded
+is wrong as written.** That is the worst possible intermediate state — a cure described in prose and
+absent from the structured field a successor would actually screen — and it is exactly the
+`narrow in the entry, wide in the body` failure `prompts/carrying_span_rule.md` names as **not closed**.
+
+**`git diff` at my pin shows what is outstanding and it is small:** 7 insertions / 7 deletions in the
+claims file (the `1212-02` proposition, source, carrying span and bounds; the `1212-04`
+`access_status_note`; both `amended_post_filing` fields), the mirrored 7/7 in the memo's embedded
+block, and 6 insertions in this file (§3.2's scope note). **A second commit closes it. I cannot make
+it and I have not tried** — the standing instruction is that I commit nothing and push nothing, and a
+relay run was in flight on this branch.
+
+**I also confirm I did not touch `analytics/daily-research/2026-12-12.md`.** It shows `+122` in the
+working tree; my writes today were to the three `-analyst-*` files and
+`analytics/search-results/2026-12-12.json` and nothing else.
+
+**And the citation form held through all of it.** HEAD moved FOUR times under this sitting —
+`9f6cd063` → `d8da891c` → `52a9df5` → `4b6af02` → `404cd63`. **I re-executed all nine content addresses
+in my memo at `404cd63` and all nine resolve to the identical blob.** Fourth consecutive corroboration
+of the 12-11 §1.3 ruling to cite by blob and commit; no insight claimed for it.
 
 **END OF VETTING ANSWERS — 2026-12-12.**

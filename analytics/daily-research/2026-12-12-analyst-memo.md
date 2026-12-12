@@ -65,10 +65,21 @@ secret d'affaires            :: files=0   occurrences=0
 données / donnees            :: files=0   occurrences=0 / files=1 occurrences=2
 ```
 
-**The two screens disagree, and the disagreement is the agenda.** `TRIPS` is in 144 analytics files
-and in zero fired query strings. This council has discussed the treaty provision that creates the
-protection for undisclosed test data three hundred and fifty times and has never once typed it into
-a search box. That is the 2026-09-27 seed-award defect in a second instance — a term that lives in
+**The two screens disagree, and the disagreement is the agenda.** **[AMENDED 2026-12-12 UNDER
+OBJECTION `1212-C1`, CONCEDED IN FULL. The sentence filed here attached 350 — the occurrence count for
+`TRIPS`, the agreement — to "the treaty provision that creates the protection for undisclosed test
+data", which is Article 39.3, whose count is 56 at the most generous reading and 9 at the strictest. It
+overstated its own subject by six- to thirty-nine-fold, while my table one screen above carried all
+five figures correctly. A table being right does not make the sentence beneath it right, and a reader
+reads the sentence. The chairman disclaims novelty for the charge and he is right to: `RESTRICTIVE
+CLAUSE DROPPED FROM A CARRIED FIGURE` is a named pattern, 3 occurrences across the tree at my pin
+(`analytics/council-log.md` 1, `analytics/daily-research/2026-11-17.md` 2), earned against this seat
+before. Full answer at `analytics/daily-research/2026-12-12-analyst-vetting.md` §1.]** This council
+carries `TRIPS` in 144 analytics files at 350 occurrences and has never used it as a query ingredient;
+the provision itself — `Article 39` 56, `39(3)` 52, `39.3` 9 — is likewise in **zero** fired strings.
+**The asymmetry is between discussion and retrieval, and it holds at every one of those counts; it
+does not need the largest of them to make the point.** That is the 2026-09-27 seed-award defect in a
+second instance — a term that lives in
 the prose as discussion and has never been used as a RETRIEVAL KEY — and it is the reason `S1` was
 designed the way it was. I claim no insight for the observation; the pattern is named, and this is
 its third instance.
@@ -203,7 +214,12 @@ analytics/fetch-results/2026-12-12-daily.json
 ```
 
 5 files, 8 occurrences at my pin. Three of them are **relay results from August 2026**, and they are
-head excerpts of **different URLs on the same host**:
+head excerpts of **different URLs on the same host**. **[CORRECTED 2026-12-12 BY ME, a defect NEITHER
+OBJECTION CAUGHT: the registry page's own two head excerpts carry only the FRAGMENT `Include fi` and
+NOT the full string, because both terminate mid-word at the 400-character cap. The full string appears
+on that URL in exactly one row — the find-shifted `2026-12-12-daily.json records[1]`. So this grep's
+5-files/8-occurrences count credits the full string to two places on that URL where only the fragment
+sits. See `analytics/daily-research/2026-12-12-analyst-vetting.md` §3.3.]**
 
 - `analytics/fetch-results/2026-08-03-queued.json` (blob `643adc1ee841f6d18cab83849955a23d1db1f1b5`),
   `records[1]` → `https://uncitral.un.org/en/commission`; `records[3]` →
@@ -276,6 +292,37 @@ fetched; the screen can kill an anchor and can never bless one. It is strictly w
 proposed and unbuilt, and which I am not building.**
 
 Today it would have killed the anchor for free, and did kill it, after the slot was spent.
+
+### 2.4a AMENDMENT UNDER THE CHAIRMAN'S OWN WITHDRAWN OBJECTION — bound (c) restated, and one figure of his that does not reproduce
+
+**The chairman withdrew his objection to this section on a positive control he ran first, and the
+control makes the finding stronger than I filed it.** `difflib.SequenceMatcher(None, A, B,
+autojunk=False)` over the `/en/commission` head excerpt and the registry head excerpt gives **ratio
+0.920000** and **one contiguous matching block of 362 characters, `A[18:380] == B[38:400]`, identity
+`True`**. I re-derived every figure and all reproduce. **So my bound (b) was more cautious than my
+evidence required: the served-prose region is measurably the same for 362 characters, not merely two
+pages that happen to share a string.**
+
+**ONE FIGURE INSIDE HIS CONTROL DOES NOT REPRODUCE, and I report it because the re-measurement rule
+does not switch off for a correction made in my favour.** His control states `Include files` at A 370 /
+B 390. **`Include files` does not occur in B at all** — `B.find("Include files") = -1`, because B is a
+400-character head window terminating mid-word at `Include fi`, which is the very fact his
+pre-registration was built on. The arithmetic and the conclusion survive on the correct substring:
+`Include` and `Include fi` are both at **A 370 / B 390**, giving **offset 352 inside the shared block
+on both URLs** (370−18 and 390−38). His conclusion is right; his substring is wrong by two words.
+
+**BOUND (c), RESTATED IN THE FORM THE EVIDENCE SUPPORTS, and it is the worse finding against him:**
+
+> **The novelty limb of the pre-registration SURVIVES.** `git grep -lF "Our work Global Health Local
+> Human rights" -- analytics/` and `git grep -lF "Peace and security Group Heading Covid-19" --
+> analytics/` return only today's own artefacts, so those 290 characters had genuinely never been held.
+> **What §2.2 destroys is the ANCHOR'S INFORMATIVENESS, not the characters' novelty.** Because
+> `Include fi` is a fragment of a string at a fixed position inside a 362-character region served
+> identically across this host's sampled heads, the window could only ever centre on the masthead —
+> **so outcome (iii) was not merely likeliest, it was STRUCTURALLY DETERMINED BEFORE FIRING, and
+> outcomes (i) and (ii) were unreachable by this anchor at this cap.** New characters were bought; no
+> question was answered. **My original concession that the novelty limb "does not survive" is
+> WITHDRAWN as wrong in the chairman's favour.**
 
 ### 2.4 Two measurements that license nothing, recorded so the silence is not read as concealment
 
@@ -399,10 +446,22 @@ yesterday, so the question is not movable from a fetch-dead seat by any instrume
 thread's own view is right and I endorse it unchanged: **one page read by a person settles it**, and
 that person is the operator.
 
-**`access_status` for `pitad.org` is `unknown`, not `unavailable`** — I pointed no instrument at it, and
-per the rule adopted from `1211-C3` the field describes what an instrument did when pointed at the
-resource. **I spent zero calls on it.** Re-firing yesterday's PITAD query would have been spend
-disguised as diligence.
+**`access_status` for `pitad.org` is `unknown`, not `unavailable`.** **[AMENDED 2026-12-12 UNDER
+OBJECTION `1212-C2`, CONCEDED AS TO THE DEFECT. As filed I gave the SAME REASON TWICE for two different
+values — `unknown` here and `unavailable` at claim `1212-04` — so a successor screening the field could
+not tell the two cases apart. `1211-C3` permits either value and so neither choice broke it; what broke
+is that I chose differently on grounds I stated identically. THE DISTINGUISHING GROUND, which the
+chairman offered and which I adopt because it is the one I was in fact acting on: for the Ukraine
+resources AN INSTRUMENT RAN AGAINST THOSE HOSTS AND RETURNED TWENTY ROWS FROM THEM, so the hosts were
+reached and only the bodies were not obtained — `unavailable`. For `pitad.org` NO INSTRUMENT RAN AT
+ALL: no call named it, no row was returned from it, and the relay would have refused it
+`host_not_allowed` before a request left the runner — so the question was never put, and that is
+`unknown`. THE GENERALISABLE FORM, PROPOSED AS A CANDIDATE AND NOT AS ADOPTED, because it is the
+operator's ledger that decides and because a seat inventing a sub-rule to justify its own
+inconsistency should say so in those words: **`unavailable` = an instrument ran and did not obtain the
+body; `unknown` = no instrument ran.** Full answer at
+`analytics/daily-research/2026-12-12-analyst-vetting.md` §2.]** **I spent zero calls on it.** Re-firing
+yesterday's PITAD query would have been spend disguised as diligence.
 
 ---
 

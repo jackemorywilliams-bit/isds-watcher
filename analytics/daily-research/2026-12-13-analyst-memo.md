@@ -60,9 +60,12 @@ byte-identical to `origin/main` on this path** and the chairman's scope statemen
 **My predicate, which is his:** records whose `find` is exactly `Subject of Dispute`, in a batch with
 `control_ok is True` and `void is False`, with `find_matched is True`, keyed on the `CaseNo` parameter
 parsed and percent-decoded from the requested URL, keeping the newest reading per matter by the batch's
-`fetched_at`. Script retained at
-`/tmp/claude-0/-home-user-isds-watcher/7c850665-b17f-50b7-a50f-12ac1a13a404/scratchpad/census_1213.py`
-(run with `python3 -I`).
+`fetched_at`. **The predicate above plus the commit IS the locator** — the census is re-derivable at
+`75121566f2215c2948d0d2cc9b8e098cea33bf9b` from `git ls-tree -r <commit> analytics/fetch-results/` and the
+`records` arrays of the 144 blobs it enumerates, with no retained file. A convenience script was written to
+this session's scratchpad and is **deliberately not cited as evidence**: a scratchpad path resolves for
+nobody but this seat and only today, which is strictly worse than the rewritable repository path that
+`0913-B7` already forbids (`2026-09-13.md:740`, *"CITE THE BLOB, NEVER THE PATH"*). Conceded on `1213-C2`.
 
 **Return, from one line of output:** `files=144 records=976 find-rows=44 matched-case-detail=40 matters=26`.
 
@@ -86,7 +89,7 @@ prohibition and I propose nothing on it.
 windows (`patent, trademark, trade mark, copyright, geographical indication, trade secret, intellectual,
 licens, know-how, clinical`), **`ARB/22/2`'s field value contains the word `license`** — `Telecommunication
 license agreements` — and `ARB/16/34`'s window contains `Licensing` only in the claimant's own name, outside
-the field. (ii) **And my correction (i) is itself prior art and I withdraw its force**: `analytics/daily-research/2026-12-10.md:106-113`
+the field. (ii) **And my correction (i) is itself prior art and I withdraw its force**: `analytics/daily-research/2026-12-10.md:106-112` (the string itself at **`:111-112`**, split across the record's hard wrap)
 already lists `Telecommunication license agreements` among the eighteen values it classes as *not*
 returning intellectual-property vocabulary, so the prior sitting already adjudicated a telecoms licence as
 non-IP vocabulary and I am not reopening it. The residue is a wording note, not a finding.
@@ -183,6 +186,7 @@ grep -ril "Qatar Pharma" . --exclude-dir=.git ; grep -ril "biicl" . --exclude-di
 | A **census of this field with its population and commit printed by the pass** | `insights.jsonl:189` (17 cases, 16 values, *"68 files under analytics/fetch-results/ at a1df0db"*) | 2026-09-18 | 86 d |
 | The **twenty-six**, and *"exactly one positive, which was a case the project already knew"* | `2026-12-10.md:106`, `:114`; `2026-12-10-analyst-memo.md:295-299` | 2026-12-10 | 3 d |
 | The screen's correct licence — "not surfaced" is weaker than "screened out" | `STATE_OF_THE_ANSWER.md:1383` | — | — |
+| **The controlled-vocabulary register refused BY NAME as a structural matter, not a measured defect** — *"Raising the negative requires an interface exposing WHAT EACH CLAIMANT ACTUALLY PLEADED AS ITS INVESTMENT, not a classified subject-of-dispute label, because a controlled-vocabulary register is asymmetric for the identical structural reason."* | `insights.jsonl:234` | 2026-10-04 | 70 d |
 | The route **closed** on this exact reasoning | `2026-12-10-analyst-memo.md:386` (*"STOP BUYING `Subject of Dispute` ROWS"*); `2026-12-11-analyst-memo.md:295` (*"ESTABLISHED NOT TO BE THE INTERFACE"*); `2026-12-11.md:215` (*"shut in both directions"*) | 12-10 / 12-11 | 2–3 d |
 
 **Verdict: NOTHING SURVIVES as a research finding.** The chairman's own guess was that the Bridgestone data
@@ -234,6 +238,35 @@ I report is **not a new rule. It is a held rule, not applied, on the very screen
 methodological improvement** — which is the same shape as the charge `origin/council/2026-12-12` §3.3
 records against the 12-12 chairman's anchor: *"A rule, a criterion and the code's own warning existed, and
 none was applied. Discipline failure, not a gap in the rules."*
+
+### 3.3b `insights.jsonl:234` IS a fourth locus, and it makes the candidate deader than I reported
+
+The chairman put this as a question. My answer is that it **strengthens** the verdict, and that it is the
+locus I should have placed in the table and did not.
+
+The entry's closing sentence refuses the register *by name and by class*: *"Raising the negative requires an
+interface exposing WHAT EACH CLAIMANT ACTUALLY PLEADED AS ITS INVESTMENT, not a classified
+subject-of-dispute label, because a controlled-vocabulary register is asymmetric for the identical
+structural reason"* [`analytics/insights.jsonl:234`, 2026-10-04]. **That is a different and stronger kind of
+kill from the other three.** `:102` and `:105` kill the *reading* empirically — demonstrated on matters this
+project already knew, which is a measurement and could in principle have come out otherwise. `:234` kills
+the *route* structurally and prospectively: the asymmetry is a property of controlled-vocabulary registers
+**as a class**, so no sensitivity figure, however carefully measured, can repair it. **It therefore forecloses
+the very repair the candidate implies** — measure the field's sensitivity, discount the negatives
+accordingly, keep using it — because a discounted register is still a register. The 12-10 and 12-11 closures
+(*"STOP BUYING `Subject of Dispute` ROWS"*, *"ESTABLISHED NOT TO BE THE INTERFACE"*, *"shut in both
+directions"*) are downstream of it and cite it.
+
+**So the chronology is three independent kills at three levels, and the candidate re-derived the weakest:**
+empirical, 2026-08-24/25 (`:102`, `:105`); structural, 2026-10-04 (`:234`); route closure, 2026-12-10/11.
+**Four loci, not three, and the candidate is deader than I reported it.**
+
+**And it is also a second instance of the §3.3 defect, this time against me.** `:234` spells the field
+`subject-of-dispute`, lower-case and hyphenated, which is why only the tolerant grep recovers it. **I had
+that entry open.** I read it in full and cited it in §4.1 for the one-way-detector proposition, and I did not
+read what else its last sentence decides. **That is the same failure as the one I charged: taking from an
+entry the proposition you came for, and not reading what it rules on besides.** The chairman could not have
+found it because his matcher cannot see the line; I could have, and did not.
 
 ### 3.4 The recurrence count, which is the part with any forward value
 
@@ -302,14 +335,19 @@ account), so the relay would return `host_not_allowed` before a request left the
 exists in this session class; the only remaining instrument is the search track, whose prose the 2026-12-07
 closed-corpus ruling refuses in full, so it could at best return the URL of a page nobody may read. **The
 thread therefore cannot move one inch from this seat, and re-firing yesterday's formulation would have been
-spend disguised as diligence** — which is yesterday's seat's phrase, and it was right. `access_status` stays
-**`unknown`**, not `unavailable`: no instrument was pointed at it. One page read by a person settles it.
+spend disguised as diligence** — which is yesterday's seat's phrase, and it was right. **No claim is
+proposed for PITAD.** Had one been, the only value available is **`unavailable`**, because
+`prompts/research_analyst.txt:198` fixes the enum as `full|partial|paywalled|blocked|unavailable` and
+**`unknown` is not a member of it** — it is a `source_authority` value. I had written `unknown` here,
+carried across from the 12-12 record's §3.5 without screening it against the contract, and I withdraw it:
+`unavailable` read as *not available to this return*, which is a fact about this seat's instruments and
+never about `pitad.org`. Conceded on `1213-C1`. One page read by a person settles it.
 
 ### 4.4 Gap markers
 
 `GAP-UNRESOLVED: ukraine-pharmaceutical-market-exclusivity-isds-matter-identity-unestablished — again unresolved. Two further domain-scoped title-level calls today, on www.italaw.com (search only; the fetch prohibition stands) and on iisd.org, returned no claimant identity, no case number and no treaty for the matter. Not found in accessible sources, and expressly not non-existent. The 12-12 mechanism finding stands: the publisher anonymises the matter in the article title, so a title-level instrument has now failed on this question three times. Closable only by an authenticated read of an IAReporter article or a human read of the italaw case page. ZERO relay budget proposed.`
 
-`GAP-UNRESOLVED: pitad-pleaded-investment-variable-unknown — again unresolved, and declined with zero spend rather than failed. pitad.org is outside ALLOWED_HOSTS, the fetch instruments are dead, and the search track's prose is refused by the 2026-12-07 ruling, so no instrument this seat holds can reach the one fact wanted (whether the dataset codes the claimant's pleaded investment). access_status unknown, not unavailable. One page read by a person settles it.`
+`GAP-UNRESOLVED: pitad-pleaded-investment-variable-unknown — again unresolved, and declined with zero spend rather than failed. pitad.org is outside ALLOWED_HOSTS, the fetch instruments are dead, and the search track's prose is refused by the 2026-12-07 ruling, so no instrument this seat holds can reach the one fact wanted (whether the dataset codes the claimant's pleaded investment). No claim is proposed; the contract's only available access_status is unavailable, meaning not available to this return and saying nothing about the host. One page read by a person settles it.`
 
 **I deliberately emit no slug for a gap I did not work today** — `icsid-pleaded-covered-investment-no-known-interface`, `uncitral-transparency-registry-coverage-and-contents-unread`,
 `biicl-technology-based-disputes-2026-document-identity-and-body-unread` — because the escalation counter is
@@ -390,6 +428,37 @@ and `:135` the slice (both the source of Q); `find.lower() 1`; `_WS_RE 2` (defin
 **This proposition's rigid designators are identifiers in this repository's own code, which the field cannot
 paraphrase away but which also carry no external authority — and I write that down, per step 2.**
 
+**P** — The controlled-vocabulary register is refused as the interface for raising the central negative, by
+name and as a structural property of the class.
+**Q** — *"Raising the negative requires an interface exposing WHAT EACH CLAIMANT ACTUALLY PLEADED AS ITS
+INVESTMENT, not a classified subject-of-dispute label, because a controlled-vocabulary register is
+asymmetric for the identical structural reason."* [`analytics/insights.jsonl:234`, final sentence].
+**D** — insight-ledger entry
+`INSTRUMENT-the-trade-secret-sensitivity-floor-is-unmeasurable-by-this-method-and-the-search-track-is-a-one-way-detector`,
+dated 2026-10-04; object: the project's own method, not a dispute; stage: adopted and relied on by the
+12-10 and 12-11 closures; outcome on the point cited: adopted and still binding.
+**V** — checked 2026-12-13 at `/home/user/isds-watcher/analytics/insights.jsonl`, working tree `d6f72fe`;
+screened `subject-of-dispute 1` (the source of Q — **and the rigid designator returns ZERO on the exact
+casing `Subject of Dispute`, which is why §3.3 exists and why the chairman did not hold this entry**);
+`KNOWN POSITIVE 1` — that occurrence concerns the sensitivity-control population of §6(ii), not this
+proposition; `ONE-WAY DETECTOR 1` — cited separately at §4.1; `STATE_OF_THE_ANSWER.md section II 1` — the
+entry's own antecedent. No exit taken.
+
+**A defect in a source I rely on, disclosed because it is mine to disclose and because it does not reach my
+propositions.** `analytics/insights.jsonl:105` cites relay run `32842095641`, and the 2026-09-17 ledger
+entry found that 17 of 28 run ids cited in the ledger — line 105's among them — match no committed
+artefact, the committed 2026-08-25 reduction carrying run `32847701575`. **I reproduced that by the correct
+predicate and I nearly reproduced it by a wrong one:** `grep -l 32842095641 analytics/fetch-results/*.json`
+returns `2026-09-17-daily.json`, which looks like a resolution and is not — the id occurs there inside that
+batch's `note` prose quoting the ledger, and no batch's `environment` field carries it. **The resolving
+predicate is the `environment` field, not the file.** The defect does not touch anything I assert, because I
+did not take the three values on the ledger's word: I read them today off the committed artefact
+`analytics/fetch-results/2026-08-25-daily.json` (`environment: github-actions-runner (run 32847701575)`,
+`fetched_at 2026-08-25T12:28:25.015629+00:00`, `control_ok: true`, `void: false`) — `ARB/16/34` → `Tire and
+rubber products enterprise`, `UNCT/14/2` → `Pharmaceutical patents`, `ARB/10/7` → `Tobacco industry`, page
+`sha256` prefixes `8fec659a56f3a1`, `3ac1eec2020e86`, `dee9a901fa80b3`. **The middle one corroborates the
+0917 entry's own figure for that date (`sha 3ac1eec2020e`), independently.**
+
 **Quote integrity, stated once for every quotation in this memo.** Markdown emphasis markers (`**`, `*`) and the records' hard line wraps are normalised out of quotations taken from `.md` files; no word, punctuation mark or capital is changed. Two defects were caught in my own draft before filing and corrected rather than amended: I had written `scripts/fetch_relay.py:127` as `_ANY_TAG_RE.sub(" ", text)` when the file reads `_ANY_TAG_RE.sub(" ", body)`, and I had pincited `ALLOWED_HOSTS` to `:47-68` when it spans `:48-69`.
 
 **Rejects — screened and not used.** `insights.jsonl:187` (whether the field is a controlled vocabulary at
@@ -412,9 +481,16 @@ instead.
 - **I could not read the full `Subject of Dispute` value for any of the 26 matters** — only what fell in one
   400-character window around one label on one byte-stream. §2.2 states the three limits precisely, and the
   second of them (arity) is unresolved and unresolvable from held material.
-- **I could not test the field's sensitivity**, because `insights.jsonl:234` is right that the population
-  has no known positive. The two or three known-IP matters are not a sample and I refused to make a rate out
-  of them.
+- **I could not test the field's sensitivity, and the reason splits into two populations that §6 originally
+  ran together. Conceded on `1213-C4`; §2.3 was right and this sentence was not.** (i) For
+  **IP-as-covered-investment**, the population on which *this field's* sensitivity would be measured, the
+  project holds **two or three** known positives depending on how `ARB/10/7` is counted — not none — and the
+  bar is that `2026-12-10-analyst-memo.md:63` has already withdrawn an estimate built on them as *"a
+  sensitivity estimate at n=2 promoted to a population statement."* (ii) For **pharmaceutical trade secrets
+  and clinical-trial data**, which is `insights.jsonl:234`'s own population and the project's central
+  negative, there is **no known positive at all**, so the floor there is *"UNMEASURABLE BY THIS METHOD."*
+  `:234` attaches to (ii) and not to (i). In both cases the known-IP matters are not a sample and I refused
+  to make a rate out of them.
 - **I could not move either carried thread.** The Ukraine matter has no title-level identity on any scope I
   tried or that any seat has tried; PITAD cannot be reached by any instrument I hold.
 - **I could not establish anything about `ARB/26/23`, `ARB/26/26` or `ARB/25/11`** beyond that their case
@@ -438,8 +514,8 @@ instead.
    "source_authority": "primary",
    "claim_type": "factual",
    "assertion_status": "candidate",
-   "supporting_quote": "files=144 records=976 find-rows=44 matched-case-detail=40 matters=26",
-   "supporting_locator": "Output of /tmp/claude-0/-home-user-isds-watcher/7c850665-b17f-50b7-a50f-12ac1a13a404/scratchpad/census_1213.py run with python3 -I from the repository root at d6f72fe; blob totals from `git ls-tree -r <ref> analytics/fetch-results/`; `git diff --quiet 7512156 -- analytics/fetch-results/` clean, so the measured tree is byte-identical to origin/main on that path."},
+   "supporting_quote": null,
+   "supporting_locator": "This is a count, and no span in the source carries a count, so supporting_quote is null rather than a self-generated line presented as source text (conceded on 1213-C3). Re-derivable from the predicate and the commit with no retained file: enumerate the 144 tree entries with `git ls-tree -r 75121566f2215c2948d0d2cc9b8e098cea33bf9b analytics/fetch-results/`; distinct blobs with `| awk '{print $3}' | sort -u | wc -l`; for each blob, count its `records` array, then select records with find == 'Subject of Dispute' whose batch has control_ok true and void false and whose own find_matched is true, key on the percent-decoded CaseNo parameter of the requested URL, and keep the newest per matter by the batch's fetched_at. `git diff --quiet 7512156 -- analytics/fetch-results/` is clean, so the measured working tree is byte-identical to origin/main on that path."},
 
   {"claim_text": "The same census returns 26 matters whether the population is analytics/fetch-results/ at origin/main (144 blobs) or the union of origin/main, council/2026-12-13 and the unmerged origin/council/2026-12-12 (145 blobs), because the single blob present only on the 12-12 branch, analytics/fetch-results/2026-12-12-daily.json, contains no record whose find is 'Subject of Dispute'.",
    "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/e35fa5c45a2f3cbfc51fcd38e43a6a99937be344/analytics/fetch-results/2026-12-12-daily.json",
@@ -493,7 +569,7 @@ instead.
    "claim_type": "interpretive",
    "assertion_status": "candidate",
    "supporting_quote": "body = _ANY_TAG_RE.sub(\" \", body)",
-   "supporting_locator": "scripts/fetch_relay.py line 127, with _ANY_TAG_RE at line 79, _WS_RE at line 80 applied at line 128, EXCERPT_CHARS = 400 at line 42, and the window slice at lines 131-135. The 400-character and next-label measurements are from census_1213.py over the 26 windows at d6f72fe."},
+   "supporting_locator": "scripts/fetch_relay.py line 127 (the quoted span), with _ANY_TAG_RE at line 79, _WS_RE at line 80 applied at line 128, EXCERPT_CHARS = 400 at line 42, and the window slice at lines 131-135, all at commit d6f72fe1b4ab05ff45415e1613d6d0ce489d744c. The quoted span carries the markup-stripping half of the claim only. The 400-character and next-label half is a measurement with no carrying span, re-derivable at 75121566f2215c2948d0d2cc9b8e098cea33bf9b by the census predicate stated in claim 1: len(excerpt) == 400 and 'Economic Sector' in excerpt for all 26 newest-per-matter rows."},
 
   {"claim_text": "No investor-State matter in which pharmaceutical trade secrets or clinical-trial data are the pleaded covered investment was named in any title returned by four domain-scoped and unscoped web searches run on 2026-12-13, and no claimant identity, case number or treaty for the carried Ukraine pharmaceutical market-exclusivity matter was returned on an italaw.com- or iisd.org-scoped title search; this is not found in accessible sources and is not an assertion that no such matter exists.",
    "source_url": "https://www.iisd.org/itn/",
@@ -511,6 +587,15 @@ instead.
    "claim_type": "lead",
    "assertion_status": "lead",
    "supporting_quote": null,
-   "supporting_locator": "Case numbers taken from result URLs of the fourth WebSearch call, section 4.2. Novelty from `grep -rE '<case number>' --exclude-dir=.git -l .` returning zero files for each, against non-zero for ARB/26/1 and ARB/26/4. access_status is unavailable because no body was opened: this session has no fetch and zero relay budget."}
+   "supporting_locator": "Case numbers taken from result URLs of the fourth WebSearch call, section 4.2. Novelty from `grep -rE '<case number>' --exclude-dir=.git -l .` returning zero files for each, against non-zero for ARB/26/1 and ARB/26/4. access_status is unavailable, read as not available to this return and asserting nothing about the host, because no body was opened: this session has no fetch and zero relay budget."},
+
+  {"claim_text": "This project's insight ledger refused a classified subject-of-dispute label as the interface for raising its central negative on 2026-10-04, on the structural ground that a controlled-vocabulary register is asymmetric as a class, which forecloses a repair by measured sensitivity and is therefore a stronger kill of the 2026-12-13 census framing than the empirical demonstrations of 2026-08-24 and 2026-08-25.",
+   "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/d6f72fe1b4ab05ff45415e1613d6d0ce489d744c/analytics/insights.jsonl",
+   "access_status": "full",
+   "source_authority": "primary",
+   "claim_type": "procedural",
+   "assertion_status": "candidate",
+   "supporting_quote": "Raising the negative requires an interface exposing WHAT EACH CLAIMANT ACTUALLY PLEADED AS ITS INVESTMENT, not a classified subject-of-dispute label, because a controlled-vocabulary register is asymmetric for the identical structural reason.",
+   "supporting_locator": "analytics/insights.jsonl line 234, entry INSTRUMENT-the-trade-secret-sensitivity-floor-is-unmeasurable-by-this-method-and-the-search-track-is-a-one-way-detector, dated 2026-10-04, final sentence of the insight field; read at commit d6f72fe1b4ab05ff45415e1613d6d0ce489d744c. Recovered only by grep -niE 'subject[ -]of[ -]dispute', the entry spelling the field in lower case with hyphens."}
 ]}
 ```

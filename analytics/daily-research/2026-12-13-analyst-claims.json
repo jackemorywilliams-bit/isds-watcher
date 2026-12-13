@@ -7,8 +7,8 @@
       "source_authority": "primary",
       "claim_type": "factual",
       "assertion_status": "candidate",
-      "supporting_quote": "files=144 records=976 find-rows=44 matched-case-detail=40 matters=26",
-      "supporting_locator": "Output of /tmp/claude-0/-home-user-isds-watcher/7c850665-b17f-50b7-a50f-12ac1a13a404/scratchpad/census_1213.py run with python3 -I from the repository root at d6f72fe; blob totals from `git ls-tree -r <ref> analytics/fetch-results/`; `git diff --quiet 7512156 -- analytics/fetch-results/` clean, so the measured tree is byte-identical to origin/main on that path."
+      "supporting_quote": null,
+      "supporting_locator": "This is a count, and no span in the source carries a count, so supporting_quote is null rather than a self-generated line presented as source text (conceded on 1213-C3). Re-derivable from the predicate and the commit with no retained file: enumerate the 144 tree entries with `git ls-tree -r 75121566f2215c2948d0d2cc9b8e098cea33bf9b analytics/fetch-results/`; distinct blobs with `| awk '{print $3}' | sort -u | wc -l`; for each blob, count its `records` array, then select records with find == 'Subject of Dispute' whose batch has control_ok true and void false and whose own find_matched is true, key on the percent-decoded CaseNo parameter of the requested URL, and keep the newest per matter by the batch's fetched_at. `git diff --quiet 7512156 -- analytics/fetch-results/` is clean, so the measured working tree is byte-identical to origin/main on that path."
     },
     {
       "claim_text": "The same census returns 26 matters whether the population is analytics/fetch-results/ at origin/main (144 blobs) or the union of origin/main, council/2026-12-13 and the unmerged origin/council/2026-12-12 (145 blobs), because the single blob present only on the 12-12 branch, analytics/fetch-results/2026-12-12-daily.json, contains no record whose find is 'Subject of Dispute'.",
@@ -68,7 +68,7 @@
       "claim_type": "interpretive",
       "assertion_status": "candidate",
       "supporting_quote": "body = _ANY_TAG_RE.sub(\" \", body)",
-      "supporting_locator": "scripts/fetch_relay.py line 127, with _ANY_TAG_RE at line 79, _WS_RE at line 80 applied at line 128, EXCERPT_CHARS = 400 at line 42, and the window slice at lines 131-135. The 400-character and next-label measurements are from census_1213.py over the 26 windows at d6f72fe."
+      "supporting_locator": "scripts/fetch_relay.py line 127 (the quoted span), with _ANY_TAG_RE at line 79, _WS_RE at line 80 applied at line 128, EXCERPT_CHARS = 400 at line 42, and the window slice at lines 131-135, all at commit d6f72fe1b4ab05ff45415e1613d6d0ce489d744c. The quoted span carries the markup-stripping half of the claim only. The 400-character and next-label half is a measurement with no carrying span, re-derivable at 75121566f2215c2948d0d2cc9b8e098cea33bf9b by the census predicate stated in claim 1: len(excerpt) == 400 and 'Economic Sector' in excerpt for all 26 newest-per-matter rows."
     },
     {
       "claim_text": "No investor-State matter in which pharmaceutical trade secrets or clinical-trial data are the pleaded covered investment was named in any title returned by four domain-scoped and unscoped web searches run on 2026-12-13, and no claimant identity, case number or treaty for the carried Ukraine pharmaceutical market-exclusivity matter was returned on an italaw.com- or iisd.org-scoped title search; this is not found in accessible sources and is not an assertion that no such matter exists.",
@@ -88,7 +88,17 @@
       "claim_type": "lead",
       "assertion_status": "lead",
       "supporting_quote": null,
-      "supporting_locator": "Case numbers taken from result URLs of the fourth WebSearch call, section 4.2. Novelty from `grep -rE '<case number>' --exclude-dir=.git -l .` returning zero files for each, against non-zero for ARB/26/1 and ARB/26/4. access_status is unavailable because no body was opened: this session has no fetch and zero relay budget."
+      "supporting_locator": "Case numbers taken from result URLs of the fourth WebSearch call, section 4.2. Novelty from `grep -rE '<case number>' --exclude-dir=.git -l .` returning zero files for each, against non-zero for ARB/26/1 and ARB/26/4. access_status is unavailable, read as not available to this return and asserting nothing about the host, because no body was opened: this session has no fetch and zero relay budget."
+    },
+    {
+      "claim_text": "This project's insight ledger refused a classified subject-of-dispute label as the interface for raising its central negative on 2026-10-04, on the structural ground that a controlled-vocabulary register is asymmetric as a class, which forecloses a repair by measured sensitivity and is therefore a stronger kill of the 2026-12-13 census framing than the empirical demonstrations of 2026-08-24 and 2026-08-25.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/d6f72fe1b4ab05ff45415e1613d6d0ce489d744c/analytics/insights.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "procedural",
+      "assertion_status": "candidate",
+      "supporting_quote": "Raising the negative requires an interface exposing WHAT EACH CLAIMANT ACTUALLY PLEADED AS ITS INVESTMENT, not a classified subject-of-dispute label, because a controlled-vocabulary register is asymmetric for the identical structural reason.",
+      "supporting_locator": "analytics/insights.jsonl line 234, entry INSTRUMENT-the-trade-secret-sensitivity-floor-is-unmeasurable-by-this-method-and-the-search-track-is-a-one-way-detector, dated 2026-10-04, final sentence of the insight field; read at commit d6f72fe1b4ab05ff45415e1613d6d0ce489d744c. Recovered only by grep -niE 'subject[ -]of[ -]dispute', the entry spelling the field in lower case with hyphens."
     }
   ]
 }

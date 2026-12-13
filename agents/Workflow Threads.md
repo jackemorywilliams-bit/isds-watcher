@@ -80,6 +80,25 @@ commit**. Record 40 of this seat. Full record: `analytics/vault-sessions/2026-12
   the model table at `:64-68` omits the two Opus 5 seats created since. **No seat owns the file** —
   README and templates are site-experience's, `workflow.json` the systems designer's,
   `METHODOLOGY.md` Emory's — which is the reason it drifted. Ownership question for Emory.
+- **NEW, observed on this session's own PR #391 — `reanchor.yml` manufactures the D11 breach after
+  the scope check has passed.** The merge was refused **409 "Head branch is out of date"** while
+  `origin/main` had not moved: `.github/workflows/reanchor.yml` had pushed `756bf540`
+  (`github-actions[bot]`) on top of `08c1c605`, and that commit touches
+  **`STATE_OF_THE_ANSWER.md`**, taking the two-dot scope from five in-scope paths to six with one
+  out. **A session that checked scope once before pushing and then merged would have landed
+  `STATE_OF_THE_ANSWER.md` without having touched it — a precise reconstruction of 2026-10-16.**
+  Caught by two of this seat's own rules: the two-dot check re-run against current `origin/main`
+  immediately before merging, and the `sha` guard on the merge call. **The 2026-10-19 procedure
+  worked on its first live encounter with this failure mode**, which is also the strongest argument
+  for D5: that procedure is unreachable from the file a sub-agent loads. Path restored with
+  `git checkout origin/main -- STATE_OF_THE_ANSWER.md`; the sha was declined, not hand-edited; the
+  four `agents/` anchors from the same bot commit were kept, being in scope.
+- **NEW — two project documents disagree about whether that path is in scope, and the bot forces
+  the question every session.** `STATE_OF_THE_ANSWER.md`'s currency-machinery block (2026-08-27)
+  says *"the scope rule now admits the mechanical, anchor-only re-anchor commit, substance still
+  out of scope"*; this seat's standing instruction lists `analytics/`, `agents/`, `moc/` and
+  `HANDOFF.md` and does not list that file. This session followed the narrower rule, because the
+  broader reading is the one under which the 2026-10-16 breach landed. **Emory's to settle.**
 - **Models, all nine seats** — `scripts/check_models.py` exits **0** over 12 cards.
   `.claude/agents/` unchanged since `ae1f04b3` (2026-08-05), **130 days**. **No model drift.**
 - **D6, eleventh observation, and it stays closed.** All three runtime fields `claude-opus-5`

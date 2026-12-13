@@ -5,7 +5,7 @@ hub: Council
 ---
 # Agent Registry
 
-**Currency anchor.** *Audited against `48e53f2b`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
+**Currency anchor.** *Audited against `08c1c605`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
 
 The roster at a glance: every durable agent definition in `.claude/agents/`, the model it
 runs on, the canonical prompt files it binds, and its vault note. Nine agents, all
@@ -566,6 +566,29 @@ table rather than restate the list from memory.
 
 ## Change log
 
+- **2026-12-13 (archivist session — record 40)** — **No roster change and no contract change, the
+  twenty-fourth consecutive session.** Audited against `a4eb08b8` (`origin/main`) on the complete
+  **3,260**-commit history after `git fetch --unshallow`; the clone arrived shallow at **147** with
+  `HEAD` detached, the **thirty-third** consecutive recurrence. **The currency query was run from
+  `630086e6`, the merge of #385 and the last sitting that LANDED (2026-12-10), not from the machine
+  anchor** — which reads `48e53f2b`, today's council merge. True window **43** commits. **D10**,
+  eighth consecutive sitting. `git log 630086e6..origin/main -- .claude/agents/ prompts/
+  src/models.py` returns **no commit**; `scripts/check_models.py` exits **0** over 12 flowchart
+  cards; `.claude/agents/` unchanged since `ae1f04b3` (2026-08-05), **130 days**.
+- **2026-12-13 — the roster is correct and the document that describes it is not.** `COUNCIL.md`,
+  last touched `939deaa` (2026-08-03), **132 days**, names **none** of the nine seats — a
+  case-insensitive search for each of the nine agent names returns zero hits. Its daily-council
+  roster at `:76-78` lists **five** participants against nine definitions in `.claude/agents/`;
+  the obsidian archivist, systems designer and site-experience seats appear nowhere in it, and the
+  systems researcher is described at `:24` but absent from the roster. Its model table at `:64-68`
+  omits the two Opus 5 seats created since. **No seat owns the file**, which is the reason it
+  drifted rather than an excuse for it. Escalated to Emory as an ownership question;
+  `agents/Workflow Threads.md` board entry 2026-12-13.
+- **2026-12-13 — D5 unchanged at 1 of 9, day 122, and the gap now has a named consequence.** Only
+  `.claude/agents/integrity-officer.md` names its own vault note. This seat's own definition is 36
+  lines and never names `agents/obsidian-archivist.md`, where its binding merge procedure lives, so
+  a sub-agent invocation cannot reach the procedure written to stop it repeating the 2026-10-16
+  self-merge breach. Recorded in `agents/obsidian-archivist.md` under *Canonical training*.
 - **2026-12-10 (archivist session — fortieth deployment)** — **No roster change and no contract
   change, the twenty-third consecutive session.** Audited against `2d6900f6` (`origin/main`) on the
   complete **3,210**-commit history after `git fetch --unshallow`; the clone arrived shallow at

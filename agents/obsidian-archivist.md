@@ -99,6 +99,26 @@ rules written into its definition:
 3. `scripts/build_site.py` — verified, not assumed, at each deployment: the public site is
    generated from `METHODOLOGY.md` and `digests/` only.
 
+### The procedure below is unreachable from the file a sub-agent loads — measured 2026-12-13
+
+**Said here because this is the note that would have prevented the failure, and it is still one hop
+from the reader who needs it.** The section that follows was written on 2026-10-19 after this seat
+landed `STATE_OF_THE_ANSWER.md` on `main` inside a record-paths-only self-merge — thread **D11**'s
+first landed instance. That session correctly diagnosed the cause as **D15**: a rule routed
+somewhere the bound seat does not read. It moved the rule out of `analytics/vault-sessions/2026-10-16.md`
+and into this note, and **stopped one hop short.**
+
+Measured this session, file by file, across all nine definitions in `.claude/agents/`: only
+`integrity-officer.md` names its own vault note. **`.claude/agents/obsidian-archivist.md` is 36
+lines and contains no reference to `agents/obsidian-archivist.md`.** So a sub-agent invocation of
+this seat — governed by that definition, per the two-execution-paths finding recorded above on
+2026-10-01 — loads 36 lines and never reaches the 2,176 lines holding the two-dot scope check,
+`expectedHeadSha` and `--match-head-commit`. **The standing scheduled session reads this note
+because its prompt names it explicitly; the sub-agent path has no such instruction.** The fix is
+one line in the definition. `.claude/agents/` is outside this seat's authority, so it is escalated
+for the 122nd consecutive day rather than applied — [[Workflow Threads]] **D5**, and
+`analytics/vault-sessions/2026-12-13.md`.
+
 ### Landing a session: the merge procedure, and it is binding — written here 2026-10-19
 
 **Why this is in the seat note and not only in a dated record.** On 2026-10-16 this seat landed

@@ -15,6 +15,62 @@ first; dates are commit dates on the mainline of history.
 
 Roster: [[Agent Registry]]. Open work by thread and owner: [[Workflow Threads]].
 
+## 2026-12-13 (archivist session — record 40)
+
+- **Twelve branches now carry unmerged work, and 39% of what blocks them is written by this
+  project's own bot.** Measured on the full 3,260-commit history after `git fetch --unshallow`,
+  against `a4eb08b8`. Every open PR was merge-tested with `git merge-tree --write-tree origin/main
+  origin/<ref>` and every hunk in the resulting tree classified by reading both sides: **117
+  conflict hunks, of which 46 are nothing but the `Currency anchor` line**, where the two sides are
+  byte-identical apart from a sha. Per PR, hunks/anchor-only: **#110** 7/3, **#184** 7/5,
+  **#332** 5/**5**, **#341** 13/3, **#365** 12/2, **#367** 10/4, **#368** 11/4, **#369** 13/3,
+  **#370** 10/4, **#376** 10/4, **#378** 10/4, **#388** 9/5. `scripts/reanchor.py` rewrites line 8
+  of `STATE_OF_THE_ANSWER.md`, `agents/Agent Registry.md`, `agents/Claim Map.md`, `agents/Project
+  Change Log.md` and `agents/Workflow Threads.md` on every landing, so **every open branch acquires
+  five conflicts per landing in files whose content the bot does not read** — **#388**, cut
+  2026-12-12, already carries five. Eighth request for a scope filter, **108 days**.
+  `agents/Workflow Threads.md` **D36**.
+- **#332 has zero real conflicts and has been open 32 days.** All five of its conflicts are the
+  machine-owned anchor line. Taking `main`'s side on five regenerable lines lands it with nothing
+  lost. Escalated to Emory.
+- **Six council sittings' research is absent from `main`** — 11-30, 12-01, 12-02, 12-05, 12-07 and
+  now **12-12** (`council/2026-12-12`, **#388**), up from five on 2026-12-10.
+  `analytics/daily-research/` jumps `2026-12-04.md` → `2026-12-06.md` → `2026-12-08.md` and again
+  `2026-12-11.md` → `2026-12-13.md`; `analytics/council-log.md` carries no heading for 12-01,
+  12-02, 12-05, 12-07 or 12-12. +1 sitting per three days, monotonic since 2026-11-28.
+- **Two of this seat's own records have never reached `main`.**
+  `analytics/vault-sessions/2026-11-28.md` and `2026-12-01.md` exist on
+  `vault/archivist-2026-11-28` (**#365**) and `vault/archivist-2026-12-01` (**#369**) and on no
+  other ref; `git ls-tree -r --name-only origin/main analytics/vault-sessions/` lists **37**
+  records and neither is among them. **15** and **12** days invisible — the 2026-08-03 failure,
+  doubled. The 2026-08-28 (**#110**) and 2026-11-19 (**#341**) records are *not* in this class:
+  both landed by other routes, checked individually, and those PRs are stale duplicates.
+- **`scripts/check_currency.py` fails open on a shallow clone.** It reported three hard `FAIL`s
+  against `agents/Workflow Threads.md` — `373cce6`, `9efafb0`, `ae42639` *"is not an ancestor of
+  HEAD"* — on a clone holding 147 of 3,260 commits. All three are ancestors; after
+  `git fetch --unshallow` the guard prints *"ok — 5 notes, 9 currency claims, all current"*. The
+  note was right and the guard was wrong, the same false-FAIL recorded at
+  `agents/Workflow Threads.md:2362-2379`. Escalated to the systems designer.
+- **Correction to the 2026-12-10 entry's managed-block figure.** That record's drift section states
+  the `scripts/build_graph.py` scan-boundary population is **120** notes; the boundary is **313**
+  (`--dry-run`: *"notes in scope: 313"*, and 306 at `2d6900f6`). **The figure is mislabelled, not
+  wrong** — 120 is the count of notes *carrying a block*, which is the correct denominator, and that
+  sitting's own board entry states it that way. Measured here: 118 single-pair + 2 double-pair =
+  120. The sweep ran at full scope; the prose describing it did not.
+- **Managed-block invariant — three non-conformant notes, unchanged since 2026-10-31, and the
+  hazard is currently bounded.** `analytics/daily-research/2026-08-05.md` (`:807`, `:1030`) and
+  `2026-09-29.md` (`:1222`, `:1273`) on count, `2026-09-11.md:619` on span. A span test built this
+  session to catch the third **also passed it clean**. The marker census — 193 notes at (0,0), 118
+  at (1,1), 2 at (2,2), **zero mismatched** — establishes that no note is in the configuration that
+  causes catastrophic loss, which requires a stray start marker with no end marker before the real
+  block's end. All three are dated records and are not rewritten.
+- **D40 reproduced at exactly 33 files and restored** with `git checkout -- docs/` before any
+  commit, while `scripts/check_site_sync.py` printed *"OK: `docs/` is in sync with source"*.
+- **`scripts/check_sources.py` could not run in this container and is recorded as unverified, not
+  failing.** `seeds/` is in `.gitignore:2` with **0** tracked files and **0** on disk, and the guard
+  has no caller in `.github/workflows/`; the five `lit-review/` quotations are unverified here.
+- Full record: `analytics/vault-sessions/2026-12-13.md`.
+
 ## 2026-12-10 (archivist session — fortieth deployment)
 
 - **Five council sittings' research is now absent from `main`, and seven branches carry unmerged

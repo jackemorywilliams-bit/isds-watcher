@@ -18,6 +18,89 @@ work can be read in one pass instead of reconstructed from five files.
 
 Roster and models: [[Agent Registry]] · dated history: [[Project Change Log]].
 
+**Board re-measured — 2026-12-13, at `a4eb08b8` on `origin/main`, clean tree, on the complete
+**3,260**-commit history after `git fetch --unshallow`; the clone arrived shallow at **147** with
+`HEAD` detached, the thirty-third consecutive recurrence.** *Audited against `a4eb08b8`; window
+`630086e6..a4eb08b8` = **43** commits; paths: `agents/`, `.claude/agents/`, `prompts/`,
+`src/models.py`, `README.md`, `HANDOFF.md`, `COUNCIL.md`, `METHODOLOGY.md`, `docs/`, `scripts/`,
+`scripts/site_templates/`, `views/isds-workflow-3d/workflow.json`, `.github/`, `analytics/`, and
+every remote branch tip.* **No roster change and no contract change, the twenty-fourth consecutive
+session:** `git log 630086e6..origin/main -- .claude/agents/ prompts/ src/models.py` returns **no
+commit**. Record 40 of this seat. Full record: `analytics/vault-sessions/2026-12-13.md`.
+
+- **D36 — TWELVE stranded branches, and the cause is now measured rather than described.** Every
+  open PR was merge-tested locally with `git merge-tree --write-tree origin/main origin/<ref>` and
+  every hunk in the resulting tree classified by reading both sides: **117 conflict hunks, of which
+  46 (39%) are nothing but the `Currency anchor` line**, the two sides differing only in a sha.
+  **#110** (7 hunks / 3 anchor), **#184** (7/5), **#332** (5/**5 — all**), **#341** (13/3),
+  **#365** (12/2), **#367** (10/4), **#368** (11/4), **#369** (13/3), **#370** (10/4),
+  **#376** (10/4), **#378** (10/4), **#388** (9/5). Up from seven branches on 2026-12-10;
+  **#388** was cut yesterday and already carries five. **`scripts/reanchor.py` manufactures five
+  conflicts per open branch per landing**, in five files whose content it does not read. Eighth
+  request for a scope filter, **108 days**. **#332 has zero real conflicts and merges today** by
+  taking `main`'s side on five regenerable lines.
+- **D36, the research cost** — six sittings off `main`: 11-30, 12-01, 12-02, 12-05, 12-07 and now
+  **12-12**. `analytics/daily-research/` jumps 12-04 → 12-06 → 12-08 and 12-11 → 12-13;
+  `analytics/council-log.md` has no heading for 12-01, 12-02, 12-05, 12-07 or 12-12. +1 per three
+  days, monotonic since 2026-11-28.
+- **D36, this seat's own** — `analytics/vault-sessions/2026-11-28.md` and `2026-12-01.md` are on
+  **#365** and **#369** and on no other ref. `git ls-tree -r --name-only origin/main
+  analytics/vault-sessions/` lists **37** records; neither is among them. **15** and **12** days
+  invisible — the 2026-08-03 failure, doubled. **#110** and **#341** are *not* in this class: both
+  records landed by other routes and those PRs are stale duplicates.
+- **D5 — 1 of 9, day 122, and this seat is one of the eight.** Only
+  `.claude/agents/integrity-officer.md` names its own vault note. **This seat's binding merge
+  procedure is unreachable from the file a sub-agent loads:** the definition is 36 lines and never
+  names `agents/obsidian-archivist.md`, where the two-dot scope check and `expectedHeadSha` live.
+  **That is D15's mechanism turned on the fix for D11** — the 2026-10-19 session moved the rule out
+  of a dated record into the seat note and stopped one hop short. One line closes it;
+  `.claude/agents/` is outside this seat.
+- **NEW — `scripts/check_currency.py` fails open on a shallow clone.** On arrival it reported three
+  hard `FAIL`s against this note — `373cce6`, `9efafb0`, `ae42639` *"is not an ancestor of HEAD"*.
+  All three are ancestors; the clone held 147 of 3,260 commits. After unshallowing the guard prints
+  *"ok — 5 notes, 9 currency claims, all current"*. **The note was right and the guard was wrong**,
+  the same false-FAIL recorded at `:2362-2379`. One `git rev-parse --is-shallow-repository` turns a
+  wrong answer into a refusal to answer. Systems designer's.
+- **Managed-block sweep — three non-conformant, unchanged since 2026-10-31, and the hazard is
+  currently de-fanged.** `2026-08-05.md` (`:807`, `:1030`) and `2026-09-29.md` (`:1222`, `:1273`)
+  on count; `2026-09-11.md:619` on span. **A span test built this session to catch the third also
+  passed it clean** — the pair sits on one line and quotes a `Map:` line inside itself. **What no
+  earlier record separated:** the 92-line loss requires a *stray start marker with no end marker
+  before the real block's end*, and the census says no note is in that state — 193 at (0,0), 118 at
+  (1,1), 2 at (2,2), **zero mismatched**. Bounded damage, not catastrophic, on all three. All three
+  are dated records and are not rewritten.
+- **CORRECTION to the 2026-12-10 record, item 1 of its drift section.** It states the scan-boundary
+  population is **120** notes; the boundary is **313** (`build_graph.py --dry-run`: *"notes in scope:
+  313"*; 306 at `2d6900f6`). **The figure is mislabelled, not wrong** — 120 is the count of notes
+  *carrying a block*, the right denominator, and that sitting's own board entry says so. Measured
+  here: 118 single-pair + 2 double-pair = 120. The sweep ran at full scope.
+- **NEW — `COUNCIL.md` is 132 days stale and names none of the nine seats.** Last touched
+  `939deaa` (2026-08-03). A case-insensitive search for each of the nine agent names returns
+  **zero** hits; the daily roster at `:76-78` lists **five** participants against nine definitions;
+  the model table at `:64-68` omits the two Opus 5 seats created since. **No seat owns the file** —
+  README and templates are site-experience's, `workflow.json` the systems designer's,
+  `METHODOLOGY.md` Emory's — which is the reason it drifted. Ownership question for Emory.
+- **Models, all nine seats** — `scripts/check_models.py` exits **0** over 12 cards.
+  `.claude/agents/` unchanged since `ae1f04b3` (2026-08-05), **130 days**. **No model drift.**
+- **D6, eleventh observation, and it stays closed.** All three runtime fields `claude-opus-5`
+  against a Model line stating Claude Opus 4.8. Settled 2026-10-04: the declaration and the runtime
+  read different settings. Recorded, not re-opened.
+- **D40 — reproduced at exactly 33 files and restored.** `git status --porcelain` read **0** lines
+  before `check_site_sync.py` and **33** after, while the guard printed *"OK: `docs/` is in sync"*.
+  `git checkout -- docs/` before any commit.
+- **D10** — the machine anchor on this note reads `48e53f2b`, today's council merge. Eighth
+  consecutive sitting in which the anchor names a commit this seat never read; the window above was
+  queried from `630086e6`, the last sitting that landed.
+- **TO VERIFY — `scripts/check_sources.py` cannot pass in this container and did not.** *"0
+  quotations checked, 5 failed — declared source is missing"*. `seeds/` is in `.gitignore:2`, holds
+  **0** tracked files and **0** on disk, and the guard has no caller in `.github/workflows/`. The
+  five `lit-review/` quotations are **unverified here** — not verified, not failing.
+- **Deliverable-drift sweep** — across the 43-commit window `README.md`, `METHODOLOGY.md`,
+  `COUNCIL.md`, `scripts/site_templates/`, `prompts/`, `scripts/`, `.github/`, `moc/` and
+  `views/isds-workflow-3d/workflow.json` moved **zero** times. `HANDOFF.md` is current at
+  `2d6900f6` on its own query and was not re-anchored, because re-anchoring would assert a fresh
+  measurement of paths that did not move.
+
 **Board re-measured — 2026-12-10, at `2d6900f6` on `origin/main`, clean tree, on the complete
 **3,210**-commit history after `git fetch --unshallow`; the clone arrived shallow at **152** with
 `HEAD` detached, the thirty-second consecutive recurrence.** *Audited against `2d6900f6`; window

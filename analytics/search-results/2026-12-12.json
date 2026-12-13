@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-12",
+  "seat": "research analyst",
+  "model": "claude-opus-5",
+  "pin": "9f6cd06307ec1ff6c43335ff3913b4aeefdf02b4",
+  "pin_note": "MY OWN PIN, NOT THE CHAIRMAN'S. The chairman's brief pins 3 refs all at ae91157a92aca830f241139cdf6cf29ef5b9fc7a. At my pin there are FOUR refs at TWO distinct commits and the figures do not reproduce. See the memo section 1.2. I do not difference against his figures; I publish mine.",
+  "schema_note": "ROW TITLES AND URLS ONLY. NO BODY WAS OPENED BY ANY MEANS. Nothing in this file characterises what any document contains. Every engine prose synthesis returned alongside these rows is REFUSED IN FULL under the 2026-12-07 closed-corpus ruling; a title or snippet is refused prose and is not quotable, is not the host's served prose, and may not supply a relay find.",
+  "instrument_state": {
+    "direct_fetch": "DEAD. Probed by the chairman at session open on neutral controls (example.com, en.wikipedia.org): proxy CONNECT tunnel failed, response 403, connect_rejected. NOT RE-DERIVED BY ME.",
+    "fetch_service": "DEAD, and failing one layer earlier than before: WebFetch on https://example.com returned getaddrinfo ENOTFOUND, a DNS refusal rather than an HTTP status. NOT RE-DERIVED BY ME.",
+    "web_search": "ALIVE. This seat's only external instrument.",
+    "relay": "FIRED BY THE CHAIRMAN BEFORE I WAS CONVENED, AND ITS RESULT HAD ALREADY LANDED ON THIS BRANCH WHEN I TOOK MY PIN. analytics/fetch-results/2026-12-12-daily.json, blob 3f611f7e8986129e9b34eb0f6730f34dd26a5501 at commit 9f6cd06307ec1ff6c43335ff3913b4aeefdf02b4. I spent ZERO relay budget. Reading a committed artefact costs nothing.",
+    "bodies_opened": 0,
+    "binding_consequence": "Every row in this file is TITLE-AND-URL STRENGTH ONLY."
+  },
+  "budget": {
+    "assignment_ceiling": 6,
+    "assignment_fired": 5,
+    "assignment_handed_back": 1,
+    "monitored_author_check": "ONE call, fired FIRST, OUTSIDE the assignment budget per the prospectively binding ruling 1211-C5 of 2026-12-11 section 5.2.",
+    "why_one_handed_back": "After three new falsifying vocabularies returned three nulls and two instrument-direction candidates died on the prior-art screen, a sixth call had no design I could state in advance. The brief says fewer is better and spending none is acceptable. An undesigned call is spend, not evidence."
+  },
+  "pre_registration": {
+    "path": "/tmp/claude-0/-home-user-isds-watcher/dcdf4fa7-9abe-52a9-867c-e7f20810a53c/scratchpad/prereg-2026-12-12.json",
+    "written_at_utc": "2026-12-12T11:24:51Z",
+    "sha256_at_write": "7797a018b89a35ff2295dbaa1d4cc925021432260afb77d149ee0eea99516fc8",
+    "ordering_claim": "WRITTEN AND HASHED BEFORE THE FIRST CALL OF THIS SEAT WAS FIRED. It is in the scratchpad and not in the repository because I am instructed to commit nothing; the chairman may commit it if he wants it in the record. NOTE THE LIMIT HONESTLY: an uncommitted scratchpad file is weaker evidence of ordering than a commit in flight, and I say so rather than let the hash imply more than it carries."
+  },
+  "prior_art_screen_of_the_query_corpus": {
+    "method": "recursive walk over analytics/search-results/*.json for string-valued keys matching ^(query|query_string|string|string_verbatim|query_fired|search_string|query_verbatim|q|query_text|search|verbatim_string|string_as_fired)$, case-insensitive. The broad key set is required because the store's key spellings drift; that drift is itself recorded at analytics/search-results/2026-10-07.json under string_census_RE_MEASURED_AT_HEAD.",
+    "scope": "28 artefacts in analytics/search-results/ at commit 9f6cd06307ec1ff6c43335ff3913b4aeefdf02b4",
+    "distinct_strings_harvested": 92,
+    "noise_disclosed_against_myself": "The key 'string' also catches non-query prose, so a handful of the 92 are instrument-status sentences and not fired queries (for example the three strings beginning 'ALIVE'). 92 IS THEREFORE A CEILING ON THE FIRED-STRING POPULATION AND NOT A COUNT OF IT, and I state it that way rather than publish it as a query count.",
+    "token_results": {
+      "TRIPS": 0, "39.3": 0, "39(3)": 0, "every kind of asset": 0,
+      "regulatory data protection": 0, "test data exclusivity": 0,
+      "secret d'affaires": 0, "donn": 0, "arbitrage": 0,
+      "orphan": 0, "biosimilar": 0, "definition of investment": 0
+    },
+    "companion_tree_screen": "git grep -ilF / -ioF over analytics/ at the same pin: TRIPS 144 files / 350 occ; 39(3) 18/52; 39.3 3/9; undisclosed test data 15/33; regulatory data protection 26/97; every kind of asset 0/0; secret d'affaires 0/0; donnees 1/2; donnees-with-accent 0/0. SO: TRIPS IS HEAVILY PRIOR ART AS DISCUSSION AND HAS NEVER BEEN FIRED AS A QUERY INGREDIENT. The two screens answer different questions and I ran both."
+  },
+  "calls": [
+    {
+      "id": "A1",
+      "role": "STANDING MONITORED-AUTHOR CHECK, mandated by prompts/research_analyst.txt lines 158-170, fired FIRST as that file requires, OUTSIDE assignment budget per 1211-C5.",
+      "string_verbatim": "ejiltalk.org/author/aroberts Anthea Roberts author page latest posts",
+      "domain_parameters": "allowed_domains = [ejiltalk.org]",
+      "why_this_string": "prompts/research_analyst.txt offers two forms: site-scoped on the author URL, OR '<author name> EJIL:Talk <current month>'. The 2026-12-11 seat fired the SECOND form for this same month. Re-firing an identical string one day later on a monthly-granularity formulation is a guaranteed null by construction. I fired the FIRST form, which 0 of 92 archived strings carry.",
+      "rows_returned": 10,
+      "returned_titles_and_urls": [
+        ["Is International Law International? Continuing the Conversation", "https://www.ejiltalk.org/is-international-law-international-continuing-the-conversation/"],
+        ["Anthea Roberts and Richard Braddock", "https://www.ejiltalk.org/author/arobertsandrbraddock/"],
+        ["UNCITRAL and ISDS Reforms: Battles over Naming and Framing", "https://www.ejiltalk.org/uncitral-and-isds-reforms-battles-over-naming-and-framing/"],
+        ["Custom, Public Law and the Human Rights Analogy", "https://www.ejiltalk.org/custom-public-law-and-the-human-rights-analogy/"],
+        ["The Shifting Landscape of Investor-State Arbitration: Loyalists, Reformists, Revolutionaries and Undecideds", "https://www.ejiltalk.org/the-shifting-landscape-of-investor-state-arbitration-loyalists-reformists-revolutionaries-and-undecideds/"],
+        ["UNCITRAL and ISDS Reforms: The Divided West and the Battle by and for the Rest", "https://www.ejiltalk.org/uncitral-and-isds-reforms-the-divided-west-and-the-battle-by-and-for-the-rest/"],
+        ["Comparative Law", "https://www.ejiltalk.org/category/comparative-law/"],
+        ["UNCITRAL and ISDS Reform: Lifelong Learning", "https://www.ejiltalk.org/uncitral-and-isds-reform-lifelong-learning/"],
+        ["Syrian Strikes: A Singular Exception or a Pattern and a Precedent?", "https://www.ejiltalk.org/syrian-strikes-a-singular-exception-or-a-pattern-and-a-precedent/"],
+        ["Observations on Costs: A Response and Implications for UNCITRAL and ISDS Reforms", "https://www.ejiltalk.org/uncitral-isds-reforms-a-response-on-costs/"]
+      ],
+      "verdict": "NULL ON THE PROPOSITION. No returned row is a new monitored-author post. The monitored author URL itself (ejiltalk.org/author/aroberts/) was NOT returned, so this call does not even establish that the author page was reached; it establishes only that ten ejiltalk.org rows are indexed.",
+      "engine_prose_refused": "The synthesis asserted post dates (2021, 2023, 2017-2018) and that 'the most recent items in these results are from 2023'. REFUSED IN FULL. No date, no ordering and no recency claim from this call is recorded anywhere, and NO DATE FROM IT APPEARS IN MY MEMO.",
+      "prior_art_kill": "I drafted an instrument observation that the monitored URL author/aroberts/ may not capture co-authored posts, which are filed under a separate author slug (author/arobertsandrbraddock/). DEAD ON THE SCREEN: git grep -ilF arobertsandrbraddock returns 6 files, 13 occurrences at my pin. Already held. WITHDRAWN.",
+      "novel_strings_that_are_not_findings": "git grep -ilF 'Naming and Framing' = 0 files; 'Shifting Landscape of Investor-State' = 0 files. Two title strings this repository has never carried. BOTH ARE OFF-THEME: ISDS reform politics, no IP ring, no measure ring, no jurisdictional gate. Reported as near-misses that do not reach the theme, per calibration check 4. No claim."
+    },
+    {
+      "id": "S1",
+      "role": "FALSIFYING. The central negative's own asset class, in the vocabulary of the instrument that creates it: TRIPS Article 39.3 undisclosed test data.",
+      "string_verbatim": "\"Article 39.3\" OR \"Article 39(3)\" TRIPS undisclosed test data investor-State arbitration claimant covered investment",
+      "domain_parameters": "none passed",
+      "why_this_string": "RIGID DESIGNATOR THE FIELD CANNOT PARAPHRASE AWAY: TRIPS Article 39.3 is the treaty provision that creates the protection for undisclosed test data, which IS the asset at the centre of section II. 0 of 92 archived strings carry TRIPS, 39.3 or 39(3) — so in 99-plus daily records this council has discussed TRIPS in 144 analytics files and never once used it as a retrieval key. That is the 2026-09-27 seed-award defect in a second instance: a term used as discussion and never as a key.",
+      "rows_returned": 10,
+      "returned_titles_and_urls": [
+        ["escholarship.org", "https://escholarship.org/content/qt8b11w8h9/qt8b11w8h9.pdf?t=qx22n3"],
+        ["TRIPS in the Field of Test Data Protection", "https://scholarship.law.tamu.edu/facscholar/1542"],
+        ["I. INTRODUCTION", "https://www.cambridge.org/core/product/C5065D1883F85B0655593BC7BDC5B8DD/core-reader"],
+        ["The 13th Round: Article 39(3) TRIPS and the struggle over “Unfair Commercial Use”", "https://law-journals-books.vlex.com/vid/13th-round-article-393-trips-855591735"],
+        ["Buick AA Law PhD 2019", "https://etheses.whiterose.ac.uk/26958/1/Buick_AA_Law_PhD_2019.pdf"],
+        ["30 years TRIPS side event Ellen t´ Hoen ppt.pdf march 2025", "https://www.southcentre.int/wp-content/uploads/2025/03/30-years-TRIPS-side-event-Ellen-t´-Hoen-ppt.pdf-march-2025.pdf"],
+        ["AMENDED TRIPS AGREEMENT", "https://www.wto.org/ENGLISH/docs_e/legal_e/31bis_trips_04d_e.htm"],
+        ["AMENDED TRIPS AGREEMENT", "https://www.wto.org/English/Docs_E/Legal_E/31bis_trips_04d_e.htm"],
+        ["AMENDED TRIPS AGREEMENT", "https://www.wto.org/ENGLISH/DOCS_E/legal_e/31bis_trips_04d_e.htm"],
+        ["scholarlycommons.law.northwestern.edu", "https://scholarlycommons.law.northwestern.edu/njilb/vol43/iss1/2"]
+      ],
+      "verdict": "NULL ON THE PROPOSITION. Not one returned title names any investor-State matter in which undisclosed test data, clinical-trial data or trade secrets are the pleaded covered investment. Ten of ten rows are treaty text, academic scholarship or a conference deck. THE CENTRAL NEGATIVE IS NOT FALSIFIED BY THIS CALL, AND THE NULL DOES NOT RAISE IT ONE INCH, because insights.jsonl:234 makes this a one-way detector.",
+      "engine_prose_refused": "The synthesis attributed a UC Irvine Law Review article to a named author and characterised what it argues about ISDS and TRIPS compliance; it also asserted its own gap finding. ALL REFUSED. Three of the ten row titles are bare hostnames carrying no caption at all, so for those rows I have no title-level fact beyond 'a document is indexed at this URL'.",
+      "method_note": "FORMULATION VERDICT: the TRIPS/39.3 key retrieves the DOCTRINAL LITERATURE ON THE PROVISION and not matters pleading under it. This is the same shape as the 2026-10-20 finding that 'award' is a poisoned token, and the 2026-09-27 finding that a case name is a strong key for the case and useless for its progeny: A PROVISION NAME IS A STRONG KEY FOR COMMENTARY ON THE PROVISION AND A USELESS ONE FOR PLEADINGS UNDER IT. Recorded for the self-training file. I do NOT propose it as an insight: it is the third instance of a pattern this council has already named twice."
+    },
+    {
+      "id": "S2",
+      "role": "FALSIFYING. The route by which a claimant would actually plead such an asset: the BIT definitional clause.",
+      "string_verbatim": "\"every kind of asset\" bilateral investment treaty \"trade secrets\" OR \"know-how\" claimant pleaded tribunal jurisdiction ratione materiae",
+      "domain_parameters": "none passed",
+      "why_this_string": "A claimant pleading a trade secret as a covered investment pleads it UNDER the treaty's open-ended definitional formula, so the formula is the retrieval key closest to the pleading itself. 'every kind of asset' scores 0 of 92 archived strings AND 0 files / 0 occurrences across all of analytics/ at my pin — the only candidate vocabulary I screened that is absent from this repository entirely.",
+      "rows_returned": 10,
+      "returned_titles_and_urls": [
+        ["scholarlypublications.universiteitleiden.nl", "https://scholarlypublications.universiteitleiden.nl/access/item%3A2982109/view"],
+        ["03 05b", "https://www.meti.go.jp/english/report/data/2018WTO/pdf/03_05b.pdf"],
+        ["core reader", "https://www.cambridge.org/core/product/7AEAF9FBC0D7A31C2F608478F124C1C2/core-reader"],
+        ["globalarbitrationreview.com", "https://globalarbitrationreview.com/guide/the-guide-investment-treaty-protection-and-enforcement/third-edition/article/jurisdiction-assessing-the-main-elements-in-investment-treaty-arbitration/download"],
+        ["Douglas Investment Claims", "https://is.muni.cz/el/law/podzim2010/MVV61K/um/20201574/Douglas-Investment_Claims.txt?lang=cs"],
+        ["BOOK PART", "https://www.cambridge.org/core/product/identifier/CBO9780511581137A056/type/BOOK_PART"],
+        ["meti.go.jp", "https://www.meti.go.jp/english/report/data/2016WTO/pdf/03_07.pdf"],
+        ["dispute settlement provisions in international investment agreements 5k8xb71nf628 en", "https://www.oecd.org/finance-and-investment/dispute-settlement-provisions-in-international-investment-agreements_5k8xb71nf628-en"],
+        ["Covered Investment 2023", "https://3vb.com/wp-content/uploads/2023/09/Covered-Investment-2023.pdf"],
+        ["scholarlypublications.universiteitleiden.nl", "https://scholarlypublications.universiteitleiden.nl/access/item%3A2982105/download"]
+      ],
+      "verdict": "NULL ON THE PROPOSITION. No returned title names a tribunal decision, a notice, a filing or a matter in which a trade secret or know-how was pleaded under such a clause. Ten of ten are treatise, guide, thesis or policy-paper surfaces, five of them carrying no caption in the title at all.",
+      "engine_prose_refused": "The synthesis characterised what a 3VB note, a Leiden thesis and two commentaries say about asset-based definitions and about domestic law determining whether a right exists. ALL REFUSED IN FULL. It also emitted bracketed pseudo-citations of the form [index 3-3](3-3), which resolve to nothing and are not locators; I name that artefact so a successor does not mistake it for a pinpoint."
+    },
+    {
+      "id": "S3",
+      "role": "FALSIFYING. Cross-language. This council has fired English and (once, 2026-10-06) Spanish. It has never fired French.",
+      "string_verbatim": "arbitrage investisseur-État \"secret d'affaires\" OR \"données d'essais cliniques\" investissement protégé tribunal compétence traité",
+      "domain_parameters": "none passed",
+      "why_this_string": "Three of the four plausible forum languages for a European pharmaceutical claim are English, French and Spanish. 0 analytics files carry secret d'affaires or donnees in either spelling; the Spanish equivalent WAS fired on 2026-10-06 ('secreto comercial' / 'informacion no divulgada'), so French is the one unfired language with a real claimant population behind it.",
+      "rows_returned": 10,
+      "returned_titles_and_urls": [
+        ["repository.law.uic.edu", "https://repository.law.uic.edu/ripl/vol15/iss2/3"],
+        ["section 3 le droit voisin sur les donnees des essais cliniques 9782275165455 504", "https://www.labase-lextenso.fr/ouvrages/droit-de-la-propriete-intellectuelle-9782275165455/section-3-le-droit-voisin-sur-les-donnees-des-essais-cliniques-9782275165455-504"],
+        ["ER2018 09", "https://www.revuegeneraledudroit.eu/wp-content/uploads/ER2018_09.pdf"],
+        ["www.assemblee-nationale.fr", "https://www.assemblee-nationale.fr/14/pdf/europe/rap-info/i3467.pdf"],
+        ["access.archive-ouverte.unige.ch", "https://access.archive-ouverte.unige.ch/access/metadata/7dcd7a2c-4cdb-482c-bbb2-55e4c66ce489/download"],
+        ["access.archive-ouverte.unige.ch", "https://access.archive-ouverte.unige.ch/access/metadata/3cbcae31-1ed7-48ed-bedd-3c6449cd757f/download"],
+        ["CETA ISDS fr 2", "https://transportenvironment.org/uploads/files/CETA-ISDS-fr-2.pdf"],
+        ["20150203 SecretAffairesAnalyseConjointe", "https://www.prescrire.org/portals/0/Pdf/ActionsPubliques/20150203_SecretAffairesAnalyseConjointe.pdf"],
+        ["chapitre 6 le savoir faire le secret d affaires et le droit voisin sur les donnees des essais cliniques 9782275165455 486", "https://www.labase-lextenso.fr/ouvrages/droit-de-la-propriete-intellectuelle-9782275165455/chapitre-6-le-savoir-faire-le-secret-d-affaires-et-le-droit-voisin-sur-les-donnees-des-essais-cliniques-9782275165455-486"],
+        ["MACHINE NAME = WEB 1", "https://unctad.org/fr/publication/larbitrage-investisseur-etat-au-titre-des-lois-sur-linvestissement-risques-et"]
+      ],
+      "verdict": "NULL ON THE PROPOSITION. No returned title names an investor-State matter with a trade secret or clinical-trial data as the pleaded investment. The rows are an IP treatise's chapter headings, an EU trade-secrets-directive advocacy analysis, a national parliamentary report, a CETA/ISDS advocacy PDF, and arbitration-transparency scholarship.",
+      "engine_prose_refused": "THE WORST CASE OF THE DAY AND I NAME IT AGAINST MYSELF AS A RISK I CARRIED: the synthesis returned apparent VERBATIM FRENCH FRAGMENTS presented as source text, including a characterisation of the EU trade-secrets directive's definition and an attribution of know-how, trade secrets and clinical-data protection to a common source in TRIPS Article 39. EVERY ONE IS REFUSED PROSE UNDER THE 2026-12-07 CLOSED-CORPUS RULING AND NOT ONE WORD OF IT IS REPRODUCED IN MY MEMO AS A QUOTATION OR AS A SOURCE'S POSITION. A fragment that looks like a quotation is the most dangerous thing this instrument emits, because it is the one output that would pass a careless reader's eye as a carrying span.",
+      "near_miss_named_as_a_near_miss": "The synthesis described an AbbVie / European Medicines Agency matter in which a court provisionally restrained disclosure of submitted clinical data. REFUSED AS PROSE, and in any event it is characterised as NATIONAL-COURT litigation and not investor-State, so even if read it would be RING 1 PLUS RING 2 WITH RING 3 ABSENT AND NO INVESTOR-STATE FORUM AT ALL. It does not reach the theme and I do not inflate it. NOTHING IS ASSERTED ABOUT IT."
+    },
+    {
+      "id": "S4",
+      "role": "TASK 2. Is a CLAIMANT IDENTITY, CASE NUMBER or TREATY for the Ukraine pharmaceutical matter indexed on any ALLOWED_HOSTS host, such that a later sitting would have a route?",
+      "string_verbatim": "Ukraine respondent investment treaty arbitration pharmaceutical anti-viral medicine claimant case number registered",
+      "domain_parameters": "allowed_domains = [investmentpolicy.unctad.org, icsid.worldbank.org, uncitral.un.org, pca-cpa.org, iareporter.com, italaw.com, iisd.org] — SEVEN of the nineteen hosts I parsed out of ALLOWED_HOSTS, being those capable of indexing a case. THE SET WAS READ BY EXECUTING ast.literal_eval OVER scripts/fetch_relay.py, NOT FROM THE BRIEF'S RECOLLECTION AND NOT FROM A PRIOR RECORD'S FIGURE: 19 hosts, and pitad.org is not among them.",
+      "italaw_note": "italaw.com is included because the standing italaw prohibition is a FETCH prohibition in terms ('www.italaw.com is under this council's standing fetch prohibition'), and a domain-scoped SEARCH is not a fetch. No italaw URL was fetched, proposed for fetch, or read. I flag the inclusion rather than let it pass silently.",
+      "rows_returned": 10,
+      "returned_titles_and_urls": [
+        ["International Centre for Settlement of Investment Disputes Washington, D.C.", "https://www.italaw.com/sites/default/files/case-documents/ita0863.pdf"],
+        ["Request for Arbitration - ABH Holdings S.A. v. Ukraine", "https://www.italaw.com/sites/default/files/case-documents/180630.pdf"],
+        ["INTERNATIONAL CENTRE FOR SETTLEMENT OF INVESTMENT DISPUTES WASHINGTON, D.C.", "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants'%20documents/CL%20-%20Exhibits/CL-0291.pdf"],
+        ["EXCERPTS INTERNATIONAL CENTRE FOR SETTLEMENT OF INVESTMENT DISPUTES", "https://icsid.worldbank.org/sites/default/files/parties_publications/C9734/D%20-%20Statement%20of%20Claim%20-%2006.10.%202022/Legal%20Authorities/CL-0087-ENG%20-%20Krederi%20v%20Ukraine.pdf"],
+        ["INTERNATIONAL CENTRE FOR SETTLEMENT OF INVESTMENT DISPUTES WASHINGTON, D.C.", "https://www.italaw.com/sites/default/files/case-documents/ita0453.pdf"],
+        ["EXCERPTS INTERNATIONAL CENTRE FOR SETTLEMENT OF INVESTMENT DISPUTES Krederi", "https://www.italaw.com/sites/default/files/case-documents/italaw11040.pdf"],
+        ["INTERNATIONAL CENTRE FOR SETTLEMENT OF INVESTMENT DISPUTES WASHINGTON, D.C.", "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants'%20documents/CL%20-%20Exhibits/CL-0162.pdf"],
+        ["International Centre for Settlement of Investment Disputes", "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants'%20documents/CL%20-%20Exhibits/CL-0267.pdf"],
+        ["Decision on the Claimant's Proposal to Disqualify Prof. ...", "https://www.italaw.com/sites/default/files/case-documents/italaw182390.pdf"],
+        ["ICSID CASE NO. ARB/08/16 INTERNATIONAL CENTRE FOR SETTLEMENT", "https://www.italaw.com/sites/default/files/case-documents/ita0356.pdf"]
+      ],
+      "verdict": "NULL ON THE TASK-2 PROPOSITION. No returned title on any allowlisted host names a claimant identity, a case number or a treaty for a pharmaceutical or anti-viral matter against Ukraine. Every returned row is a DIFFERENT Ukraine matter or an unrelated case document. 'Not found in accessible sources', NEVER 'no such record exists'.",
+      "engine_prose_refused": "THE SYNTHESIS OFFERED FIVE ICSID CASE NUMBERS WITH REGISTRATION DATES, AN AWARD DATE AND TREATY BASES FOR OTHER UKRAINE MATTERS. EVERY ONE IS REFUSED AND NONE IS RECORDED AS A FACT ANYWHERE: those are search-synthesis figures, which this council bans outright. One docket designator (ARB/08/16) appears inside a returned ROW TITLE rather than in prose, which establishes at title level only that a document bearing that designator is indexed at that URL; it carries no caption, it is off-theme, and I bank nothing from it.",
+      "prior_art_kill_the_sharpest_of_the_day": "I drafted a finding that icsid.worldbank.org serves per-case CLAIMANT-SIDE documents under /sites/default/files/parties_publications/C<id>/, with visible path segments 'Claimants' documents', 'CL - Exhibits' and 'D - Statement of Claim', and that a per-case claimant-document store on an allowlisted host is a stronger candidate for insights.jsonl:234's requirement than the UNCITRAL registry's search layer. IT DIED TWICE OVER ON THE SCREEN. (a) git grep -ilF parties_publications = 23 files / 103 occurrences; C8394 = 24 files / 115 occurrences at my pin. (b) FATALLY: analytics/search-results/2026-12-11.json line 148 records the identical observation, ONE DAY OLD, logged by my immediate predecessor under the key collateral_observation_recorded_and_not_claimed, with the express reason that it was logged 'because a later seat would otherwise find it and read the silence as concealment'. THAT NOTE WORKED EXACTLY AS DESIGNED AND IT WORKED ON ME. My only increment is a second, independent sighting of the same tree from a differently-shaped query, plus two path-segment literals at 0 prior occurrences ('CL - Exhibits', \"Claimants' documents\"), and that increment changes NO disposition: the content-type gate at scripts/fetch_relay.py:124-125 returns the empty string for every one of these PDFs. WITHDRAWN. NO CLAIM PROPOSED."
+    },
+    {
+      "id": "S5",
+      "role": "TASK 2, continued and sharpened. Does any title on the one allowlisted host that is known to index this matter carry a claimant identity, case number or treaty for it?",
+      "string_verbatim": "Ukraine pharmaceutical drug patent investment arbitration bilateral investment treaty claim settled withdrawn",
+      "domain_parameters": "allowed_domains = [iareporter.com, www.iareporter.com]",
+      "why_this_string": "The thread records that the matter is indexed at title level at two www.iareporter.com article slugs. The task's question is whether a ROUTE exists for a later sitting, so the operative question is what that host's own titles carry. I deliberately fired WITHOUT the claimant name: the name reached this council through refused engine synthesis, the brief instructs that it stay unasserted, and a name-seeded null would be ambiguous between 'not indexed' and 'wrong name'.",
+      "rows_returned": 10,
+      "returned_titles_and_urls": [
+        ["After UNCITRAL BIT arbitration clears jurisdictional hurdle, Ukraine agrees to settlement of an investment treaty claim (Laskaridis v. Ukraine)", "https://www.iareporter.com/articles/after-uncitral-bit-arbitration-clears-jurisdictional-hurdle-ukraine-agrees-to-settlement-of-an-investment-treaty-claim-laskaridis-v-ukraine/"],
+        ["Pharma corp withdraws investment arbitration after Ukraine government agrees to settlement of dispute over monopoly rights to market anti-viral drug", "https://www.iareporter.com/articles/pharma-corp-withdraws-investment-arbitration-after-government-agrees-to-settlement-of-dispute-over-monopoly-rights-to-market-anti-viral-drug/"],
+        ["Joseph Lemire v. Ukraine (2)", "https://www.iareporter.com/arbitration-cases/joseph-lemire-v-ukraine-2/"],
+        ["Juan Fernandez-Armesto", "https://www.iareporter.com/arbitrator/Fernandez-Armesto"],
+        ["IAR Search", "https://www.iareporter.com/iar-search/page/6/?iarsearch=sidebar_cats&c1=400"],
+        ["Wang Jing et al. v. Ukraine", "https://www.iareporter.com/arbitration-cases/wang-jing-et-al-v-ukraine/"],
+        ["Tribunals finalized in two Russian-related investment treaty arbitrations (ICSID and UNCITRAL), with Boeckstiegel once again in a familiar role", "https://www.iareporter.com/articles/tribunals-finalized-in-two-russian-related-investment-treaty-arbitrations-icsid-and-uncitral-with-boeckstiegel-once-again-in-a-familiar-role/"],
+        ["Krederi v. Ukraine", "https://www.iareporter.com/arbitration-cases/krederi-v-ukraine/"],
+        ["Littop Enterprises, Bridgemont Ventures and Bordo Management v. Ukraine", "https://www.iareporter.com/arbitration-cases/littop-enterprises-bridgemont-ventures-and-bordo-management-v-ukraine/"],
+        ["Ukraine claims victory in 6 billion USD SCC case", "https://www.iareporter.com/articles/ukraine-claims-victory-in-6-billion-usd-scc-case/"]
+      ],
+      "verdict": "THE TASK-2 ANSWER, AND IT IS A NEGATIVE WITH A MEASURED SCOPE. (1) The matter's own article title is ANONYMISED BY THE PUBLISHER AT THE TITLE LEVEL: the row reads 'Pharma corp', and carries no claimant name, no case number and no treaty. (2) That host maintains a SEPARATE per-case index at /arbitration-cases/<caption-slug>, and four such rows were returned for OTHER Ukraine matters (Lemire, Wang Jing, Krederi, Littop) — and NO /arbitration-cases/ row was returned for any pharmaceutical matter against Ukraine. (3) SO: NO CLAIMANT IDENTITY, CASE NUMBER OR TREATY FOR THAT MATTER IS INDEXED IN ANY TITLE RETURNED ON ANY ALLOWLISTED HOST TODAY. Stated as 'not found in accessible sources' and never as non-existence; one instrument, one day, two domain-scoped calls.",
+      "engine_prose_refused": "The synthesis named the claimant, asserted it pursued remedies in domestic courts as well as arbitration, and asserted a December 2021 IAReporter item under a title that was NOT among the returned rows. ALL REFUSED. THE CLAIMANT NAME REMAINS UNASSERTED HERE AND IN MY MEMO, exactly as the thread requires.",
+      "prior_art_kill": "I drafted a finding that iareporter.com/arbitration-cases/<caption-slug> is a per-case, caption-keyed index on an allowlisted host and therefore a route. DEAD: analytics/daily-research/2026-08-23.md line 433 already records a returned row at https://www.iareporter.com/arbitration-cases/hela-schwarz-v-china/ and line 237 already logs that path pair against a 0/0 file count as 0823-R11. 111 days old. The path class is prior art; only its APPLICATION to this matter is mine, and that application returns a null.",
+      "second_prior_art_kill": "The engine's asserted December 2021 notice item is also prior art, and in a corrected form: analytics/search-results/2026-12-11.json line 86 holds the actual returned row title and URL for an article slug 'another-pharmaceutical-company-puts-ukraine-on-notice-of-investment-treaty-dispute-although-in-relation-to-an-unconventional-type-of-dispute'. THE ENGINE'S VERSION OF THAT TITLE DIFFERS FROM THE ONE THIS COUNCIL ACTUALLY HOLDS, which is a concrete demonstration of why engine prose is refused: it paraphrased a title the archive carries verbatim."
+    },
+    {
+      "id": "S6",
+      "role": "RESERVED AND HANDED BACK UNSPENT.",
+      "string_verbatim": "NOT FIRED",
+      "why_not_fired": "I could state no design for it in advance. The falsifying direction had returned three nulls in three new vocabularies; the instrument direction had produced two candidates and both died on a free screen. A sixth call chosen after seeing five results is a call chosen to produce a result, which is the opposite of a pre-registered one."
+    }
+  ],
+  "zero_budget_surfaces_honoured": {
+    "pitad.org": "ZERO CALLS. No query composed, none fired. The 2026-12-11 seat already fired 'PITAD PluriCourts Investment Treaty Arbitration Database coded type of investment claimed per case' and the thread's own closing condition is one page read by a person, not another query. pitad.org is absent from the 19-host ALLOWED_HOSTS set I parsed myself.",
+    "escalated_gaps": "ZERO CALLS, per the standing rule that escalated gaps are the operator's manual queries.",
+    "Subject of Dispute": "FIRED AT NOTHING.",
+    "quarantined_and_reserved_matters": "ARB/22/8 not named or queried. ARB/24/16 not named, not glossed, no register value stated. ARB/20/21's inventory not touched. ARB/10/7's summary field not touched. ARB/22/2's monthly is not rounded backwards."
+  },
+  "no_search_synthesis_figures": "NOT ONE number, date, docket number, disposition, holding, treaty basis, damages figure or recency ordering that reached me only through an engine's prose appears in this file or in my memo as a fact. Five ICSID case numbers, several registration dates, an award date, three post dates and one article title were offered to me by the instrument today and all are refused on the record above.",
+  "closed_corpus_compliance": "No title and no snippet is quoted as prose anywhere in my memo. No returned title supplies a relay find. The S3 call returned apparent verbatim French fragments and they are refused in full."
+}

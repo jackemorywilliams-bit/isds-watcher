@@ -1,0 +1,94 @@
+{
+  "candidate_claims": [
+    {
+      "claim_text": "In the working tree at commit 75121566f2215c2948d0d2cc9b8e098cea33bf9b (= origin/main), analytics/fetch-results/ holds 144 JSON files and 144 distinct blobs carrying 976 records in total; 44 of those records have a find value of exactly 'Subject of Dispute'; all 44 sit in batches with control_ok true and void false; 40 carry find_matched true together with a CaseNo URL parameter; and keeping the newest reading per matter by the batch's fetched_at yields 26 distinct ICSID matters.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/tree/7512156/analytics/fetch-results",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "files=144 records=976 find-rows=44 matched-case-detail=40 matters=26",
+      "supporting_locator": "Output of /tmp/claude-0/-home-user-isds-watcher/7c850665-b17f-50b7-a50f-12ac1a13a404/scratchpad/census_1213.py run with python3 -I from the repository root at d6f72fe; blob totals from `git ls-tree -r <ref> analytics/fetch-results/`; `git diff --quiet 7512156 -- analytics/fetch-results/` clean, so the measured tree is byte-identical to origin/main on that path."
+    },
+    {
+      "claim_text": "The same census returns 26 matters whether the population is analytics/fetch-results/ at origin/main (144 blobs) or the union of origin/main, council/2026-12-13 and the unmerged origin/council/2026-12-12 (145 blobs), because the single blob present only on the 12-12 branch, analytics/fetch-results/2026-12-12-daily.json, contains no record whose find is 'Subject of Dispute'.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/e35fa5c45a2f3cbfc51fcd38e43a6a99937be344/analytics/fetch-results/2026-12-12-daily.json",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "comm -13 over `git ls-tree -r --name-only` at 7512156 and e35fa5c isolates the one extra path; its three records carry find values '', 'Include fi' and ''. Quote withheld: the file's only non-empty find literal is under standing prohibition as a relay anchor, and the proposition is about the absence of a different literal."
+    },
+    {
+      "claim_text": "ICSID's Subject of Dispute field, read as a non-IP value, never establishes that no IP asset was pleaded in the matter; the gate is recorded as G19 in this project's insight ledger on 2026-08-24 and its consequence is stated there as permanent.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/d6f72fe1b4ab05ff45415e1613d6d0ce489d744c/analytics/insights.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "procedural",
+      "assertion_status": "candidate",
+      "supporting_quote": "SO A NON-IP VALUE NEVER ESTABLISHES THAT NO IP ASSET WAS PLEADED (gate G19)",
+      "supporting_locator": "analytics/insights.jsonl line 102, entry ICSID-subject-of-dispute-field-discovered-and-bounded, dated 2026-08-24, read at working tree d6f72fe."
+    },
+    {
+      "claim_text": "Line 102 of analytics/insights.jsonl does not contain the literal string 'Subject of Dispute' and is therefore invisible to a case-sensitive grep for that literal, which returns 17 lines beginning at 105; a case-insensitive, hyphen-tolerant screen (grep -niE 'subject[ -]of[ -]dispute') returns 20 lines beginning at 102 and additionally recovers lines 230 and 234.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/d6f72fe1b4ab05ff45415e1613d6d0ce489d744c/analytics/insights.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "SUBJECT-OF-DISPUTE",
+      "supporting_locator": "sed -n '102p' analytics/insights.jsonl | grep -c 'Subject of Dispute' returns 0; the same line piped to grep -oiE 'subject[ -]of[ -]dispute' returns one SUBJECT-OF-DISPUTE (insight text) and one subject-of-dispute (thread_id). Hit-line lists from grep -n and grep -niE at d6f72fe."
+    },
+    {
+      "claim_text": "The requirement that a prior-art screen be run at the instrument's own case sensitivity, and that hyphenation be the first alternative spelling tried, is already recorded in this project's insight ledger at lines 123 (2026-08-31) and 125 (2026-09-01), so the amendment proposed to the 2026-12-13 optimization item is the application of a held rule and not a new one.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/d6f72fe1b4ab05ff45415e1613d6d0ce489d744c/analytics/insights.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "procedural",
+      "assertion_status": "candidate",
+      "supporting_quote": "A ZERO-HIT PRIOR-ART SCREEN ON A PROPER NAME IS NOT ABSENCE UNTIL EVERY SPELLING OF THE NAME IS TRIED, AND HYPHENATION IS THE FIRST SPELLING TO TRY.",
+      "supporting_locator": "analytics/insights.jsonl line 125, entry METHOD-a-zero-hit-screen-on-a-proper-name-is-not-absence-until-every-spelling-is-tried, dated 2026-09-01; companion at line 123 dated 2026-08-31."
+    },
+    {
+      "claim_text": "The twenty-six-matter figure for readings of ICSID's Subject of Dispute field, and the observation that exactly one of them returns intellectual-property vocabulary and that one a seed matter of this project, were published in the committed daily council record of 2026-12-10, three days before the 2026-12-13 census re-derived them.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/d6f72fe1b4ab05ff45415e1613d6d0ce489d744c/analytics/daily-research/2026-12-10.md",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "Today's seven rows take the asked population to **twenty-six**.",
+      "supporting_locator": "analytics/daily-research/2026-12-10.md line 114; the nineteen-matter base and the one-positive observation at lines 105-107; the licence restated at analytics/daily-research/2026-12-10-analyst-memo.md lines 295-299."
+    },
+    {
+      "claim_text": "All 26 of the newest-per-matter Subject of Dispute windows are exactly 400 characters long and each contains the following register label 'Economic Sector', so no value in the census is truncated at the right edge of its window; but because scripts/fetch_relay.py replaces every HTML tag with a single space and collapses whitespace runs before searching, the number of distinct values a field carries cannot be determined from such a window.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/d6f72fe1b4ab05ff45415e1613d6d0ce489d744c/scripts/fetch_relay.py",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "interpretive",
+      "assertion_status": "candidate",
+      "supporting_quote": "body = _ANY_TAG_RE.sub(\" \", body)",
+      "supporting_locator": "scripts/fetch_relay.py line 127, with _ANY_TAG_RE at line 79, _WS_RE at line 80 applied at line 128, EXCERPT_CHARS = 400 at line 42, and the window slice at lines 131-135. The 400-character and next-label measurements are from census_1213.py over the 26 windows at d6f72fe."
+    },
+    {
+      "claim_text": "No investor-State matter in which pharmaceutical trade secrets or clinical-trial data are the pleaded covered investment was named in any title returned by four domain-scoped and unscoped web searches run on 2026-12-13, and no claimant identity, case number or treaty for the carried Ukraine pharmaceutical market-exclusivity matter was returned on an italaw.com- or iisd.org-scoped title search; this is not found in accessible sources and is not an assertion that no such matter exists.",
+      "source_url": "https://www.iisd.org/itn/",
+      "access_status": "partial",
+      "source_authority": "unknown",
+      "claim_type": "lead",
+      "assertion_status": "lead",
+      "supporting_quote": null,
+      "supporting_locator": "Four WebSearch calls on 2026-12-13, listed with their scopes at section 4.2 of this memo. No returned prose is quoted or relied on, per the 2026-12-07 closed-corpus ruling; the result is a null over returned titles only."
+    },
+    {
+      "claim_text": "The ICSID case-detail URLs for ARB/26/23, ARB/26/26 and ARB/25/11 are locators new to this repository, each returning zero matching files on a grep over the working tree at d6f72fe excluding .git, and nothing about the parties, treaty, pleaded asset or ring status of any of the three is established.",
+      "source_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/26/23",
+      "access_status": "unavailable",
+      "source_authority": "primary",
+      "claim_type": "lead",
+      "assertion_status": "lead",
+      "supporting_quote": null,
+      "supporting_locator": "Case numbers taken from result URLs of the fourth WebSearch call, section 4.2. Novelty from `grep -rE '<case number>' --exclude-dir=.git -l .` returning zero files for each, against non-zero for ARB/26/1 and ARB/26/4. access_status is unavailable because no body was opened: this session has no fetch and zero relay budget."
+    }
+  ]
+}

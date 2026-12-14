@@ -1,0 +1,174 @@
+{
+  "candidate_claims": [
+    {
+      "claim_text": "In the working tree at commit 3a71a31e97c53e3a51bfa18ad90006a202ecdb18, which is byte-identical to 1f75b40eda3d9e9f5e54cef7aa4f541560948970 on the path analytics/fetch-results/, that directory holds 144 JSON files carrying 976 records with 224 distinct non-null find values; all 144 files satisfy control_ok true and void false, so the admission test removes zero batches and 976 is both the filtered and the unfiltered total; percent-decoding each record URL and matching (ARB|ARB/AF|UNCT|CONC)/NN/N yields exactly 32 distinct ICSID case numbers, and that 32-member set is identical member for member to the set enumerated in the chairman's census.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/tree/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/fetch-results",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "This is a count and no span in the source carries a count, so supporting_quote is null rather than a self-generated string. Reproduced by a script over json.load of each file, urllib.parse.unquote on each record url; output: files 144, records 976, distinct find 224, distinct CaseNo 32."
+    },
+    {
+      "claim_text": "Over the same 144 files, records whose find value lower-cased and stripped is one of {patent, trademark, trade mark, trade secret, copyright, intellectual, intellectual property, clinical trial, clinical data, pharmaceutical} AND whose percent-decoded URL yields a CaseNo number exactly six rows, falling on exactly two ICSID matters: ARB/24/16 with five (intellectual, patent, trademark, trade secret, copyright) and UNCT/20/6 with one (patent). The chairman's 2-of-32 coverage figure therefore reproduces exactly at this seat's scope.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/tree/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/fetch-results",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "Rows at 2026-09-13-daily.json records[5]; 2026-09-14-daily.json records[1]-[4]; 2026-12-10-daily.json records[4]. Count, so no span carries it."
+    },
+    {
+      "claim_text": "The same census re-run over every analytics/fetch-results/ blob reachable from any ref in this clone, superseded writes included (147 distinct blob-path pairs, 1002 records, all admitted), returns the SAME two matters and the SAME 32 distinct case numbers, with 17 IP-literal rows instead of 16; the seventeenth is the superseded 2026-12-10 write at blob 22c1cd46, whose UNCT/20/6 page sha256 is 4ab4f69fda39 against e4d34b8e8423 at HEAD. The chairman's coverage figure therefore survives the correction required by analytics/insights.jsonl:332, although it was not computed in a way that satisfies it.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/insights.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "WHEN A PATH IS WRITTEN TWICE, THE EARLIER WRITE IS DATA, AND HEAD IS NOT THE CORPUS.",
+      "supporting_locator": "analytics/insights.jsonl line 332, entry INSTRUMENT-neither-the-hash-nor-the-byte-count-is-a-movement-test-and-the-relay-result-path-is-overwritten-at-merge, dated 2026-11-22. Blob enumeration by git rev-list --all -- analytics/fetch-results/ (7 commits) then git ls-tree -r per commit, deduplicated."
+    },
+    {
+      "claim_text": "The predicate underlying the 32-matter denominator selects matters NAMED IN A FETCHED URL, not matters the corpus has addressed, because the corpus demonstrably addresses matters whose designator is carried only inside a returned span: the literal ARB/24/16 matched as a find on https://icsid.worldbank.org/cases/content/tables-of-decisions/manifest-lack-of-legal-merit, a URL carrying no CaseNo, at status 200 on page sha256 64eb3f52bfc4. 2 of 32 is therefore an UPPER BOUND on IP-literal coverage over matters addressed, not a measurement of it.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/tree/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/fetch-results",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "interpretive",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "analytics/fetch-results/2026-09-12-zz-icsid-table-header.json records[1] (find ARB/24/16, 400-character excerpt) and records[10] (find Intellectual, excerpt empty), both on page sha256 64eb3f52bfc4."
+    },
+    {
+      "claim_text": "All three byte-streams on which an IP literal returned null at an ICSID case-detail URL carry at least one positive control row on the IDENTICAL sha256 in the committed corpus: 4b260927df26 (four IP nulls; Construction, secret and The ad hoc Committee each returning a 400-character excerpt), da8b441f33bd (intellectual null; eight companion rows, all eight returning a 400-character excerpt), and e4d34b8e8423 (patent null; Status of Proceeding and December 16, 2025 Each party both returning 400 characters). The chairman's kill of his own uninterpretability candidate is therefore correct, and at whole-corpus scope the figure is eight interpretable IP-literal negatives rather than six, the two additions being 2026-09-08-daily.json records[2] on sha256 a9468944775f and 2026-09-12-zz-icsid-table-header.json records[10] on sha256 64eb3f52bfc4.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/tree/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/fetch-results",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "Companion test is len(excerpt) > 0, NOT find_matched, per analytics/insights.jsonl:298 ('a successor must NOT read find_matched'). Files: 2026-09-13-daily.json, 2026-09-13-zz-docket-chronology.json, 2026-09-14-daily.json, 2026-09-14-zz-positive-control.json, 2026-09-14-zzz-annulment-and-ip-repair.json, 2026-12-10-daily.json, 2026-09-08-daily.json, 2026-09-12-zz-icsid-table-header.json."
+    },
+    {
+      "claim_text": "analytics/insights.jsonl:178 (2026-09-14) is the governing prior art for the proposition that a relay null is uninterpretable without a known positive on the same byte-stream, and it names this very ARB/24/16 firing by hash as its worked example; the project's canonical baseline carries the same kill independently at STATE_OF_THE_ANSWER.md:1220.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/insights.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "procedural",
+      "assertion_status": "candidate",
+      "supporting_quote": "seven IP literals returned null on sha256 4b260927df26a437 (98,122 bytes) and licensed nothing until 'Construction' matched on the IDENTICAL sha256 two minutes later",
+      "supporting_locator": "analytics/insights.jsonl line 178, dated 2026-09-14, type method, confidence high."
+    },
+    {
+      "claim_text": "analytics/insights.jsonl:298 (2026-10-24) is NOT additional governing prior art for that kill but a different proposition: its subject is which row to fire as a companion control, namely that scripts/fetch_relay.py:136 returns body[:EXCERPT_CHARS] when find is empty so an empty-find row cannot return an empty excerpt on a text or html response. It assumes the README rule the chairman's dead candidate asserted rather than establishing it, and it binds the design of any future batch rather than the adjudication of these nulls.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/insights.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "interpretive",
+      "assertion_status": "candidate",
+      "supporting_quote": "analytics/fetch-requests/README.md:37-41 requires a COMPANION CONTROL ROW on every URL expected to produce a null, because a missed find returns the empty string rather than a head excerpt (:132-133) and so hands back no window at all",
+      "supporting_locator": "analytics/insights.jsonl line 298, entry INSTRUMENT-the-relay-holds-a-companion-control-that-cannot-null-on-a-text-response-and-the-readme-defect-has-a-one-word-cure, dated 2026-10-24."
+    },
+    {
+      "claim_text": "analytics/insights.jsonl:378 (2026-12-09) already holds the whole-corpus IP-literal screen whose matter-level numerator the 2026-12-14 census restates, and it reproduces to the row at this seat's narrower scope: reading its own eight-literal set as 'the find value contains one of these literals' returns 16 rows at HEAD, of which 15 predate 2026-12-09, with FIVE on ARB/24/16 all find_matched false and TEN elsewhere. Its characterisation of those ten as 'every one a refusal carrying no find_matched key at all' is however inaccurate as to one row: 2026-09-08-daily.json records[2], find 'intellectual property' on https://uncitral.un.org/en/tenth-intersessional-meeting, is outcome ok, status 200, 63,029 bytes, sha256 a9468944775f, carries find_matched false, and has a same-sha256 companion row (find 'UNCITRAL') returning a 400-character excerpt.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/insights.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "returns FIFTEEN rows in this project's entire history: FIVE on the quarantined ARB/24/16, all find_matched false, and TEN on treaty files, UNCITRAL pages, a Navigator record and two commentary pages, every one a refusal carrying no find_matched key at all",
+      "supporting_locator": "analytics/insights.jsonl line 378, dated 2026-12-09; the contradicting row at analytics/fetch-results/2026-09-08-daily.json records[2]."
+    },
+    {
+      "claim_text": "The matter-level numerator is also prior art in this seat's own chair four days earlier: the 2026-12-10 analyst memo records eighteen IP-literal find rows in the project's history at 741 refs and 250 blobs, six of them on an ICSID case-detail page, and names UNCT/20/6 expressly as the second matter and the sixth row, while ruling that the firing should not be logged as an insight.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/daily-research/2026-12-10-analyst-memo.md",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "procedural",
+      "assertion_status": "candidate",
+      "supporting_quote": "eighteen IP-literal `find` rows exist in this project's history, and six of them are on an ICSID `case-detail` page",
+      "supporting_locator": "analytics/daily-research/2026-12-10-analyst-memo.md section 4.1(iii), lines 325-334."
+    },
+    {
+      "claim_text": "On page sha256 4b260927df26 the literal `secret` returned a 400-character excerpt while `trade secret` returned an empty one, and this is a consequence of the relay matcher being a case-insensitive substring search with no word boundary: scripts/fetch_relay.py computes idx = body.lower().find(find.lower()) over a tag-stripped, whitespace-collapsed, entity-undecoded body. The observation is OUTSIDE the ARB/24/16 quarantine because its subject is the matcher and the referent of the match is ICSID site navigation chrome, attested at host level and independently of that page.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/scripts/fetch_relay.py",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "idx = body.lower().find(find.lower())",
+      "supporting_locator": "scripts/fetch_relay.py line 131 within excerpt_of; rows at analytics/fetch-results/2026-09-14-zz-positive-control.json records[2] (find 'secret', 400 chars) and 2026-09-14-daily.json records[3] (find 'trade secret', 0 chars), both bytes 98122, both sha256 4b260927df26."
+    },
+    {
+      "claim_text": "The ICSID site navigation chrome served by icsid.worldbank.org contains the token Secretariat, attested in a window quoted verbatim in this project's own insight ledger from a Role of Member States match on that host, so the `secret` match requires no reading of any case page to explain.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/insights.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "to main content File a Request Languages English Francais Espanol Home About Member States Overview Role of Member States Administrative Council Database of Member States Joining ICSID Secretariat ... Designation Procedure Young ICSID Contac",
+      "supporting_locator": "analytics/insights.jsonl line 340, entry INSTRUMENT-G21-adopted-2026-08-27-..., dated 2026-11-27, limb (d) leg (2)."
+    },
+    {
+      "claim_text": "The `secret` / `trade secret` pair is not new: the 2026-09-16 record observed it, diagnosed the referent as Secretariat / Secretary General in site navigation chrome, ruled the row a correctly designed substring positive control and not an IP hit, declined it as a ground of objection, and left an express instruction that it was worth one sentence in any future carrier of the IP screen.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/daily-research/2026-09-16.md",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "procedural",
+      "assertion_status": "candidate",
+      "supporting_quote": "It resolves to `Secretariat` / `Secretary General` in the site navigation chrome. It is a correctly designed substring positive control and not an IP hit. Not an objection; worth one sentence in any future carrier of the IP screen, so that a later seat reading `trade secret → false` knows what the page's `secret` occurrences are.",
+      "supporting_locator": "analytics/daily-research/2026-09-16.md line 663."
+    },
+    {
+      "claim_text": "That instruction was never executed. The carrier it named is STATE_OF_THE_ANSWER.md:1220, which records nine IP literals returning find_matched false on sha256 4b260927df26a437 and names Construction as the validating positive control on the same byte-stream, but the file contains zero occurrences of the backticked token `secret`, zero of Secretary General, and none of its four Secretariat occurrences is this diagnosis; analytics/insights.jsonl contains zero occurrences of 'secret' in quotes and none of its four Secretariat occurrences is this diagnosis either; and the carrier was edited after the instruction, since the same file carries the line THE TEN-IP-LITERAL SENTENCE IS RESTATED ACCORDINGLY. The measured consequence is that on 2026-12-14 the chairman re-derived the bare observation from the rows and offered it as possibly the sitting's only live item, 89 days after it was diagnosed.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/STATE_OF_THE_ANSWER.md",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "Nine intellectual-property literals — `patent`, `trademark`, `trade secret`, `copyright`, `know-how`, `licen` (a substring covering licence/license/licensed/licensing), `technology`, `know` and `propriet` — all returned `find_matched: false` on the rendering received three times on 2026-09-14 at 98,122 bytes, `sha256 4b260927df26a437587dd69f60ec80484aec529f8930a8ba9e7d2f50e87b603f`, **on an instrument validated against a known positive ON THE SAME BYTE-STREAM** (`Construction` → matched, blob `75f46fd8…` `records[1]`).",
+      "supporting_locator": "STATE_OF_THE_ANSWER.md line 1220. Counts taken on the whitespace-reflowed file: `secret` 0, Secretary General 0, Secretariat 4 (lines 867, 1152, 2082, 2085, all read and none this diagnosis), Construction 5."
+    },
+    {
+      "claim_text": "The entailment that a null on a single rare word implies a null on any compound containing it is PRIOR ART and not this seat's: analytics/insights.jsonl:277 (2026-10-14) states it and derives it from the same line of source that governs today's pair. The nearest prior art to the whole shape of the 2026-12-14 hand-off is analytics/insights.jsonl:341 (2026-11-27), which used the proper-substring relation between two fired literals on this same host as a load-bearing inference; its pair runs in the informative direction (longer literal matched, shorter failed, which cannot occur within one byte-stream and therefore proves two documents) whereas the 2026-12-14 pair runs in the uninformative direction (shorter matched, longer failed), which is the ordinary case for any substring matcher. No novelty is claimed for the entailment or for the firing-order corollary.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/insights.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "procedural",
+      "assertion_status": "candidate",
+      "supporting_quote": "The entailment over superstrings is sound because scripts/fetch_relay.py:131 is a plain case-insensitive substring test.",
+      "supporting_locator": "analytics/insights.jsonl line 277, dated 2026-10-14; the proper-substring inference at line 341, dated 2026-11-27, quoted in full at section 3.4 of this memo; matcher source at scripts/fetch_relay.py:131; entity and zero-width blindness at analytics/insights.jsonl:78."
+    },
+    {
+      "claim_text": "Over the 144 committed relay result files, 26 of the 32 matters have at least one record whose find is exactly 'Subject of Dispute' and every one of those 26 returned a non-empty excerpt, while six matters have never had that field fired: ARB/22/28, ARB/23/2, ARB/24/14, ARB/24/16, ARB/25/54 and ARB/25/9. Since ARB/24/16 is quarantined and Subject of Dispute is closed as a ring-1 route, a whole-page IP literal fired at the remaining five unquarantined matters would reach, in the matching direction, only the closed field, a document designation barred by G16, or site chrome barred as a relay anchor.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/tree/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/fetch-results",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "Count, so no span carries it. Predicate: record find equals 'Subject of Dispute' case-insensitively after stripping, grouped by percent-decoded CaseNo, hit test len(excerpt) > 0. This 26 is NOT to be differenced against the 26 flagged at analytics/daily-research/2026-12-13.md section 5.8 item 6 or against the 30-matter population at analytics/daily-research/2026-12-10-analyst-memo.md:164 without re-deriving both series."
+    },
+    {
+      "claim_text": "This session cannot reproduce or refute either prior whole-history relay screen, because the repository in this session is a shallow clone: .git/shallow exists, HEAD carries 141 commits, three refs exist, git rev-list --all over analytics/fetch-results/ returns seven commits, and the shallow boundary includes e8242a7 dated 2026-12-09, so no change history for that directory exists before then. The 741-ref screen of the 2026-12-10 memo and the 355-ref screen of analytics/insights.jsonl:378 are therefore outside this seat's reach, and agreement between this seat's figures and theirs is corroboration rather than reproduction.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/tree/3a71a31e97c53e3a51bfa18ad90006a202ecdb18",
+      "access_status": "partial",
+      "source_authority": "primary",
+      "claim_type": "procedural",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "git rev-parse HEAD, git rev-list --count HEAD, test -f .git/shallow, git show-ref, git rev-list --all -- analytics/fetch-results/, cat .git/shallow, all run 2026-12-14 in this session."
+    },
+    {
+      "claim_text": "A web search run on 2026-12-14 in the falsifying direction only, three calls, returned no title naming any matter in which pharmaceutical trade secrets, undisclosed test data or clinical-trial data are the pleaded covered investment, and no title naming a matter in which a measure compelling disclosure of a confidential regulatory dossier is the challenged conduct. STATE_OF_THE_ANSWER.md section II is not falsified and, per analytics/insights.jsonl:234, these nulls raise it by nothing. No body was read, no engine synthesis is relied on, and nothing is asserted about any returned document.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/3a71a31e97c53e3a51bfa18ad90006a202ecdb18/analytics/search-results/2026-12-14.json",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "analytics/search-results/2026-12-14.json, calls Q1-Q3, archived this session. Engine synthesis REFUSED IN FULL per the 2026-12-07 closed-corpus ruling; only returned titles and URLs are recorded."
+    }
+  ]
+}

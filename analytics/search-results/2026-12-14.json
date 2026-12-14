@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-14",
+  "seat": "research-analyst",
+  "measured_at_commit": "3a71a31e97c53e3a51bfa18ad90006a202ecdb18",
+  "closed_corpus_rule": "2026-12-07 binding ruling applied throughout, and 2026-12-13 next step 9 reaffirms it. NO QUOTATION ANYWHERE IN THIS FILE OR IN THE SEAT'S MEMO RESTS ON A SEARCH RESULT. Only returned TITLES and URLs are recorded; every engine synthesis is REFUSED IN FULL, is neither transcribed nor relied on, and is not counted as evidence. The permitted product of a row is A LOCATOR FOR A HUMAN READ.",
+  "direction_rule": "analytics/insights.jsonl:234 (2026-10-04). The search track is a ONE-WAY DETECTOR on this project's central negative: able to destroy it, no longer able to strengthen it. The chairman authorised the FALSIFYING DIRECTION ONLY. A null is the EXPECTED RESULT and is NOT a finding. No confirmatory sweep was fired.",
+  "budget": {
+    "authorised_by_chairman": 6,
+    "fired": 3,
+    "returned_unspent": 3,
+    "why_handed_back": "After Q2 I screened its returned locators against the tree and found that five of the ten (crai.com, 'CRA Life Sciences', Winston, Buick, escholarship) are already held, three of them from analytics/search-results/2026-12-11.json alone, and that Q2 was substantially a re-run of 2026-12-11 Q3. Firing further unscoped variants of the same formulation class would have reproduced the held corpus. I report the duplication against myself in the memo.",
+    "allocation": "1 standing monitored-author check (declared, outside the falsifying assignment, mandated by prompts/research_analyst.txt to fire BEFORE topical queries); 2 to the falsifying assignment"
+  },
+  "instrument": {
+    "fetch": "DEAD on both direct instruments. Taken from the chairman's session-open probe on a neutral control and NOT re-derived by this seat, per the standing tool-status-as-source-state rule. No curl and no WebFetch was attempted against any research host by this seat.",
+    "search": "ALIVE - WebSearch, this seat's only live external instrument.",
+    "relay": "NOT FIRED. No request file was written. The seat proposes no batch today and says why in the memo."
+  },
+  "calls": [
+    {
+      "id": "Q1",
+      "assignment": "standing monitored-author protocol, fired FIRST per prompts/research_analyst.txt",
+      "query": "Anthea Roberts EJIL:Talk December 2026",
+      "scope": "unscoped",
+      "result": "NULL. No returned title carries a new post on the monitored author page.",
+      "stated_at_exact_strength": "The engine returned no such title. That is NOT a fact about her author page, about ejiltalk.org, or about whether she has published. No body was read. Nothing is asserted. Direct polite crawling of ejiltalk.org remains impossible (WAF 403 to identified non-browser clients) and this project does not masquerade as a browser.",
+      "synthesis": "REFUSED IN FULL",
+      "duplication_note": "This is the third consecutive sitting to fire this string (2026-12-11 Q1, 2026-12-13 call 0, today). It is a STANDING CHECK and recurrence is its design, not a spend failure; recorded so the recurrence is visible rather than silent.",
+      "returned_titles_and_urls": [
+        ["uncitral and isds reforms what makes something fly", "https://research-portal.st-andrews.ac.uk/en/publications/uncitral-and-isds-reforms-what-makes-something-fly/"],
+        ["uncitral and isds reform online crossing the chasm", "https://research-portal.st-andrews.ac.uk/en/publications/uncitral-and-isds-reform-online-crossing-the-chasm/"],
+        ["Anthea Roberts", "https://www.ejiltalk.org/author/aroberts/"],
+        ["uncitral and isds reform chinas proposal", "https://researchportalplus.anu.edu.au/en/publications/uncitral-and-isds-reform-chinas-proposal/"],
+        ["Anthea Roberts", "https://www.justsecurity.org/author/robertsanthea/"],
+        ["is international law international continuing the conversation", "https://researchportalplus.anu.edu.au/en/publications/is-international-law-international-continuing-the-conversation/"],
+        ["why corporations should cease business activities with russia", "https://research.ou.nl/en/publications/why-corporations-should-cease-business-activities-with-russia/"],
+        ["Joint Symposium by EJIL: Talk! and Opinio Juris on Anthea Roberts' Is International Law International?", "https://ielp.worldtradelaw.net/2018/02/joint-symposium-by-ejil-talk-and-opinio-juris-on-anthea-roberts-is-international-law-international/"],
+        ["joint series on international law and armed conflict fair trial g", "https://www.research.ed.ac.uk/en/publications/joint-series-on-international-law-and-armed-conflict-fair-trial-g/"],
+        ["the mh17 judgment an interesting take on the nature of the armed", "https://research.vu.nl/en/publications/the-mh17-judgment-an-interesting-take-on-the-nature-of-the-armed-/"]
+      ]
+    },
+    {
+      "id": "Q2",
+      "assignment": "(A) falsifying - asset-side formulation, aimed at STATE_OF_THE_ANSWER.md section II",
+      "query": "investment treaty claim \"data exclusivity\" OR \"undisclosed test data\" covered investment notice of arbitration pharmaceutical",
+      "scope": "unscoped",
+      "result": "NULL at the central negative. No returned title names any matter in which pharmaceutical trade secrets, undisclosed test data or clinical-trial data are the pleaded covered investment.",
+      "stated_at_exact_strength": "Section II is not falsified by this row and, per analytics/insights.jsonl:234, this null raises it by nothing. No body was read and no engine characterisation of any returned document is relied on.",
+      "synthesis": "REFUSED IN FULL",
+      "self_reported_defect": "DUPLICATIVE, AND I REPORT IT AGAINST MYSELF. This is substantially a re-run of analytics/search-results/2026-12-11.json Q3 (\"request for arbitration\" OR \"notice of intent\" pharmaceutical \"clinical trial data\" OR \"data exclusivity\" investment treaty claim 2026) - same formulation class, same literal 'data exclusivity', same asset side, three days apart. I had the archive open and did not screen the query string against it before firing. That is a spend failure of the same class the 2026-12-13 seat convicted itself of, and catching it afterwards is not a defence.",
+      "prior_art_screen_of_returned_locators": "grep -rl -iF over the tree at 3a71a31, excluding .git: crai.com -> 3 files (incl. analytics/search-results/2026-12-11.json and 2026-09-20.json); 'CRA Life Sciences' -> 1 (2026-12-11.json); Winston -> 1 (2026-12-11.json); Buick -> 1 (analytics/daily-research/2026-11-22.md); escholarship -> 2 (2026-10-08.json, 2026-10-08.md). NEW TO THE TREE: fsulawreview.com and southcentre.int only - both treaty-side academic commentary, neither a case locator, neither bearing on falsification. The Vadi NYU JIPEL item is already held: it is named in a candidate claim at analytics/daily-research/2026-09-16.md:467. NOTHING IS CLAIMED AS NEW.",
+      "returned_titles_and_urls": [
+        ["DATA EXCLUSIVITIES", "https://www.fsulawreview.com/wp-content/uploads/2022/08/DATA-EXCLUSIVITIES.pdf"],
+        ["CRA Life Sciences Investment treaty disputes 2021", "https://media.crai.com/wp-content/uploads/2021/12/14164946/CRA-Life-Sciences-Investment-treaty-disputes-2021.pdf"],
+        ["NEW YORK UNIVERSITY", "https://eprints.lancs.ac.uk/id/eprint/77770/1/Vadi_NYU.pdf"],
+        ["By Valentina S. Vadi*", "https://jipel.law.nyu.edu/?p=4432"],
+        ["By Valentina S. Vadi*", "https://jipel.law.nyu.edu/vol-5-no-1-4-vadi-2/"],
+        ["6 9 13 pharmaceuticals a new frontier in investment treaty arbit", "https://www.winston.com/a/web/39439/7Y26S5/6-9-13_pharmaceuticals_a_new_frontier_in_investment_treaty_arbit.pdf"],
+        ["Buick AA Law PhD 2019", "https://etheses.whiterose.ac.uk/26958/1/Buick_AA_Law_PhD_2019.pdf"],
+        ["RP 106 1", "https://www.southcentre.int/wp-content/uploads/2020/03/RP-106-1.pdf"],
+        ["escholarship.org", "https://escholarship.org/content/qt8b11w8h9/qt8b11w8h9.pdf?t=qx22n3"],
+        ["PROTECTION OF DATA SUBMITTED FOR THE", "https://www.southcentre.int/wp-content/uploads/2019/02/Bk_2002_Protection-of-Data-Submitted-for-Pharmaceuticals-Registration_EN.pdf"]
+      ]
+    },
+    {
+      "id": "Q3",
+      "assignment": "(A) falsifying - MEASURE-SIDE formulation, deliberately chosen as a class NOT fired on 2026-12-11 or 2026-12-13. Every prior falsifier named the ASSET; this one names the MEASURE, so that a matter pleaded on compelled disclosure of a confidential regulatory dossier could surface without using this project's asset vocabulary.",
+      "query": "investor-State arbitration claim compelled disclosure of confidential business information regulatory dossier expropriation tribunal jurisdiction",
+      "scope": "unscoped",
+      "result": "NULL at the central negative. No returned title names a matter in which a measure compelling disclosure of confidential commercial or regulatory data is the challenged conduct in an investment-treaty claim.",
+      "stated_at_exact_strength": "Section II is not falsified by this row either. The formulation class is now recorded as tried and null, which is the only thing a null on this track buys.",
+      "synthesis": "REFUSED IN FULL",
+      "prior_art_screen_of_returned_locators": "biicl.org/documents/206_tech_disputes_and_investment_treaty_arbitration_2026.pdf is already held (named at analytics/daily-research/2026-12-13.md section 3.6 as one of two locators the prior seat checked before claiming novelty). The icsid.worldbank.org /sites/default/files/parties_publications/C8394/ path is ALREADY HELD AND ALREADY ADJUDICATED: grep -rl -iF 'parties_publications' returns 23 files at 3a71a31, the path class is characterised at analytics/daily-research/2026-09-09.md:349 and carries its own candidate claim at :567-:574, and C8394 appears in at least ten search archives. I pulled it expecting a new retrieval surface on an allowlisted host and it is 96 days old. NOTHING IS CLAIMED AS NEW.",
+      "returned_titles_and_urls": [
+        ["03 05b", "https://www.meti.go.jp/english/report/data/2018WTO/pdf/03_05b.pdf"],
+        ["diaepcb2017d1 en.pdf", "https://unctad.org/en/PublicationsLibrary/diaepcb2017d1_en.pdf"],
+        ["unctad.org", "https://unctad.org/node/5364"],
+        ["meti.go.jp", "https://www.meti.go.jp/english/report/data/2016WTO/pdf/03_07.pdf"],
+        ["most cited", "https://resolve-he.cambridge.org/core/journals/international-law-reports/most-cited?pageNum=50"],
+        ["khan rebecca", "https://www.etd.ceu.edu/2018/khan_rebecca.pdf"],
+        ["You are on page 1of 57", "https://www.scribd.com/document/447431485/case-law-manual-pdf"],
+        ["int investment law and sd key cases 2010", "https://www.iisd.org:443/system/files/publications/int_investment_law_and_sd_key_cases_2010.pdf"],
+        ["unctad.org", "https://unctad.org/node/5037"],
+        ["7th annual forum final report", "https://stg.iisd.org/system/files/meterial/7th_annual_forum_final_report.pdf"],
+        ["www.cambridge.org", "https://www.cambridge.org/core/product/3799A21AC5230F47E0F9C119AD9BAF37"],
+        ["Navigating transparency and disclosure in investor-state arbitration: procedural challenges explored", "https://globalarbitrationreview.com/guide/the-guide-investment-treaty-protection-and-enforcement/third-edition/article/navigating-transparency-and-disclosure-in-investor-state-arbitration-procedural-challenges-explored/download"],
+        ["CL 0409", "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants%27%20documents/CL%20-%20Exhibits/CL-0409.pdf"],
+        ["Navigating transparency and disclosure in investor-state arbitration", "https://globalarbitrationreview.com/organisations/sodexo?page=1"],
+        ["206 tech disputes and investment treaty arbitration 2026", "https://www.biicl.org/documents/206_tech_disputes_and_investment_treaty_arbitration_2026.pdf"],
+        ["dspace.library.uvic.ca", "https://dspace.library.uvic.ca/server/api/core/bitstreams/8869790f-de17-4931-b5a9-5df6e90ed77e/content"],
+        ["grlic barbara", "https://www.etd.ceu.edu/2024/grlic_barbara.pdf"],
+        ["iisd itn december 2019 english", "https://www.iisd.org:443/system/files/publications/iisd-itn-december-2019-english.pdf"],
+        ["substantive protections comprehensive analysis of the complexities of expropriation", "https://globalarbitrationreview.com/guide/the-guide-investment-treaty-protection-and-enforcement/third-edition/article/substantive-protections-comprehensive-analysis-of-the-complexities-of-expropriation-in-international-investment-law/download"],
+        ["United States of America", "https://investmentpolicy.unctad.org/investment-dispute-settlement/country/223/.tab-claimant"]
+      ]
+    }
+  ],
+  "net_result": "THREE CALLS, THREE NULLS, THREE HANDED BACK. STATE_OF_THE_ANSWER.md section II is NOT FALSIFIED today and these nulls raise it BY NOTHING (analytics/insights.jsonl:234). Zero new case locators. Zero new retrieval surfaces. One formulation class (measure-side) newly recorded as tried and null. One duplication reported against this seat.",
+  "gap_unresolved_markers_emitted": "NONE. No named provision or document gap was worked this session, and the escalation counter is deterministic: incrementing it on a non-attempt would manufacture an escalation out of a budget decision. Practice carried from analytics/daily-research/2026-12-13.md section 3.6."
+}

@@ -5,7 +5,7 @@ hub: Council
 ---
 # Workflow Threads
 
-**Currency anchor.** *Audited against `07f1e69e`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
+**Currency anchor.** *Audited against `7f5eba0a`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
 
 Every open thread in the project as **one linear chain**: what it is → where it stands →
 where that is recorded → who owns the next action. One thread, one chain, no branching. If
@@ -99,6 +99,14 @@ commit**. Record 40 of this seat. Full record: `analytics/vault-sessions/2026-12
   out of scope"*; this seat's standing instruction lists `analytics/`, `agents/`, `moc/` and
   `HANDOFF.md` and does not list that file. This session followed the narrower rule, because the
   broader reading is the one under which the 2026-10-16 breach landed. **Emory's to settle.**
+- **D20 — red, day 90, and this entry was MISSING from this session's board block until after the
+  merge.** Recorded as an omission, not backdated. The `suite` job failed on this session's own
+  head `08c1c605` (run `49127019649`, job `151121058041`): **2 failed, 821 passed, 5 xfailed**, both
+  failures D20's two stale-fixture tests in `tests/test_site_claims.py`. **Established as not this
+  PR's by the base test:** re-run on `91c0f00b`, current `origin/main` after this session's merge,
+  the same two fail identically — **2 failed, 44 passed, 1 xfailed**. The pinned constants read
+  `runs: 28` against `16` and `23` against `11`, **identical to 2026-12-10** — one weekly digest per
+  week, so three days produced no step. `tests/` is the systems designer's.
 - **Models, all nine seats** — `scripts/check_models.py` exits **0** over 12 cards.
   `.claude/agents/` unchanged since `ae1f04b3` (2026-08-05), **130 days**. **No model drift.**
 - **D6, eleventh observation, and it stays closed.** All three runtime fields `claude-opus-5`

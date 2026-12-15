@@ -41,24 +41,24 @@
       "supporting_locator": "source_health[6] of digests/2026-12-15_ISDS-Thematic-Watch/meta.json"
     },
     {
-      "claim_text": "italaw's reported 'eligible' in digests/*/meta.json recovery blocks reads 68, 74, 73, 398, 398, 399, 399 across the seven runs from 2026-09-14 to 2026-12-15, while the CDX query that produces it carries limit=400 and the code strips a leading urlkey header row.",
+      "claim_text": "italaw's reported 'eligible' in digests/*/meta.json recovery blocks reads 68, 74, 73, 398, 398, 399, 399 across the seven runs from 2026-09-14 to 2026-12-15, while the CDX query that produces it carries limit=400, so that eligible is bounded above by 400 by construction and the four most recent observations sit within two of that bound. Whether the attainable maximum is 399 or 400 depends on whether the server counts the urlkey header row against limit, which no artifact in this repository shows; eligible is additionally computed after path_regex filtering and rstrip('/') deduplication, so the map from rows returned to eligible is unobserved.",
       "source_url": "https://github.com/[repo]/blob/04df31e/src/source_recovery.py#L69",
       "access_status": "full",
       "source_authority": "primary",
       "claim_type": "factual",
       "assertion_status": "candidate",
       "supporting_quote": "\"&collapse=urlkey&output=json&from={frm}&limit=400\"",
-      "supporting_locator": "src/source_recovery.py:69 (limit), :307 (header strip), and the recovery blocks of digests/2026-{09-14,09-21,09-28,10-12,10-19,12-01,12-15}_ISDS-Thematic-Watch/meta.json"
+      "supporting_locator": "src/source_recovery.py:69 (limit), :307 (client-side header strip), :312-320 (path_regex filter and rstrip dedup), :325 (eligible = len(ordered)), and the recovery blocks of digests/2026-{09-14,09-21,09-28,10-12,10-19,12-01,12-15}_ISDS-Thematic-Watch/meta.json. Narrowed on vetting objection 1215-C1, conceded in full."
     },
     {
-      "claim_text": "In all seven italaw recovery blocks on record the reported oldest_capture falls between 0 and 3 days after the CDX query's own from= floor, computed as the run date minus RecoverySpec.lookback_days of 45.",
+      "claim_text": "Across all twelve recovery blocks in digests/*/meta.json (three sources, seven run dates), the reported oldest_capture is never earlier than the CDX query's from= floor computed as the run date minus a lookback of 45 days, falls exactly on that floor in 6 of 12 blocks, and lies a median of 0.5 days and a maximum of 11 days above it; a sweep of every integer lookback from 20 to 90 shows 45 is the smallest value producing no earlier-than-floor delta and the unique maximiser of exact-zero deltas.",
       "source_url": "https://github.com/[repo]/blob/04df31e/src/source_recovery.py#L296",
       "access_status": "full",
       "source_authority": "primary",
       "claim_type": "factual",
       "assertion_status": "candidate",
       "supporting_quote": "frm = (now - timedelta(days=spec.lookback_days)).strftime(\"%Y%m%d\")",
-      "supporting_locator": "src/source_recovery.py:296; lookback_days default at :95; oldest_capture assignment at :348; the seven meta.json recovery blocks"
+      "supporting_locator": "src/source_recovery.py:296 (frm computation); lookback_days default at :95 as read at working tree 04df31e, which this shallow clone cannot date; oldest_capture assignment at :348; the twelve recovery blocks of digests/*/meta.json. Assumption stated and finding narrowed on vetting objection 1215-C2."
     },
     {
       "claim_text": "state/seen.json records exactly twelve italaw entries with run '2026-12-15', outcome 'ok' and timestamp 2026-12-15T10:30:31.878416+00:00, whose plaintext keys are the twelve canonical www.italaw.com case and case-document URLs read from the Internet Archive in that run.",

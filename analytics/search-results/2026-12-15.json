@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-15",
+  "seat": "research-analyst",
+  "measured_at_commit": "04df31e",
+  "clone_caveat": "SHALLOW CLONE, .git/shallow present, 135 commits reachable from HEAD in this session (the 2026-12-14 sitting measured 141 in its own session; clone depth varies per session and is not a stable quantity). Every figure in this file is read from the WORKING TREE, which `git status --short` reports clean, so it equals HEAD's tree for tracked files. It is NOT a quantifier over history.",
+  "closed_corpus_rule": "2026-12-07 binding ruling, reaffirmed 2026-12-13 next step 9, applied throughout. NO QUOTATION ANYWHERE IN THIS FILE OR IN THE SEAT'S MEMO RESTS ON A SEARCH RESULT. Only returned row TITLES and URLs are recorded. Every engine synthesis returned today is REFUSED IN FULL, is neither transcribed nor relied on, and is not counted as evidence. Both of today's calls returned lengthy engine prose, including holdings, figures and quotations in Q2's case; none of it is transcribed, relied on or proposed as a claim. The permitted product of a row is A LOCATOR FOR A HUMAN READ.",
+  "direction_rule": "analytics/insights.jsonl:234 (2026-10-04). The search track is a ONE-WAY DETECTOR on this project's central negative: able to destroy it, no longer able to strengthen it. The FALSIFYING DIRECTION ONLY was authorised. A null is the EXPECTED result and is NOT a finding. No confirmatory sweep was fired and no null in this file is reported as support for anything.",
+  "budget": {
+    "authorised_by_chairman": 4,
+    "fired": 2,
+    "returned_unspent": 2,
+    "allocation": "2 to a single new language partition (one substantive falsifying arm + one pre-registered known-positive control on the same partition, per the 2026-10-06 ruling-17 pattern and the standing 'fire a known positive through any predicate before reporting its negative' rule). 0 to the monitored-author check, refused on the screen. 0 to any topical English arm, refused on the screen.",
+    "why_handed_back": "Both unspent slots were refused BEFORE firing, on the pre-fire screen, not caught afterwards. See screens_run_before_firing."
+  },
+  "screens_run_before_firing": [
+    {
+      "id": "SCREEN-A",
+      "intended_call": "standing monitored-author protocol: \"Anthea Roberts EJIL:Talk December 2026\"",
+      "predicate": "grep -riE over analytics/search-results/ (29 files), term alone, not inside an alternation",
+      "result": "HELD. The identical string is recorded fired on 2026-12-11 (Q1), 2026-12-13 (call 0) and 2026-12-14 (Q1). The 2026-12-14 record's own duplication_note states it was 'the third consecutive sitting to fire this string'. All three returned NULL on a new post; 2026-12-14's row set itself returned https://www.ejiltalk.org/author/aroberts/ as a row.",
+      "ruling": "REFUSED AND HANDED BACK. A fourth consecutive firing of a byte-identical string, one calendar day after the third, has no power to detect a change the 2026-12-14 firing could not. This is a DEPARTURE FROM THE LETTER of prompts/research_analyst.txt, which mandates one monitored-author query per session before topical queries, taken on the express instruction of this sitting's brief ('Hand calls back rather than spend them on variants of a held string'). It is recorded as a departure so the operator can overrule it. The monitored author's page is NOT reported as unchanged and NOTHING is asserted about ejiltalk.org."
+    },
+    {
+      "id": "SCREEN-B",
+      "intended_call": "a TRIPS Art. 39(3) rigid-designator arm on the clinical-trial-data limb, e.g. \"Article 39(3)\" TRIPS undisclosed test data investment treaty covered investment",
+      "predicate": "grep -riE over analytics/search-results/, each term alone: 39\\(3\\) -> 3 occurrences; TRIPS -> 12; Article 39 -> 1; regulatory data protection -> 2. Every hit read, not counted.",
+      "result": "HELD AS AN ARM. analytics/search-results/2026-10-06.json call Q-1006-2 records purpose 'REFUTATION ATTEMPT on the central negative - TRIPS art.39 vocabulary' and query '\"undisclosed test data\" OR \"undisclosed information\" investment treaty arbitration tribunal jurisdiction objection covered investment claimant', with a pre-registered null licence reading 'not found in accessible sources under the TRIPS-art.39 vocabulary, at TITLE level, on ONE firing'. The 39(3) occurrences are a journal volume/issue cite (ICSID Review 39(3) 452), not a treaty provision.",
+      "ruling": "REFUSED AND HANDED BACK. The TRIPS-art.39 vocabulary arm has been fired and its null is already an observation on the record; '\"Article 39(3)\"' is a variant of a held formulation class, and per the 2026-12-14 ruling that is duplication by another name. This was my strongest candidate and the screen killed it before it cost a slot."
+    },
+    {
+      "id": "SCREEN-C",
+      "intended_calls": "the two French-partition calls actually fired (Q1, Q2)",
+      "predicate": "grep -riE over analytics/search-results/, each term alone, with positive controls in the same invocation",
+      "result": "UNHELD. CIRDI -> 0; 'secret des affaires' -> 0; 'essais cliniques' -> 0; ALENA -> 0; brevet -> 0; 'sentence arbitrale' -> 0; 'donn' -> 2, both inside PITAD French page TITLES returned on 2026-12-11, never a query string. POSITIVE CONTROLS, same invocation, same directory: 'Eli Lilly' -> 55; NAFTA -> 109; patent -> 189; 'trade secret' -> 84; 'covered investment' -> 81. So the zeros are real zeros and the predicate is not vacuous.",
+      "ruling": "CLEARED TO FIRE. Warrant: analytics/insights.jsonl:245 (2026-10-07) records that 'THE CENTRAL NEGATIVE HAS ONLY EVER BEEN TESTED IN ONE LANGUAGE PARTITION' and that the one Spanish block returned 'A CORPUS THIS PROJECT HAS NEVER SAMPLED, not a translated view of the one it holds'. The French partition had never been opened at all."
+    }
+  ],
+  "calls": [
+    {
+      "id": "Q1",
+      "order": 1,
+      "assignment": "FALSIFYING - asset-side, French language partition, aimed at the central negative and at STATE_OF_THE_ANSWER.md section II",
+      "parameters": {"tool": "WebSearch", "mode": "standard", "query": "CIRDI arbitrage investissement \"secret des affaires\" OR \"données d'essais cliniques\" investissement protégé compétence du tribunal", "scope": "unscoped", "allowed_domains": null, "blocked_domains": null},
+      "result": "NULL at the central negative. No returned ROW TITLE names any matter in which trade secrets, undisclosed test data or clinical-trial data are the pleaded covered investment.",
+      "stated_at_exact_strength": "Not found in accessible sources under a FRENCH-LANGUAGE formulation, at TITLE level, on ONE firing - an OBSERVATION, not a verdict (binding rule, analytics/insights.jsonl:234 and the 2026-10-04 null-licence rule). It does NOT license 'no such case exists', it does not license anything about French-language ISDS practice, and per :234 it raises Section II by nothing. No body was read on any row.",
+      "synthesis": "REFUSED IN FULL. The engine returned several paragraphs of French prose about ICSID jurisdiction, confidentiality and FY2025 caseload figures. None of it is transcribed, relied on, or proposed as a claim, and no figure in this file or the memo comes from it.",
+      "rigid_designator": "CIRDI (the institution's name in French, which the field cannot paraphrase away). The ASSET limb carries no rigid designator - 'secret des affaires' and 'données d'essais cliniques' are descriptive terms of art, so the verdict on the asset limb is WEAKER, and that is written down here as the carrying-span rule requires.",
+      "returned_titles_and_urls": [
+        ["t4.oecd.org", "https://t4.oecd.org/fr/chine/38046824.pdf"],
+        ["access.archive-ouverte.unige.ch", "https://access.archive-ouverte.unige.ch/access/metadata/3cbcae31-1ed7-48ed-bedd-3c6449cd757f/download"],
+        ["hal.parisnanterre.fr", "https://hal.parisnanterre.fr/hal-01996133v1/document"],
+        ["erudit.org", "https://erudit.org/fr/revue/rqdi/2005/v18/n2/1069184ar.pdf"],
+        ["iisd itn april 2012 fr", "https://www.iisd.org:443/system/files/publications/iisd_itn_april_2012_fr.pdf"],
+        ["access.archive-ouverte.unige.ch", "https://access.archive-ouverte.unige.ch/access/metadata/1c06f311-6e97-4af1-9d61-1dc5d7912faa/download"],
+        ["www.iisd.org", "https://www.iisd.org/itn/fr/news/"],
+        ["Confidentialité et transparence - Arbitrage dans le cadre de la Convention CIRDI (Règlement 2006)", "https://icsid.worldbank.org/fr/procedures/arbitrage/convention/processus/confidentialite-et-transparence/2006"],
+        ["erudit.org", "https://erudit.org/en/revue/rqdi/2007/v20/n1/1068964ar.pdf"],
+        ["Sentences et Decisions", "https://www.iisd.org/itn/fr/?p=10220"]
+      ],
+      "host_overlap_against_the_archive": {
+        "predicate": "grep -ric <host> over analytics/search-results/, each host alone, summed over files",
+        "absent_from_the_whole_archive": {"t4.oecd.org": 0, "access.archive-ouverte.unige.ch": 0, "hal.parisnanterre.fr": 0, "erudit.org": 0},
+        "held": {"www.iisd.org": 71, "icsid.worldbank.org": 140},
+        "positive_controls_same_invocation": {"www.italaw.com": 174, "legalblogs.wolterskluwer.com": 18},
+        "reading": "4 of the 6 distinct hosts are absent from the entire 29-file search archive. This EXTENDS analytics/insights.jsonl:245 (2026-10-07), which measured 5 of 7 hosts absent on the one Spanish block, to a SECOND language partition. It is a statement about the ARCHIVE's host coverage, not about the quality of any returned document, and no document on any of these hosts was opened."
+      }
+    },
+    {
+      "id": "Q2",
+      "order": 2,
+      "assignment": "PRE-REGISTERED KNOWN-POSITIVE CONTROL on the same new language partition, so that Q1's null is interpretable rather than uninterpretable. Pattern taken from ruling 17 of 2026-10-06 and the Spanish control of 2026-10-07 (analytics/insights.jsonl:245).",
+      "parameters": {"tool": "WebSearch", "mode": "standard", "query": "\"Eli Lilly\" Canada ALENA arbitrage investissement brevet sentence arbitrale", "scope": "unscoped", "allowed_domains": null, "blocked_domains": null},
+      "pre_registered_pass_condition": "At least one returned ROW TITLE or ROW URL carries the rigid designator 'Eli Lilly' or the docket UNCT/14/2, a matter this project holds at working/one-pagers/eli-lilly-v-canada.md.",
+      "result": "PASS. The row set carries https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/14/2 (the docket itself), two Global Affairs Canada ALENA Chapter 11 / NAFTA Chapter 11 dispute pages whose row titles carry 'ALENA - Chapitre 11 - Investissement' and 'NAFTA - Chapter 11 - Investment', and an IISD ITN French article whose title carries 'une affaire au titre de lALENA' and 'fonde sur le droit des brevets'.",
+      "consequence": "The French partition IS responsive at ROW-TITLE level to a designator this project holds. Therefore Q1's null is a statement about what the French partition returned for that formulation, and not an artefact of an unmeetable rule or an unresponsive partition. This is the whole reason the slot was spent.",
+      "synthesis": "REFUSED IN FULL. The engine returned a multi-paragraph French account of Eli Lilly v Canada including monetary figures, cost awards, English-language quotations attributed to the tribunal and to the claimant, and a date for the decision. NONE of it is transcribed, relied on, or proposed as a claim. This project holds Eli Lilly v Canada as a seed award and does not need, and did not take, a single fact about it from a search result.",
+      "returned_titles_and_urls": [
+        ["une decision tres attendue dans une affaire au titre de lalena rejette un recours contre le canada fonde sur le droit des brevets", "https://www.iisd.org/itn/fr/2017/06/12/une-decision-tres-attendue-dans-une-affaire-au-titre-de-lalena-rejette-un-recours-contre-le-canada-fonde-sur-le-droit-des-brevets/"],
+        ["www.iisd.org", "https://www.iisd.org/itn/fr/?p=11480"],
+        ["www.cmaj.ca", "https://www.cmaj.ca/content/189/15/E578"],
+        ["la bataille remportee par le canada devant le trib", "https://osler.com/fr/articles/mises-%C3%A0-jour/la-bataille-remportee-par-le-canada-devant-le-trib/?pdf=1"],
+        ["nih.gov", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5392123"],
+        ["www.osler.com", "https://www.osler.com/?p=30071"],
+        ["ALENA - Chapitre 11 - Investissement", "https://www.international.gc.ca/trade-agreements-accords-commerciaux/topics-domaines/disp-diff/eli-statement-declaration.aspx?lang=fra"],
+        ["NAFTA - Chapter 11 - Investment", "https://www.international.gc.ca/trade-agreements-accords-commerciaux/topics-domaines/disp-diff/eli.aspx?lang=eng"],
+        ["la bataille remportee par le canada devant le trib", "https://develop.osler.com/fr/articles/mises-%C3%A0-jour/la-bataille-remportee-par-le-canada-devant-le-trib/?pdf=1"],
+        ["Case Details", "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=UNCT/14/2"]
+      ]
+    }
+  ],
+  "instrument": {
+    "fetch": "DEAD on both direct instruments. Taken from the chairman's session-open probe on neutral controls and NOT re-derived by this seat, per the standing tool-status-as-source-state rule. No curl and no WebFetch was attempted against any research host by this seat. Neither refusal is restated anywhere as a fact about any source.",
+    "search": "ALIVE - WebSearch, this seat's only live external instrument.",
+    "relay": "NOT FIRED. ZERO slots were authorised and NO request file was written. The seat proposes no batch and says why in the memo."
+  },
+  "method_note_for_self_training": "The pre-fire screen killed the seat's own best candidate (SCREEN-B, the TRIPS art.39 arm) before it cost a slot. The formulation that produced today's only spend-worthy arm was not a new topical keyword at all - it was a LANGUAGE PARTITION, found by screening the archive for what it does NOT contain rather than for what it does. Census of the archive's language coverage: 149 recorded query strings, 1 Spanish (2026-10-06), 0 French before today, 2 after. The transferable lesson: when the topical vocabulary is saturated, the remaining degrees of freedom are PARTITION (language, jurisdiction, document tier), not vocabulary."
+}

@@ -1,0 +1,134 @@
+{
+  "candidate_claims": [
+    {
+      "claim_text": "In the pipeline that produced the 2026-12-15 digest, the autonomous archive-recovery guard at src/main.py:489-491 executes before the DEGRADED status rewrite, which is assigned 101 lines later via src/main.py:592 calling source_health.record_run and src/source_health.py:411.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/src/main.py#L489-L491",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "if (entry[\"count\"] == 0\n                    and str(entry.get(\"status\",\"\")).startswith(\"NOT-READ\")\n                    and source_recovery.is_recoverable(entry[\"name\"])):",
+      "supporting_locator": "src/main.py:489-491 (guard) and src/main.py:592 (record_run call), working tree 04df31e"
+    },
+    {
+      "claim_text": "src/source_health.py exempts only the statuses DISABLED and FAILED from the DEGRADED rewrite, so a meta.json entry reading 'DEGRADED (N zero runs)' excludes FAILED as its pre-rewrite status.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/src/source_health.py#L79",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "_EXEMPT_STATUSES = {\"DISABLED\", \"FAILED\"}",
+      "supporting_locator": "src/source_health.py:79; skip predicate at :388; docstring at :380-381"
+    },
+    {
+      "claim_text": "The unctad_isds fetcher issues exactly one HTTP request per run, to https://investmentpolicy.unctad.org/investment-dispute-settlement, so a single recorded refusal on that URL with count 0 entails that no 'ok' outcome was logged for that source in that run.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/src/sources/unctad_isds.py#L43",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "soup = fetch_html(BASE_URL)",
+      "supporting_locator": "src/sources/unctad_isds.py:43; BASE_URL at :29; fetch_html = one polite_get at src/sources/base.py:371; per-source reset at src/main.py:419"
+    },
+    {
+      "claim_text": "digests/2026-12-15_ISDS-Thematic-Watch/meta.json records unctad_isds with status 'DEGRADED (11 zero runs)', count 0, one refusal with detail '403', and no recovery block.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/digests/2026-12-15_ISDS-Thematic-Watch/meta.json",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "\"name\": \"unctad_isds\",\n   \"status\": \"DEGRADED (11 zero runs)\",\n   \"count\": 0,",
+      "supporting_locator": "source_health[6] of digests/2026-12-15_ISDS-Thematic-Watch/meta.json"
+    },
+    {
+      "claim_text": "italaw's reported 'eligible' in digests/*/meta.json recovery blocks reads 68, 74, 73, 398, 398, 399, 399 across the seven runs from 2026-09-14 to 2026-12-15, while the CDX query that produces it carries limit=400, so that eligible is bounded above by 400 by construction and the four most recent observations sit within two of that bound. Whether the attainable maximum is 399 or 400 depends on whether the server counts the urlkey header row against limit, which no artifact in this repository shows; eligible is additionally computed after path_regex filtering and rstrip('/') deduplication, so the map from rows returned to eligible is unobserved.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/src/source_recovery.py#L69",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "\"&collapse=urlkey&output=json&from={frm}&limit=400\"",
+      "supporting_locator": "src/source_recovery.py:69 (limit), :307 (client-side header strip), :312-320 (path_regex filter and rstrip dedup), :325 (eligible = len(ordered)), and the recovery blocks of digests/2026-{09-14,09-21,09-28,10-12,10-19,12-01,12-15}_ISDS-Thematic-Watch/meta.json. Narrowed on vetting objection 1215-C1, conceded in full."
+    },
+    {
+      "claim_text": "Across all twelve recovery blocks in digests/*/meta.json (three sources, seven run dates), the reported oldest_capture is never earlier than the CDX query's from= floor computed as the run date minus a lookback of 45 days, falls exactly on that floor in 6 of 12 blocks, and lies a median of 0.5 days and a maximum of 11 days above it; a sweep of every integer lookback from 20 to 90 shows 45 is the smallest value producing no earlier-than-floor delta and the unique maximiser of exact-zero deltas.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/src/source_recovery.py#L296",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "frm = (now - timedelta(days=spec.lookback_days)).strftime(\"%Y%m%d\")",
+      "supporting_locator": "src/source_recovery.py:296 (frm computation); lookback_days default at :95 as read at working tree 04df31e, which this shallow clone cannot date; oldest_capture assignment at :348; the twelve recovery blocks of digests/*/meta.json. Assumption stated and finding narrowed on vetting objection 1215-C2."
+    },
+    {
+      "claim_text": "state/seen.json records exactly twelve italaw entries with run '2026-12-15', outcome 'ok' and timestamp 2026-12-15T10:30:31.878416+00:00, whose plaintext keys are the twelve canonical www.italaw.com case and case-document URLs read from the Internet Archive in that run.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/state/seen.json",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "{'at': '2026-12-15T10:30:31.878416+00:00', 'outcome': 'ok', 'run': '2026-12-15'}",
+      "supporting_locator": "state/seen.json, sources.italaw, the twelve entries carrying run '2026-12-15'"
+    },
+    {
+      "claim_text": "Each of the twelve 2026-12-15 italaw URLs resolves to exactly one analytics/candidate_telemetry.jsonl row by sha256 of the URL matching url_hash, 12 of 12, with candidate_id equal to 'italaw:' plus the first sixteen hex characters.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/analytics/candidate_telemetry.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "\"candidate_id\": \"italaw:2fbda46631cc3bae\"",
+      "supporting_locator": "analytics/candidate_telemetry.jsonl, the 12 rows at run_date 2026-12-15 / source italaw; method credited to analytics/insights.jsonl:271"
+    },
+    {
+      "claim_text": "On all twelve 2026-12-15 italaw candidates the semantic triage recorded triage.strengths.ip_as_investment as 'absent' and lexical.hits as empty, with triage.ran true and outcome ok; the only non-absent readings are ring 2 weak on three pages and ring 3 weak on three and strong on two.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/analytics/candidate_telemetry.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "\"strengths\": {\"ip_as_investment\": \"absent\", \"judicial_or_regulatory_measure\": \"absent\", \"jurisdictional_admissibility\": \"strong\"}",
+      "supporting_locator": "analytics/candidate_telemetry.jsonl, rows italaw:4bfc789ee1b9c5cb and italaw:fab7f9614c163aa2 (strong), run_date 2026-12-15"
+    },
+    {
+      "claim_text": "triage.semantic_rank is an ordering key in [0,63] defined as ip*16 + max(jrm,ja)*4 + min(jrm,ja), not a relevance score comparable to the digest's threshold of 40.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/src/triage.py#L192",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "A single integer in [0, 63] ordering candidates by triage strength.",
+      "supporting_locator": "src/triage.py:192-196, docstring of semantic_rank"
+    },
+    {
+      "claim_text": "Over the 653 rows of analytics/candidate_telemetry.jsonl, 44 carry verdict_v2.lane_reason 'three_rings_absent_on_read_body' together with a non-absent triage.strengths value, all 44 at v2_basis 'lexical_only' and mode 'shadow'; verdict_v2 semantic_credited is non-absent on 0 of the 611 lexical_only rows and on 39 of the 42 rows where the v2 call actually ran.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/analytics/candidate_telemetry.jsonl",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "\"v2_basis\": \"lexical_only\"",
+      "supporting_locator": "analytics/candidate_telemetry.jsonl, full file at working tree 04df31e; phenomenon is prior art at analytics/insights.jsonl:274 and :287"
+    },
+    {
+      "claim_text": "scripts/fetch_relay.py's ALLOWED_HOSTS includes italaw.com and www.italaw.com but not web.archive.org, so the relay cannot reach an Internet Archive snapshot of an italaw page irrespective of any council prohibition.",
+      "source_url": "https://github.com/[repo]/blob/04df31e/scripts/fetch_relay.py#L48",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "ALLOWED_HOSTS = {\n    \"icsid.worldbank.org\",\n    \"icsidfiles.worldbank.org\",\n    \"www.italaw.com\",\n    \"italaw.com\",",
+      "supporting_locator": "scripts/fetch_relay.py:48-69; host check at :111-112"
+    },
+    {
+      "claim_text": "A French-language search of the central negative, run 2026-12-15 with the rigid designator CIRDI, returned no row title naming any matter in which trade secrets, undisclosed test data or clinical-trial data are the pleaded covered investment; four of the six distinct hosts returned are absent from the whole of analytics/search-results/.",
+      "source_url": "https://www.iisd.org/itn/fr/news/",
+      "access_status": "unavailable",
+      "source_authority": "unknown",
+      "claim_type": "lead",
+      "assertion_status": "lead",
+      "supporting_quote": null,
+      "supporting_locator": "analytics/search-results/2026-12-15.json, call Q1; no body was opened on any row; per analytics/insights.jsonl:234 this null supports nothing"
+    }
+  ]
+}

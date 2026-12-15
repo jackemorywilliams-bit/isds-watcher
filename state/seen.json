@@ -689,6 +689,11 @@
         "outcome": "ok",
         "run": "2026-10-19"
       },
+      "https://ipec.ac.in/wp-content/uploads/2026/12/IPEC-Journal-of-Management-Volume-1-Issue-1-December-2026.pdf#page=117": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://journals.neewaj.com/index.php/njmri/article/download/24/24": {
         "at": "2026-09-14T13:57:16.666992+00:00",
         "outcome": "ok",
@@ -731,6 +736,11 @@
       }
     },
     "google_alerts": {
+      "https://allsci.com/news/regulatory-setbacks-safety/imsidolimab-vanda-gets-fda-complete-response/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://bitcoinfoundation.org/news/people-in-crypto-news/apple-vs-openai/": {
         "at": "2026-07-13T15:44:09.443682+00:00",
         "outcome": "legacy"
@@ -756,6 +766,11 @@
         "at": "2026-11-24T00:33:02.557321+00:00",
         "outcome": "ok",
         "run": "2026-11-24"
+      },
+      "https://insidehealthpolicy.com/daily-news/rare-formal-hearing-decide-whether-fda-must-approve-jet-lag-drug": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
       },
       "https://interestingengineering.com/culture/apple-openai-trade-secrets-hardware-lawsuit": {
         "at": "2026-07-13T15:44:09.443682+00:00",
@@ -892,6 +907,11 @@
         "outcome": "ok",
         "run": "2026-11-24"
       },
+      "https://www.iareporter.com/articles/analysis-icsid-tribunal-in-apg-and-aq-v-serbia-rejects-states-preliminary-objections-but-finds-no-contractual-rights-or-representations-supporting-claimants-treaty-claims/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.iareporter.com/articles/analysis-icsid-tribunal-in-banesco-v-panama-finds-no-fet-breach-in-state-conduct-based-on-ambiguous-legal-framework-and-excludes-composite-breach/": {
         "at": "2026-09-28T19:57:56.186541+00:00",
         "outcome": "ok",
@@ -1013,6 +1033,11 @@
         "outcome": "ok",
         "run": "2026-11-16"
       },
+      "https://www.iareporter.com/articles/cement-arbitration-against-the-dominican-republic-is-discontinued/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.iareporter.com/articles/chile-round-up-a-reported-arbitration-over-santiagos-subway-system-updates-on-a-salmon-dispute-a-potential-mining-claim-and-other-arbitration-related-developments-concerning-the-state/": {
         "at": "2026-09-28T19:57:56.186541+00:00",
         "outcome": "ok",
@@ -1066,6 +1091,11 @@
       "https://www.iareporter.com/articles/delhi-high-court-grants-enforcement-of-duo-of-decade-old-awards-in-oil-and-gas-dispute-between-vedanta-and-india/": {
         "at": "2026-07-13T15:44:09.443682+00:00",
         "outcome": "legacy"
+      },
+      "https://www.iareporter.com/articles/delhi-high-court-partly-sets-aside-under-the-radar-award-in-vedanta-and-cairns-rajasthan-oil-block-dispute-with-india-finding-tribunal-rewrote-contract-on-recovery-of-exploration-costs/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
       },
       "https://www.iareporter.com/articles/democratic-republic-of-the-congo-lodges-icj-proceedings-against-rwanda/": {
         "at": "2026-06-29T16:37:09.074379+00:00",
@@ -1149,6 +1179,11 @@
         "at": "2026-07-27T15:39:11.994974+00:00",
         "outcome": "legacy"
       },
+      "https://www.iareporter.com/articles/foreign-armor-supplier-voluntarily-complies-with-3-7-million-usd-award-according-to-ukraines-defense-ministry/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.iareporter.com/articles/france-adopts-decree-reforming-arbitration-procedure/": {
         "at": "2026-09-14T13:57:16.666992+00:00",
         "outcome": "unreadable",
@@ -1172,6 +1207,11 @@
         "at": "2026-10-19T18:57:18.960908+00:00",
         "outcome": "ok",
         "run": "2026-10-19"
+      },
+      "https://www.iareporter.com/articles/gas-company-settles-long-running-dispute-with-india-through-mediation-agreeing-to-pay-india-1-77-billion-usd-following-set-aside-of-uncitral-award/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
       },
       "https://www.iareporter.com/articles/gazprom-affiliate-receives-shares-in-lindes-russian-subsidiary-as-assets-of-german-industrial-giant-are-auctioned-off-in-satisfaction-of-2-billion-eur-russian-judgements/": {
         "at": "2026-08-03T15:40:23.447046+00:00",
@@ -1231,6 +1271,11 @@
         "outcome": "ok",
         "run": "2026-10-12"
       },
+      "https://www.iareporter.com/articles/icsid-ad-hoc-committee-is-formed-to-hear-bid-for-annulment-of-86-million-eur-intra-eu-ect-award-against-italy/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.iareporter.com/articles/icsid-ad-hoc-committee-lifts-stay-of-enforcement-in-webuild-v-argentina-3/": {
         "at": "2026-07-13T15:44:09.443682+00:00",
         "outcome": "legacy"
@@ -1264,6 +1309,11 @@
         "outcome": "ok",
         "run": "2026-09-14"
       },
+      "https://www.iareporter.com/articles/icsid-tribunal-declines-to-bifurcate-sand-mining-arbitration-against-tunisia-taking-into-account-case-law-on-reflective-loss/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.iareporter.com/articles/icsid-tribunal-dismisses-600-million-eur-claims-in-fracking-arbitration-against-slovenia/": {
         "at": "2026-07-13T15:44:09.443682+00:00",
         "outcome": "legacy"
@@ -1280,6 +1330,11 @@
       "https://www.iareporter.com/articles/icsid-tribunal-hearing-sanctions-related-treaty-dispute-with-ukraine-declines-to-issue-provisional-measures-but-directs-parties-to-keep-arbitrators-informed-of-material-changes-in-relevant-ownership/": {
         "at": "2026-06-16T21:59:27.957730+00:00",
         "outcome": "legacy"
+      },
+      "https://www.iareporter.com/articles/icsid-tribunal-in-exxonmobil-v-the-netherlands-declines-to-further-bifurcate-the-proceedings/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
       },
       "https://www.iareporter.com/articles/icsid-tribunal-in-prospera-v-honduras-allows-four-amicus-submissions/": {
         "at": "2026-09-28T19:57:56.186541+00:00",
@@ -1562,10 +1617,25 @@
         "at": "2026-07-13T15:44:09.443682+00:00",
         "outcome": "legacy"
       },
+      "https://www.iareporter.com/articles/quinn-emanuel-seeks-to-recover-unpaid-fees-from-claimant-in-duo-of-treaty-arbitrations-against-vietnam/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.iareporter.com/articles/real-estate-investors-files-for-annulment-of-still-unpublished-icsid-award/": {
         "at": "2026-08-17T21:15:12.674375+00:00",
         "outcome": "ok",
         "run": "2026-08-17"
+      },
+      "https://www.iareporter.com/articles/resubmission-tribunal-in-elliott-v-south-korea-issues-correction-decision/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
+      "https://www.iareporter.com/articles/revealed-icc-tribunal-in-sunrise-v-nigeria-finds-that-400-million-usd-settlement-resulted-from-corrupt-scheme-but-rejects-states-conspiracy-counterclaim/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
       },
       "https://www.iareporter.com/articles/revealed-icc-tribunal-is-in-place-to-hear-dispute-stemming-from-panamas-cancellation-of-concession-for-entrance-ports-to-the-panama-canal/": {
         "at": "2026-10-19T18:57:18.960908+00:00",
@@ -2489,6 +2559,11 @@
         "outcome": "ok",
         "run": "2026-12-01"
       },
+      "https://www.italaw.com/cases/11696": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.italaw.com/cases/1175": {
         "at": "2026-09-21T18:26:17.549906+00:00",
         "outcome": "ok",
@@ -2566,6 +2641,21 @@
         "outcome": "ok",
         "run": "2026-09-14"
       },
+      "https://www.italaw.com/cases/30324": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
+      "https://www.italaw.com/cases/31723": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
+      "https://www.italaw.com/cases/3198": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.italaw.com/cases/329": {
         "at": "2026-08-17T23:14:25.434938+00:00",
         "outcome": "ok",
@@ -2581,6 +2671,11 @@
         "outcome": "ok",
         "run": "2026-08-17"
       },
+      "https://www.italaw.com/cases/34623": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.italaw.com/cases/35": {
         "at": "2026-09-21T18:26:17.549906+00:00",
         "outcome": "ok",
@@ -2590,6 +2685,11 @@
         "at": "2026-08-17T23:14:25.434938+00:00",
         "outcome": "ok",
         "run": "2026-08-17"
+      },
+      "https://www.italaw.com/cases/36685": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
       },
       "https://www.italaw.com/cases/368": {
         "at": "2026-09-14T13:57:16.666992+00:00",
@@ -2725,6 +2825,11 @@
         "outcome": "ok",
         "run": "2026-08-17"
       },
+      "https://www.italaw.com/cases/9591": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.italaw.com/cases/961": {
         "at": "2026-09-21T18:26:17.549906+00:00",
         "outcome": "ok",
@@ -2787,6 +2892,11 @@
         "outcome": "ok",
         "run": "2026-10-19"
       },
+      "https://www.italaw.com/cases/documents/11543": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
       "https://www.italaw.com/cases/documents/1160": {
         "at": "2026-12-01T03:29:37.531309+00:00",
         "outcome": "ok",
@@ -2796,6 +2906,26 @@
         "at": "2026-10-19T18:57:18.960908+00:00",
         "outcome": "ok",
         "run": "2026-10-19"
+      },
+      "https://www.italaw.com/cases/documents/13265": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
+      "https://www.italaw.com/cases/documents/13266": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
+      "https://www.italaw.com/cases/documents/13267": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
+      },
+      "https://www.italaw.com/cases/documents/13268": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
       },
       "https://www.italaw.com/cases/documents/14706": {
         "at": "2026-12-01T03:29:37.531309+00:00",
@@ -2963,6 +3093,11 @@
         "at": "2026-12-08T02:45:16.532761+00:00",
         "outcome": "ok",
         "run": "2026-12-08"
+      },
+      "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand-8/": {
+        "at": "2026-12-15T10:30:31.878416+00:00",
+        "outcome": "ok",
+        "run": "2026-12-15"
       },
       "https://pca-cpa.org/en/news/pca-press-release-pca-case-no-2026-35-conciliation-between-the-kingdom-of-cambodia-and-the-kingdom-of-thailand/": {
         "at": "2026-09-14T13:57:16.666992+00:00",

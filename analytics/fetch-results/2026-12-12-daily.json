@@ -1,0 +1,54 @@
+{
+  "request": "2026-12-12-daily.json",
+  "note": "2026-12-12 DAILY BATCH -- TWO ROWS ON ONE URL, AND IT IS THE DESIGN THE 2026-12-11 SITTING PRE-REGISTERED RATHER THAN A NEW ONE. WHY THIS BATCH EXISTS. The open thread `uncitral-transparency-registry-coverage-and-contents-unread` states its own closing condition: ONE RELAY SLOT WITH A `find` TAKEN FROM THE PROSE NOW HELD (NEVER FROM A SEARCH-ENGINE TITLE), or one human page read. Yesterday's row was DESIGNED AS A FIND-LESS COMPANION CONTROL and did exactly its job and no more: HTTP 200, text/html, 69,579 bytes, and a 400-character head window that ENDS MID-WORD IN UNITED NATIONS NAVIGATION CHROME and reaches no facet. The chairman's pre-registration that the window would show a search form faceted by respondent and economic sector FAILED -- it reached nothing either way -- and A HEAD EXCERPT IS A CONTROL AND CANNOT ALSO BE A FINDING. WHERE THE `find` COMES FROM, AND IT IS EXECUTED PROSE RATHER THAN A GUESS. The only prose this project holds from this document is yesterday's head excerpt, at `analytics/fetch-results/2026-12-11-pm.json` `records[1]`, blob 043d795e5a037c2c969228e803da3ff08b540707 at commit ae91157a92aca830f241139cdf6cf29ef5b9fc7a (the 12-11 record and thread both locate it at blob ed0ea89ba06ca8a074ab98142436a8542c2d2c0a at commit ab6db04cf054e896a3f3a117736fdd06149640f3, which was correct when written and was then OVERWRITTEN by the relay's own path-filter re-fire -- the superseded address is kept, not corrected away). I executed that excerpt: it is EXACTLY 400 characters, its final sixty read `s Russian Espanol Search Menu Search Clear Submit Include fi`, and `Include` occurs ONCE in it, at index 390. SO `Include fi` IS THE LAST ATTESTED FRAGMENT OF THE HOST'S OWN SERVED PROSE, AND IT IS THE ONLY `find` AVAILABLE THAT ADVANCES THE READING PAST THE HEAD CAP WITHOUT GUESSING AT CONTENT. I re-derived the arithmetic in my own hands: `excerpt_of` sets `start = max(0, idx - EXCERPT_CHARS // 4)` and returns `body[start:start + EXCERPT_CHARS]` (`scripts/fetch_relay.py:132-135`), so a match at index 390 yields the window [290, 690] and about 290 characters of ground this council has never held. THE EXCERPT IS THE INFORMATION SOUGHT, NOT THE FLAG, AND THE WINDOW IS SMALL. Walking a 69,579-byte document 290 characters at a time is NOT a plan and this batch is not the first step of one; it is the one slot the thread's own closing condition names. If this window does not reach a facet list or a document title either, the honest conclusion is that THIS INSTRUMENT IS NOT READABLE BY THIS RELAY AT THIS CAP and the route's next step is a human page read, not a third slot. PRE-REGISTERED, BEFORE FIRING, AND STATED SO IT CANNOT BE CLAIMED LOOSELY. (i) WHAT WOULD MOVE THE GAP: SERVED PROSE CARRYING PER-CASE DOCUMENT TITLES -- a claimant's own filed document named on the page -- AND NOTHING LESS. (ii) WHAT WOULD CLOSE THE ROUTE: served prose showing the search facets to be a CONTROLLED CLASSIFICATION VOCABULARY ONLY (respondent, economic sector, treaty, year and the like), which is insufficient for the exact structural reason `analytics/insights.jsonl:234` rules a subject-of-dispute label insufficient -- in the ledger's own words `the gap does not close -- it moves house`. On that outcome NO FURTHER SITTING SPENDS A SLOT ON THIS SEARCH LAYER and the closure is written down, which is worth a slot on this project's accounting. (iii) THE LIKELIEST OUTCOME IS NEITHER: more navigation and form chrome, which settles nothing and must be reported as settling nothing. WHY ROW 2 EXISTS AND WHY IT IS NOT A SECOND BITE. `analytics/fetch-requests/README.md` requires that EVERY URL EXPECTED TO PRODUCE A NULL CARRY A COMPANION CONTROL ROW ON THE SAME URL IN THE SAME RUN, because `excerpt_of` returns the EMPTY STRING on a find-miss (`:133-134`) rather than a head excerpt -- so a bare null hands back no window at all and cannot be told apart from an instrument failure. My `find` is taken from a reading made YESTERDAY and these pages are measured by this council to move within the hour, so a miss is a live possibility and would otherwise be uninterpretable. Row 2 carries NO `find` and is therefore a head excerpt; its `find_matched` will be `false` BY CONSTRUCTION, because `:181` computes `bool(find) and bool(excerpt_of(...))` and `bool(\"\")` is False, AND THAT FALSE IS THE ABSENCE OF A QUESTION AND IS NOT A NULL ABOUT THE PAGE. A later seat that reads it as one has mis-read it. AND A RESTRAINT ON ROW 2 THAT MUST TRAVEL WITH THIS ARTEFACT. If row 2's head excerpt comes back character-identical to yesterday's, THAT LICENSES NOTHING. Two readings are n = 2; the digest's usability as a change detector on `uncitral.un.org` is UNTESTED AND OPEN, it is a DIFFERENT question from the one settled on `icsid.worldbank.org` (where sha256 and byte length are established NON-INFORMATIVE as change detectors), and the one-directional rule adopted 2026-08-05 governs: STABILITY OBSERVED IS NOT STABILITY LICENSED. Row 2 is a control for row 1's interpretability and is not evidence about this host's behaviour. WHAT NO ROW IN THIS BATCH CAN BUY, STATED BEFORE IT IS SPENT: A PLEADING. Only the registry's DOCUMENT STORE could satisfy `insights.jsonl:234`, and `scripts/fetch_relay.py:124-125` returns the empty string for any response whose content type contains neither `html` nor `text`. The content-type gate the 12-10 record identified as the binding constraint on ring 1 binds this instrument too. ANYONE WHO READS THIS BATCH AS PROGRESS TOWARD RING 1 HAS MIS-READ IT. METHODOLOGY PART VIII IS SATISFIED. The URL is identified by the record and is not discovered by this batch: it is carried in the 12-11 seat's memo and search artefact, was returned to this council on 2026-09-29 at `analytics/search-results/2026-09-29.json` `calls[1] results[8]`, and was fetched by this relay yesterday. `uncitral.un.org` is on the allowlist at `scripts/fetch_relay.py:48-69`, which I read rather than assumed. PROHIBITIONS HONOURED. No PDF row. No `www.italaw.com` row of any class. No `investmentpolicy.unctad.org` `cases/<id>/<slug>` row. No IISD `wp-json` or `?p=` row -- the dated permalink is the address a later sitting would name. No `Subject of Dispute` row at any matter. No `www.iareporter.com` row: the Ukraine pharmaceutical gap was filed with ZERO relay budget and its bodies are, on this project's own prior measurement of one article on that host, expected to be authentication-walled. No `pitad.org` row -- it is ABSENT from ALLOWED_HOSTS and would be refused `host_not_allowed`; the relay is not asked to prove that. ARB/22/8 reserved to Emory. ARB/24/16 quarantined, neither named nor fired. ARB/20/21's inventory closed. ARB/10/7's summary field closed. ARB/22/2's monthly is next due 2026-12-18 and is NOT rounded backwards because slots happen to be free. NOTHING BUILT. `src/`, `scripts/`, `tests/`, `prompts/`, `.github/` and `docs/` are untouched by this session; `scripts/fetch_relay.py` and its README were READ ONLY. Every operator approval -- the source_analytics.py patch, the health column, the polite_get diagnostic CLI, the IAReporter feed swap, the Kluwer source, the category signal, the build_graph fix, and every ledger amendment -- remains PENDING and none is touched. BUDGET: two rows plus the mandatory https://example.com/ control = three fetches, against MAX_URLS 12. This is the session's ONLY batch unless the vetting round at the spend checkpoint authorises another, and the chairman's standing expectation is that it will not.",
+  "fetched_at": "2026-12-12T11:20:20.296059+00:00",
+  "environment": "github-actions-runner (run 48967988270)",
+  "control_url": "https://example.com/",
+  "control_ok": true,
+  "void": false,
+  "requested": 2,
+  "completed": 2,
+  "truncated": false,
+  "excerpt_chars": 400,
+  "records": [
+    {
+      "url": "https://example.com/",
+      "find": "",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://example.com/",
+      "content_type": "text/html",
+      "bytes": 577,
+      "sha256": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+      "excerpt": "Example Domain This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": false
+    },
+    {
+      "url": "https://uncitral.un.org/en/transparencyregistry-search",
+      "find": "Include fi",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://uncitral.un.org/en/transparencyregistry-search",
+      "content_type": "text/html",
+      "bytes": 69579,
+      "sha256": "e1ba9933fe8733818fb39b9dd67d616d36037a31ad3988f009426e420cda4d8a",
+      "excerpt": "a\u00f1ol Navigation English \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 English Fran\u00e7ais \u0420\u0443\u0441\u0441\u043a\u0438\u0439 Espa\u00f1ol Search Menu Search Clear Submit Include files and documents Search Clear Search News Our work Global Health Local Human rights Peace and security Group Heading Covid-19 Events and news Get involved Live now News Global Health Local Our work Human rights Peace and security Group Heading Covid-19 Events and news Get involved Live no",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    },
+    {
+      "url": "https://uncitral.un.org/en/transparencyregistry-search",
+      "find": "",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://uncitral.un.org/en/transparencyregistry-search",
+      "content_type": "text/html",
+      "bytes": 69579,
+      "sha256": "e1ba9933fe8733818fb39b9dd67d616d36037a31ad3988f009426e420cda4d8a",
+      "excerpt": "Transparency Registry - Search disputes | United Nations Commission on International Trade Law Skip to main content Welcome to the United Nations \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 English Fran\u00e7ais \u0420\u0443\u0441\u0441\u043a\u0438\u0439 Espa\u00f1ol United Nations Commission on International Trade Law English \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 English Fran\u00e7ais \u0420\u0443\u0441\u0441\u043a\u0438\u0439 Espa\u00f1ol Navigation English \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u4e2d\u6587 English Fran\u00e7ais \u0420\u0443\u0441\u0441\u043a\u0438\u0439 Espa\u00f1ol Search Menu Search Clear Submit Include fi",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": false
+    }
+  ]
+}

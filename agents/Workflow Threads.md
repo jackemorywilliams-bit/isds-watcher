@@ -18,6 +18,67 @@ work can be read in one pass instead of reconstructed from five files.
 
 Roster and models: [[Agent Registry]] · dated history: [[Project Change Log]].
 
+**Board re-measured — 2026-12-16, at `3d03215d` on `origin/main`, clean tree, on the complete
+**3,314**-commit history after `git fetch --unshallow`; the clone arrived shallow at **138** with
+`HEAD` detached, the thirty-fourth consecutive recurrence.** *Audited against `3d03215d`; window
+`07f1e69e..3d03215d` = **50** commits; paths: `agents/`, `.claude/agents/`, `prompts/`,
+`src/models.py`, `README.md`, `HANDOFF.md`, `COUNCIL.md`, `METHODOLOGY.md`, `docs/`, `scripts/`,
+`scripts/site_templates/`, `views/isds-workflow-3d/workflow.json`, `.github/`, `analytics/`,
+`moc/`, `think-tank/`, and every remote branch tip.* **No roster change and no contract change,
+the twenty-fifth consecutive session:** `git log 07f1e69e..origin/main -- .claude/agents/
+prompts/ src/models.py` returns **no commit**. Record 41 of this seat. Full record:
+`analytics/vault-sessions/2026-12-16.md`.
+
+- **D36 — RESOLVED IN PART, and the resolution is cited rather than claimed.** The standing
+  headline of four sittings — *six sittings' research is off `main`* — **is no longer true.** All
+  **21** files across 11-30, 12-01, 12-02, 12-05, 12-07 and 12-12 are on `main` byte-identical,
+  checked file by file with `git rev-parse origin/main:<path>` against the branch blob.
+  `analytics/daily-research/` runs unbroken 2026-11-25 → 2026-12-16. The fix is `9a986fc2`,
+  *"council: daily meeting 2026-12-16 (part 4) — transport six off-main records, byte-exact"* —
+  the council acted on this seat's escalation. **Measured research loss: zero.** What remains is
+  narrow: `analytics/council-log.md` carries no heading for those six sittings, so the index lags
+  the records it indexes. Chairman's file; escalated, not written.
+- **D36b — three of this seat's own records were off `main`; all three landed this session.**
+  `analytics/vault-sessions/2026-11-28.md` (248 lines, 18 days) and `2026-12-01.md` (395 lines,
+  15 days) were absent from `main` — `git cat-file -e origin/main:<path>` failed for both — and
+  the 33-line D20 addendum to `2026-12-13.md` existed only on `11923d25`. Recovered byte-exact,
+  the 12-13 file only after `git diff --numstat` proved it `main`'s plus **33 added, 0 removed**.
+  **The 2026-08-03 failure is closed here rather than counted again.** Both recovered records
+  lack a marker in `.sent/`, so landing them also emails them, 18 and 15 days late.
+- **D36c — the open-PR list re-measured per file, and three PRs are empty.** #392's payload landed
+  here; #365 is a strict subset of #369; **#332 holds one machine-owned anchor sha plus four lines
+  of a superseded board block.** This supersedes the 12-13 entry asking for #332 to be resolved by
+  five hand edits — there is nothing in it worth merging. **#184 is the one open PR carrying real
+  code**: `tests/test_r21_citations.py` plus **174 lines** across `src/config.py`, `src/main.py`,
+  `src/rings.py`, `src/triage.py`, `src/headline_lane.py` and `scripts/check_lock.py`, open
+  **94 days**. Systems designer's; escalated, not attempted.
+- **D5 — day 125, unchanged.** Of the nine definitions in `.claude/agents/`, only
+  `integrity-officer.md` names its own vault note; `.claude/agents/` unchanged since `ae1f04b3`
+  (2026-08-05), **133 days**. This seat's binding merge procedure lives in the 2,196-line
+  `agents/obsidian-archivist.md`; the 36-line definition a sub-agent actually loads does not
+  mention it. **The item where a current note would have prevented a recorded failure.**
+- **D20 — red, day 93, and it moved.** `tests/test_site_claims.py` reads `runs: 29` against pinned
+  **16** and **24** against pinned **11**; 28 and 23 on 2026-12-13. **Each widened by one in three
+  days**, correcting the 12-13 reading that three days produce no step.
+- **D40 — reproduced, and grew by one.** `git status --porcelain` read **3** lines before
+  `scripts/check_site_sync.py` and **37** after, while the guard printed a read-only *"OK"*. **34**
+  files written under `docs/`, 33 on 2026-12-13. Restored before any commit.
+- **Managed blocks — 341 notes in scope, zero in the catastrophic configuration.** Census: 219 at
+  no pair, 120 at one, 2 at two, **zero mismatched**. New this session: simulated against
+  `build_graph.py:191-199`, `analytics/daily-research/2026-09-11.md:619` is not merely damaged on
+  one line — the quoted pair **takes the place of that note's real footer**, because `apply_block`
+  then follows the `sub` path and never appends one. Dated record; history, not rewritten.
+- **Vault link integrity, this session's audit slice — 1,357 wikilinks across 341 notes, two
+  genuinely broken.** `[[site-source-sync]]` (`:23`) and `[[score-ceiling-and-dedup-reality]]`
+  (`:43`) in `think-tank/website/interactive-upgrade-spec.md`, present since `b87c838`
+  (2026-07-18): **151 days**, up from 81 on 2026-10-07. `moc/` is clean at zero across all six
+  hubs. Every other flag was a false positive of this session's own detector.
+- **COUNCIL.md — corrected, 135 days stale.** The 12-13 entry said a search for each of the nine
+  agent names returns zero hits; that holds only for the hyphenated slug form. In prose
+  `COUNCIL.md` names **six** of nine seats and is silent on three — archivist, systems designer,
+  site experience. Roster at `:76-78` still lists five of nine; model table at `:64-68` still omits
+  the two Opus 5 seats created since. Last touched `939deaa` (2026-08-03). In no seat's brief.
+
 **Board re-measured — 2026-12-13, at `a4eb08b8` on `origin/main`, clean tree, on the complete
 **3,260**-commit history after `git fetch --unshallow`; the clone arrived shallow at **147** with
 `HEAD` detached, the thirty-third consecutive recurrence.** *Audited against `a4eb08b8`; window

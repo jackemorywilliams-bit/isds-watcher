@@ -566,6 +566,26 @@ table rather than restate the list from memory.
 
 ## Change log
 
+- **2026-12-16 (archivist session — record 41)** — **No roster change and no contract change, the
+  twenty-fifth consecutive session.** Audited against `3d03215d` (`origin/main`) on the complete
+  **3,314**-commit history after `git fetch --unshallow`; the clone arrived shallow at **138** with
+  `HEAD` detached, the **thirty-fourth** consecutive recurrence. The currency query was run from
+  `07f1e69e`, the merge of #391 and the last sitting that LANDED (2026-12-13), not from the machine
+  anchor — which reads `8252f829`, today's council merge. True window **50** commits.
+  `git log 07f1e69e..origin/main -- .claude/agents/ prompts/ src/models.py` returns **no commit**.
+  **This session's roster verification went past the table to the files it names:** all **10**
+  prompt files and all **9** vault notes the roster at `:175-186` cites were tested individually
+  for existence and all resolve. Four seats declare Opus 5 (chairman, research analyst, systems
+  designer, site experience) and five declare Opus 4.8; `python3 scripts/check_models.py` exits
+  **0** across 12 flowchart cards. **D5 unchanged at day 125** — only `integrity-officer.md` of the
+  nine definitions in `.claude/agents/` names its own vault note, and `.claude/agents/` is unchanged
+  since `ae1f04b3` (2026-08-05), **133 days**. **D6, twelfth observation, stays closed:**
+  `get_session` returns `configured_model`, `session_context.model` and
+  `external_metadata.last_served_model` all `claude-opus-5` against
+  `.claude/agents/obsidian-archivist.md:3` stating Claude Opus 4.8 — the declaration and the runtime
+  read different settings, settled 2026-10-04. Full record:
+  `analytics/vault-sessions/2026-12-16.md`.
+
 - **2026-12-13 (archivist session — record 40)** — **No roster change and no contract change, the
   twenty-fourth consecutive session.** Audited against `a4eb08b8` (`origin/main`) on the complete
   **3,260**-commit history after `git fetch --unshallow`; the clone arrived shallow at **147** with

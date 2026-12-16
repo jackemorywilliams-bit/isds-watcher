@@ -1,0 +1,67 @@
+{
+  "request": "2026-12-02-zzz-falsifier.json",
+  "note": "2026-12-02 THIRD BATCH -- THE FALSIFIER ROWS, fired under the chairman's hand AFTER the vetting round and BEFORE anything is banked. PIN a308dae. WHY THIS BATCH EXISTS: the analyst seat, answering objection 1202-C3, accepted that my \u00a72.2 premise was stated too strongly and then produced a residual I had not seen and that is better than my own caveat. My two closure windows cover the two ENDS of this page's lettered-block structure -- the end of the summary-fields run and the end of the chronology run -- across roughly 800 characters of a 95,168-byte page. THE MIDDLE IS UNCOVERED, and the premise that block order is (a), (b), (c) is ASSUMED AND NOT ESTABLISHED. A third chronology table sitting BETWEEN the (a) and (b) tables is invisible to both of today's windows and would disturb neither. **So my closure traded a rendering assumption for an ordering assumption rather than eliminating assumptions, and this batch is the seat's design fired against my own finding before that finding is banked.** The row is the seat's, specified by it in terms; I am firing it unaltered. ROW 1 -- ARB/20/21, find 'Annulment Proceeding Date Development'. THE SEAT'S ROW. It is the (b) chronology table's own header BY NAME, carrying no parenthesis and no marker-adjacent space, so it does not depend on the premise L86 blocks; its only fragility is inter-word single spaces, and those are attested to reduce to plain spaces ON THIS VERY PAGE twice today -- batch 1 record 4 matched 'Status of Proceeding', and batch 2 record 1's window renders '(a) Original Proceeding Date Development' contiguously with single spaces. PRE-REGISTERED TRUE ON PRESENCE, under one premise stated in advance and UNOBSERVED: that the (b) chronology table repeats its block header in the same form as (a)'s. THE ASYMMETRY, IN THREE BRANCHES AND NOT TWO, frozen before the result exists. (i) TRUE whose ~100-character LEFT MARGIN shows the tail of the (a) chronology: the uncovered middle is closed END-TO-END on observation, and the inventory is closed without the ordering assumption. (ii) TRUE whose left margin shows ANYTHING ELSE -- a further header, another table, a lettered marker: THE INVENTORY RE-OPENS, and that is the outcome this row exists to make possible. (iii) FALSE: about the stated premise or about the reduction, and NOT about the inventory -- it would mean the (b) table does not repeat its header in (a)'s form, and nothing whatever follows about whether a third block exists. ROW 2 -- ARB/20/21, find 'Status of Proceeding'. MANDATORY COMPANION CONTROL on this stream, PRE-REGISTERED TRUE, so a batch-level instrument failure cannot be read as information about Row 1. It also pins whether this reading is on the same body as batches 1 and 2 (95,168 bytes, sha256 11bd80b7...); a DIFFERENT body does not invalidate Row 1 but it does mean Row 1 may not be joined to the earlier windows, and the join is the whole closure. ROW 3 -- https://pca-cpa.org/en/news/, find 'February 2027'. THE FALSIFIER FOR THE DAY'S ONE PROPOSED INSIGHT, and it is fired BEFORE the insight is banked rather than proposed for later. The seat proposed an insight that src/sources/pca_press.py takes an item's publication date from the first date-shaped string in the anchor's ancestor text with NO UPPER BOUND, measured on one corpus-unique row dated 2027-02-25. The seat's own held-out limb -- that a headline naming a PAST date is stamped with it and SILENTLY DROPPED -- it first called 'unobservable from any committed artefact' and then WITHDREW that word itself, unprompted, naming a fireable test. This is the first half of that test. PRE-REGISTERED TRUE ON PRESENCE. A FALSE IS AMBIGUOUS between the item having rotated off the listing and a rendering difference, and is NOT evidence against the mechanism. A TRUE establishes only that the listing carries that string at this reading; the drop itself is observed only by the second half, a repository screen, which is NOT fired here and which no result of this row can substitute for. pca-cpa.org is on ALLOWED_HOSTS, verified by reading scripts/fetch_relay.py at this pin. GEOMETRY, governing Row 1's adjudication and stated because branch (i) turns on it: `find` takes the FIRST case-insensitive occurrence (scripts/fetch_relay.py:131) and the window is idx - EXCERPT_CHARS//4 over EXCERPT_CHARS 400, so only ~100 characters precede the match. BRANCH (i) THEREFORE HAS ROUGHLY 100 CHARACTERS IN WHICH TO SHOW THE (a) CHRONOLOGY'S TAIL, which is a narrow margin and may simply be insufficient; if the left margin is uninformative rather than contrary, that is branch (iii) in substance and I will not read it as branch (i) or (ii). That narrowness is the subject of this record's one optimization item. PROHIBITIONS HONOURED AT MY PIN: two hosts, both on ALLOWED_HOSTS. No PDF row. No /cases/pending row. No investmentpolicy.unctad.org row. No www.italaw.com row (standing relay prohibition; the Rule 41(5) title lead stays UNREAD). No IISD wp-json row -- allowlisted, would almost certainly open the quarantined ARB/24/16 matter, refused, and Emory's call (escalation 3). No ARB/22/8 row: reserved to Emory. No ARB/22/2 row: monthly next due 2026-12-18. No ARB/24/16 row: quarantined; the seat refused it at zero budget today and so do I. No caselaw.nationalarchives.gov.uk row: NOT on ALLOWED_HOSTS, so the EWHC 2447 locator stays unfired and unasserted. No biicl.org row. No Interpretation or Rectification by-name probe: the seat argued, and I accept, that a by-name FALSE excludes one name and never an inventory, so two more such rows buy a decimal place. Six-register cadence SUSPENDED. NOTHING BUILT; every operator approval still pending; src/, scripts/, tests/, prompts/, .github/, docs/ and agents/ untouched by this session. BUDGET: three rows plus the mandatory https://example.com/ control = four fetches. Session total across three batches: fourteen rows on two research hosts plus three controls.",
+  "fetched_at": "2026-12-02T11:51:14.935126+00:00",
+  "environment": "github-actions-runner (run 46875202121)",
+  "control_url": "https://example.com/",
+  "control_ok": true,
+  "void": false,
+  "requested": 3,
+  "completed": 3,
+  "truncated": false,
+  "excerpt_chars": 400,
+  "records": [
+    {
+      "url": "https://example.com/",
+      "find": "",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://example.com/",
+      "content_type": "text/html",
+      "bytes": 577,
+      "sha256": "25ddf2c883e0d1958ea971d279a7e4f0fd446724ee3db7db19dadabd4a62e484",
+      "excerpt": "Example Domain This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": false
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "find": "Annulment Proceeding Date Development",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "content_type": "text/html",
+      "bytes": 95168,
+      "sha256": "c99f6af911f53596e5fde0c08f66522d7ed9fb46a547e9e5a3153b26b11bb268",
+      "excerpt": "ns pursuant to ICSID Arbitration Rule 41(5). September 30, 2022 The Tribunal renders its award. (b) Annulment Proceeding Date Development February 2, 2023 The Secretary-General registers an application for annulment of the award filed by the AHG Industry GmbH &amp; Co. KG. April 20, 2023 The ad hoc Committee is constituted in accordance with Article 52(3) of the ICSID Convention.&nbsp; Its members",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    },
+    {
+      "url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "find": "Status of Proceeding",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/20/21",
+      "content_type": "text/html",
+      "bytes": 95168,
+      "sha256": "c99f6af911f53596e5fde0c08f66522d7ed9fb46a547e9e5a3153b26b11bb268",
+      "excerpt": "pondent(s): Baker Botts (UK), London, U.K. Kadhims, London, U.K. Language(s) of Proceeding: English Status of Proceeding: Concluded Outcome of Proceeding: September 30, 2022 - The Tribunal renders its award. (b) Annulment Proceeding Applicant(s)/Requesting Party(ies): (i) Claimant(s) Date Registered: February 2, 2023 (Claimant(s)) Date of Constitution of ad hoc Committee: April 20, 2023 Compositio",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    },
+    {
+      "url": "https://pca-cpa.org/en/news/",
+      "find": "February 2027",
+      "outcome": "ok",
+      "status": 200,
+      "final_url": "https://pca-cpa.org/en/news/",
+      "content_type": "text/html",
+      "bytes": 59542,
+      "sha256": "7e2ba6222fc47a48f67629ff626e73ff7fd9acd2732a68b27ac6a96f41da44e5",
+      "excerpt": "Republic of Lithuania read more \u203a 24 November 2026 PCA to host Vis Pre-Moots in Buenos Aires (24-25 February 2027), Singapore (25-26 February 2027), and The Hague (11-12 March 2027) read more \u203a 23 November 2026 Seminar on \u201cThe French Language and Legal Tradition in Proceedings Administered by the Permanent Court of Arbitration\u201d read more \u203a 20 November 2026 Second PCA Ha Noi Conference read more \u203a ",
+      "user_agent": "isds-watcher/1.0 (+https://github.com/jackemorywilliams-bit/isds-watcher)",
+      "find_matched": true
+    }
+  ]
+}

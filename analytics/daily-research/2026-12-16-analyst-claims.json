@@ -1,0 +1,204 @@
+{
+  "candidate_claims": [
+    {
+      "claim_text": "origin/main in the isds-watcher repository has exactly one root commit, 0460699ea33c1d7550dd421083ce91ed31b41d93, dated 2026-06-08, and refs/pull/332/head has the same single root, so the two share a merge base at 26d142bedfeb0ac1447a2fe925c20626e2016d57.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "0460699ea33c1d7550dd421083ce91ed31b41d93 2026-06-08 18:36:18 -0400 chore: project scaffold, deps, gitignore (seeds excluded)",
+      "supporting_locator": "git rev-list --max-parents=0 origin/main; git rev-list --max-parents=0 refs/pr/332; git merge-base origin/main refs/pr/332 — full clone, 3,302 commits, 2026-12-16"
+    },
+    {
+      "claim_text": "All eight commits named as root commits of origin/main across the 2026-12-09 and 2026-12-16 sittings (24902e16, a45ba73e, 5be24165, c8ea27fb and 8e51e72d, 2caca41f, c0e19cfb, d59b219e) exist in the full clone and each has at least one parent, so none is a root commit and both quartets were shallow-boundary grafts.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "d59b219e: EXISTS 2026-12-08 07:00:39 -0500 | parents=[8d17f310 2c96079b] | Merge pull request #379 from jackemorywilliams-bit/council/2026-12-08",
+      "supporting_locator": "git log -1 --format='EXISTS %ad | parents=[%p] | %s' on each of the eight, 2026-12-16"
+    },
+    {
+      "claim_text": "git merge-tree --write-tree --name-only origin/main refs/pull/332/head exits 1 and names five conflicted files, and each of the five carries exactly one conflict hunk whose entire content is the machine-owned Currency anchor line differing only in the audited sha (9f425f5e against 688c67a9).",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "**Currency anchor.** *Audited against `9f425f5e`.* This line is the note's machine-owned currency anchor",
+      "supporting_locator": "merged tree 9aa699c02c835a35c790e11328eacc3e8917ee30, conflict hunk at STATE_OF_THE_ANSWER.md line 1463 and the single hunk in each of the four agents/ notes"
+    },
+    {
+      "claim_text": "origin/main:analytics/daily-research/2026-11-11.md and refs/pull/332/head:analytics/daily-research/2026-11-11.md are the identical blob 93299bb8e96d819a70a1cba7d2add342bf293592, and that blob was already on main at main's tip of 2026-12-09, having landed at commit f8c8338b on 2026-11-12.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "f8c8338bbd6f375213499a5229c7f5b5b4996cbf 2026-11-12 11:29:05 +0000 council: daily meeting 2026-11-12 (part 3) — stranded-record sweep in two limbs; 5,652 bytes of the 11-11 record rescued byte-exact; PR #332 escalated not merged",
+      "supporting_locator": "git rev-parse on both refs; git log origin/main -- analytics/daily-research/2026-11-11.md; git rev-list -1 --before=2026-12-10 origin/main = d2165802"
+    },
+    {
+      "claim_text": "The literal string ADDENDUM occurs zero times in origin/main:analytics/daily-research/2026-11-11.md while the case-insensitive string addendum occurs six times, so insights.jsonl:377's zero is a true count of a case-sensitive predicate standing in for a case-insensitive proposition.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "WHAT IS STRANDED IS REAL CONTENT: head 688c67a9 is the 2026-11-11 ADDENDUM, and analytics/daily-research/2026-11-11.md on main contains ZERO occurrences of 'ADDENDUM'.",
+      "supporting_locator": "analytics/insights.jsonl line 377, insight field; grep -c 'ADDENDUM' = 0 and grep -c -i 'addendum' = 6 on origin/main's copy"
+    },
+    {
+      "claim_text": "git log --all -G 'lookback_days: int = ' -- '*.py' returns exactly one commit in the isds-watcher repository, b46b17af of 2026-08-17 which created src/source_recovery.py, with a positive control of git log --all -G 'lookback_days' -- '*.py' returning two, so the assignment lookback_days: int = 45 has never been edited on any ref.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "b46b17afcf8c33a25bf32e9350002fba668ca99a 2026-08-17 feat(recovery): autonomous archive-recovery guard — blocked sources self-heal via the Internet Archive",
+      "supporting_locator": "git log --all -G on src/source_recovery.py, full clone 2026-12-16; lookback_days: int = 45 read at b46b17af:74, 750e5808:86, 5453b6a9:89, 2231f617:95"
+    },
+    {
+      "claim_text": "Seven digest meta.json files in the isds-watcher repository carry an archive-recovery block, the earliest dated 2026-09-14, and all seven post-date the creation of src/source_recovery.py on 2026-08-17; 29 digest meta.json paths were ever added across all refs and 29 are present in the working tree, so none has been deleted.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "digests/{2026-09-14,09-21,09-28,10-12,10-19,12-01,12-15}_ISDS-Thematic-Watch/meta.json; git log --all --diff-filter=A -- 'digests/*/meta.json'"
+    },
+    {
+      "claim_text": "digests/2026-12-15_ISDS-Thematic-Watch/meta.json reports reserved_excluded 0, so the divergences between source_health[].count and per_source on iareporter_headlines (12 against 11) and pca_press (2 against 1) are attributable to already-seen deduplication alone and not to the locked validation-set reservation implemented at src/main.py:436.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "fresh = [it for it in items if not state.is_seen(st, src.name, it.source_id)]",
+      "supporting_locator": "src/main.py:433, :436, :438, :474; digests/2026-12-15_ISDS-Thematic-Watch/meta.json keys reserved_excluded, per_source, source_health"
+    },
+    {
+      "claim_text": "Across the thirteen digest meta.json files carrying per_source, exactly one breaks the equality sum(per_source) == screened: digests/2026-10-12_ISDS-Thematic-Watch/meta.json reports screened 35 against sum(per_source) 34, which is the failure condition insights.jsonl:75 predicted would occur if and only if the deferred queue contributed to a run.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "sum(per_source) == screened holds on ALL EIGHT digests carrying per_source - but it is a REGULARITY, NOT AN IDENTITY (0818-B9)",
+      "supporting_locator": "analytics/insights.jsonl line 75, insight field; digests/*/meta.json, all thirteen; src/main.py:538-540"
+    },
+    {
+      "claim_text": "The six stranded council pull requests #367, #368, #370, #376, #378 and #388 add 44 files under analytics/ relative to their own merge-bases, and every one of the 44 is absent from origin/main, so a file-only transport of those 44 produces zero collisions.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "git diff --name-status <merge-base> refs/pr/<N> for each of the six; git cat-file -e origin/main:<path> fails for all 44, positive control on analytics/daily-research/2026-12-15.md succeeds"
+    },
+    {
+      "claim_text": "The 44 transport files carry 52 insights.jsonl line-number citations at 16 distinct indices between 75 and 338, and all 52 resolve on origin/main's 383-line ledger to the same row their own branch's ledger holds at that index, with a deliberate off-by-one control flagging 52 of 52 as mismatched.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "byte comparison of refs/pr/<N>:analytics/insights.jsonl line N against origin/main:analytics/insights.jsonl line N for each citation, 2026-12-16"
+    },
+    {
+      "claim_text": "Across all 148 commits on origin/main that touch analytics/insights.jsonl the file has never shrunk, exactly one commit has ever shifted an existing line's index — 0b7f19ad of 2026-07-03, hunk header @@ -13,0 +14 @@, inserting one row at line 14 of a 17-line file — and three commits rewrote a single line in place with zero net delta, at indices 164, 270 and 371.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "@@ -13,0 +14 @@",
+      "supporting_locator": "git show 0b7f19ad --unified=0 -- analytics/insights.jsonl; index-by-index diff of every consecutive pair of the 148 versions"
+    },
+    {
+      "claim_text": "A file-only transport of the 44 files would leave behind 24 insight rows written by those six sittings, absent from origin/main both byte-for-byte and by date and thread_id, distributed three to #367, four to #368, four to #370, seven to #376, six to #378 and none to #388.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "set difference of refs/pr/<N>:analytics/insights.jsonl against origin/main:analytics/insights.jsonl, by line and by (date, thread_id), for each of the six"
+    },
+    {
+      "claim_text": "Of 92 backticked hex tokens in the 44 transport files, 22 resolve as commits that are not ancestors of origin/main, and every one of the 22 is reachable from exactly the pull-request ref of the record that cites it and from no other ref.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "git merge-base --is-ancestor <sha> origin/main and git for-each-ref --contains <sha> for each of the 22"
+    },
+    {
+      "claim_text": "Of 112 distinct repository paths cited across the 44 transport files, 33 are absent from origin/main and 31 of those 33 are the transport files themselves, so transporting them repairs 31 dangling internal citations.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "regex extraction of repository paths from the 44 files at their PR refs, tested with git cat-file -e origin/main:<path>"
+    },
+    {
+      "claim_text": "src/research_brief.py feeds the weekly analyst the seven lexically highest .md filenames under analytics/daily-research/, so the window is currently consumed by the 2026-12-14 to 2026-12-16 sittings and no transported file dated 2026-12-12 or earlier can enter it.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "files = sorted(\n        (p for p in DAILY_NOTES_DIR.glob(\"*.md\")), reverse=True)[:MAX_DAILY_NOTES]",
+      "supporting_locator": "src/research_brief.py:264-265 and MAX_DAILY_NOTES = 7 at :77"
+    },
+    {
+      "claim_text": "The literal travizory occurs zero times in scripts/fetch_relay.py and web.archive.org is absent from its ALLOWED_HOSTS set, which lists nineteen hosts at lines 48 to 69.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "factual",
+      "assertion_status": "candidate",
+      "supporting_quote": "ALLOWED_HOSTS = {\n    \"icsid.worldbank.org\",",
+      "supporting_locator": "scripts/fetch_relay.py:48-69"
+    },
+    {
+      "claim_text": "A web-search row returned on 2026-12-16 is titled 'andean court upholds colombias compulsory license hiv treatment 2026 05 04 en' and names an Andean court, Colombia's compulsory licence and an HIV treatment; the body was not retrieved and no party, court identity, decision date or disposition is asserted from it.",
+      "source_url": "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/andean-court-upholds-colombias-compulsory-license-hiv-treatment-2026-05-04_en",
+      "access_status": "unavailable",
+      "source_authority": "official_secondary",
+      "claim_type": "lead",
+      "assertion_status": "lead",
+      "supporting_quote": null,
+      "supporting_locator": "returned row title and URL, WebSearch call Q3, analytics/search-results/2026-12-16.json"
+    },
+    {
+      "claim_text": "A web-search row returned on 2026-12-16 is titled 'TTLF WP 140 Lentner' at a Stanford Law School URL; the body was not retrieved and nothing about its argument or its treatment of the jurisdictional threshold is asserted.",
+      "source_url": "https://law.stanford.edu/wp-content/uploads/2025/10/TTLF-WP-140-Lentner.pdf",
+      "access_status": "unavailable",
+      "source_authority": "academic_secondary",
+      "claim_type": "lead",
+      "assertion_status": "lead",
+      "supporting_quote": null,
+      "supporting_locator": "returned row title and URL, WebSearch call Q2, analytics/search-results/2026-12-16.json"
+    },
+    {
+      "claim_text": "Three web-search calls fired on 2026-12-16 on three partitions never sampled in the project's 76 recorded query strings — the ICSID annulment stage, copyright as a covered investment, and the compulsory licence as the challenged measure — each returned no row title naming a new instance of intellectual property reaching a jurisdictional or admissibility gate as a covered investment beyond the three seed awards.",
+      "source_url": "https://github.com/jackemorywilliams-bit/isds-watcher/blob/main/analytics/search-results/2026-12-16.json",
+      "access_status": "full",
+      "source_authority": "primary",
+      "claim_type": "procedural",
+      "assertion_status": "candidate",
+      "supporting_quote": null,
+      "supporting_locator": "analytics/search-results/2026-12-16.json, calls Q1, Q2 and Q3, with corpus_screened_before_firing recording the zero counts and the positive controls"
+    }
+  ]
+}

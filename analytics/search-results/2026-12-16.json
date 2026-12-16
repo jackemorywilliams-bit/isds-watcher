@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-16",
+  "seat": "research-analyst",
+  "measured_at_commit": "working tree of branch council/daily-2026-12-16, `git status --porcelain` empty",
+  "clone_caveat": "FULL CLONE THIS SESSION. `git rev-parse --is-shallow-repository` returns false, `.git/shallow` is absent, and 3,302 commits are reachable from HEAD, after the chairman ran `git fetch --deepen=500` then `--deepen=2000` at session open. This is a STATE CHANGE FROM EVERY PRECEDING SITTING and it is NOT a new discovery: `analytics/insights.jsonl:148` (2026-09-07) already holds the hazard and the binding remedy, namely 'run git rev-parse --is-shallow-repository before any history-derived count and unshallow if true'. What is new today is only that the remedy was executed. No figure in this file is history-derived in any event; every figure here is a count of recorded query strings read from the working tree.",
+  "closed_corpus_rule": "2026-12-07 binding ruling, carried in the 2026-12-15 DO-NOT-RE-OPEN list at section 5.8(6) and applied throughout. NO QUOTATION ANYWHERE IN THIS FILE OR IN THE SEAT'S MEMO RESTS ON A SEARCH RESULT. Only returned row TITLES and URLs are recorded. Every engine synthesis returned today is REFUSED IN FULL: all three calls returned multi-paragraph prose naming cases, parties, dates and dispositions, and none of it is transcribed, relied on, or proposed as a claim. The permitted product of a row is A LOCATOR FOR A HUMAN READ.",
+  "direction_rule": "analytics/insights.jsonl:234 (2026-10-04). The search track is a ONE-WAY DETECTOR on this project's central negative: able to destroy it, no longer able to strengthen it. FALSIFYING DIRECTION ONLY was authorised and only falsifying calls were fired. A null is the EXPECTED result and is NOT a finding. No confirmatory sweep was fired and no null in this file is reported as support for anything.",
+  "series_status": "NOT A PRE-REGISTERED SERIES, AND THIS FILE SAYS SO ON ITS FACE per STATE_OF_THE_ANSWER.md:2142 and the 2026-12-15 next step 4. Three independent single firings on three disjoint partitions were made. Each produces an OBSERVATION. No n was fixed before the first firing, no decision rule was pre-registered, and NO VERDICT IS CLAIMED ANYWHERE IN THIS FILE. The word PASS does not appear as a result.",
+  "budget": {
+    "authorised_by_chairman": 3,
+    "fired": 3,
+    "returned_unspent": 0,
+    "allocation": "3 to three disjoint UNSAMPLED PARTITIONS, each selected by screening the recorded corpus for what it does NOT contain rather than by topical hunch: (Q1) a DOCUMENT-STAGE partition, the ICSID annulment / ad hoc committee layer; (Q2) a RING-1 ASSET-CLASS gap, copyright; (Q3) a RING-2 MEASURE-TYPE gap, the compulsory licence. 0 to the monitored-author check, refused on the screen (SCREEN-A). 0 to any further asset-side English arm, refused on the screen (SCREEN-B).",
+    "method_warrant": "analytics/daily-research/2026-12-15.md section 5.8(8), adopted from the prior sitting's own method note: 'WHEN THE TOPICAL VOCABULARY IS SATURATED, THE REMAINING DEGREES OF FREEDOM ARE PARTITION, NOT VOCABULARY.' Q1 and Q3 are partition moves in that sense (stage and measure-type, not asset vocabulary). Q2 is a vocabulary move and is labelled as such, because 'copyright' is one of the four IP species the research question names in ring 1 and the corpus had never once fired it."
+  },
+  "corpus_screened_before_firing": {
+    "directory": "analytics/search-results/",
+    "files": 30,
+    "distinct_recorded_query_strings": 76,
+    "predicate": "every candidate term counted ALONE against the concatenation of the 76 distinct recorded query strings, never inside an alternation, with positive controls fired through the identical predicate in the identical invocation",
+    "zeros_established": {
+      "annulment": 0,
+      "annul": 0,
+      "ad hoc committee": 0,
+      "set aside": 0,
+      "set-aside": 0,
+      "copyright": 0,
+      "plant variety": 0,
+      "upov": 0,
+      "industrial design": 0,
+      "utility model": 0,
+      "domain name": 0,
+      "database right": 0,
+      "sui generis": 0,
+      "source code": 0,
+      "stockholm": 0,
+      "scc": 0,
+      "lcia": 0,
+      "siac": 0,
+      "new york convention": 0,
+      "appeal": 0,
+      "vacat": 0,
+      "compulsory": 0,
+      "licence": 0,
+      "license": 0,
+      "trips": 0,
+      "march-in": 0,
+      "crown use": 0,
+      "government use": 0,
+      "parallel import": 0
+    },
+    "positive_controls_same_invocation": {
+      "trade secret": 16,
+      "covered investment": 17,
+      "jurisdiction": 16,
+      "icsid": 9,
+      "patent": 11,
+      "investment treaty": 31,
+      "software": 1,
+      "generic": 1
+    },
+    "reading": "The zeros are real zeros: the identical predicate returns 9 to 31 on four control terms in the same invocation, so the predicate is not vacuous. Each of the three queries fired therefore opens a partition this project has demonstrably never sampled."
+  },
+  "screens_run_before_firing": [
+    {
+      "id": "SCREEN-A",
+      "intended_call": "standing monitored-author protocol, prompts/research_analyst.txt: \"Anthea Roberts EJIL:Talk December 2026\"",
+      "predicate": "the identical string counted alone against the 76 recorded query strings",
+      "result": "HELD. Recorded fired on 2026-12-11 (analytics/search-results/2026-12-11.json) and 2026-12-14 (analytics/search-results/2026-12-14.json); the 2026-12-15 record's section 5.7(4) states it also returned null on 2026-12-13 and that the fourth firing was refused by the chair.",
+      "ruling": "REFUSED AND HANDED BACK, AND THE OUTPUT OF THIS SCREEN IS 'THIS IS A DUPLICATE' AND NOT 'THEREFORE DO NOT FIRE'. Per the 2026-12-15 next step 5 the second conclusion belongs to the chair, and this sitting's brief fixed the budget at three falsifying calls with no monitored-author slot in it, so the slot was never mine to spend. This is recorded as a DEPARTURE FROM THE LETTER of prompts/research_analyst.txt, which mandates one monitored-author query per session BEFORE topical queries. NOTHING is asserted about ejiltalk.org or about whether the monitored author has posted; the author page is NOT reported as unchanged. The governing-document conflict is ruled on in the memo and is not acted on."
+    },
+    {
+      "id": "SCREEN-B",
+      "intended_call": "a further asset-side English arm on the trade-secret / clinical-data limb, e.g. '\"confidential business information\" OR \"know-how\" covered investment tribunal jurisdiction 2026'",
+      "predicate": "each term alone against the 76 recorded query strings",
+      "result": "HELD AS A CLASS. 'trade secret' 16, 'covered investment' 17, 'know-how' present (2026-09-28, 2026-10-06), 'confidential business information' present (2026-10-06, 2026-12-14), 'undisclosed test data' present (2026-10-06, 2026-12-14), 'data exclusivity' present (2026-09-28, 2026-09-29, 2026-12-11, 2026-12-14), 'clinical trial data' present (2026-09-20, 2026-09-24, 2026-09-27, 2026-10-26, 2026-12-11).",
+      "ruling": "REFUSED AND HANDED BACK BEFORE IT COST A SLOT. Every formulation in this class is a variant of a held formulation, and per the 2026-12-14 ruling a variant of a held formulation is duplication by another name. The asset-side English vocabulary on this project's own sub-question is SATURATED and the screen says so with numbers."
+    },
+    {
+      "id": "SCREEN-C",
+      "intended_calls": "the three calls actually fired, Q1 / Q2 / Q3",
+      "predicate": "see corpus_screened_before_firing",
+      "result": "UNHELD on all three. Annulment-stage vocabulary 0; copyright 0; compulsory-licence vocabulary 0 across every lexical variant screened.",
+      "ruling": "CLEARED TO FIRE."
+    }
+  ],
+  "calls": [
+    {
+      "id": "Q1",
+      "order": 1,
+      "assignment": "FALSIFYING - DOCUMENT-STAGE partition (ICSID annulment / ad hoc committee), aimed at the central negative and at STATE_OF_THE_ANSWER.md section II",
+      "proposition_written_before_the_call": "An ICSID ad hoc annulment committee has decided, in a named decision, whether an intellectual-property right was a covered investment at a jurisdictional gate, in a matter other than Philip Morris v Australia, Eli Lilly v Canada or Bridgestone v Panama.",
+      "why_this_partition": "An annulment decision under Art. 52(1)(b) IS a ruling on jurisdiction when the manifest-excess-of-powers ground is pleaded on the jurisdiction branch, so the annulment layer is a ring-3 surface in its own right. The corpus had sampled awards and first-instance decisions heavily and had never once named the annulment stage.",
+      "parameters": {
+        "tool": "WebSearch",
+        "mode": "standard",
+        "query": "ICSID annulment \"ad hoc committee\" decision intellectual property patent trademark \"covered investment\" jurisdiction manifest excess of powers",
+        "scope": "unscoped",
+        "allowed_domains": null,
+        "blocked_domains": null
+      },
+      "result": "NULL at the central negative. No returned ROW TITLE names an annulment decision addressing an intellectual-property right as a covered investment.",
+      "stated_at_exact_strength": "Not found in accessible sources under an ANNULMENT-STAGE formulation, at TITLE level, on ONE firing - an OBSERVATION, not a verdict. It does NOT license 'no such decision exists', and per analytics/insights.jsonl:234 it raises Section II by nothing. No body was read on any row.",
+      "synthesis": "REFUSED IN FULL. The engine returned prose naming Min v Republic of Korea ARB/20/26, Malaysian Historical Salvors ARB/05/10, Fraport v Philippines, Perenco v Ecuador, Teinver v Argentina, Adem Dogan v Turkmenistan and Tulip v Turkey, together with a characterisation of what Malaysian Historical Salvors 'touches on'. NONE of it is transcribed, relied on, or proposed as a claim, and no claim in the memo cites it. In particular the engine's gloss that Malaysian Historical Salvors 'touches on intellectual property rights in a salvage agreement' is NOT adopted, NOT quoted and NOT proposed even as a lead: it is an engine characterisation of a document this session could not open, and the closed-corpus rule bars it.",
+      "rigid_designator": "ICSID, and 'ad hoc committee' as the Art. 52 organ's term of art - names the field cannot paraphrase away. The ASSET limb again carries no rigid designator, so the verdict on the asset limb is WEAKER, and that is written down here as step 2 of the carrying-span rule requires.",
+      "returned_titles_and_urls": [
+        [
+          "Background Paper on Annulment",
+          "https://icsid.worldbank.org/sites/default/files/publications/Background_Paper_on_Annulment.pdf"
+        ],
+        [
+          "www.moj.go.kr",
+          "https://www.moj.go.kr/bbs/moj/439/501547/download.do"
+        ],
+        [
+          "edmmisc232add7 en",
+          "https://unctad.org/system/files/official-document/edmmisc232add7_en.pdf"
+        ],
+        [
+          "CL 0141",
+          "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants%27%20documents/CL%20-%20Exhibits/CL-0141.pdf"
+        ],
+        [
+          "RL 0043 ENG%202015 12 30",
+          "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Respondent%27s%20documents/RL%20-%20Legal%20Authorities/RL-0043-ENG%202015-12-30.pdf"
+        ],
+        [
+          "CL 0128",
+          "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants%27%20documents/CL%20-%20Exhibits/CL-0128.pdf"
+        ],
+        [
+          "DS12192 En",
+          "https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C520/DS12192_En.pdf"
+        ],
+        [
+          "DS16452 En",
+          "https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C301/DS16452_En.pdf"
+        ],
+        [
+          "CL 0156",
+          "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants%27%20documents/CL%20-%20Exhibits/CL-0156.pdf"
+        ],
+        [
+          "10899 annulment in icsid arbitration190821",
+          "https://biicl.org/documents/10899_annulment-in-icsid-arbitration190821.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "Q2",
+      "order": 2,
+      "assignment": "FALSIFYING - RING-1 ASSET-CLASS gap (copyright), aimed at the central negative",
+      "proposition_written_before_the_call": "A named investment-treaty tribunal has, in a decision other than the three seed awards, addressed copyright asserted as a covered investment at a jurisdictional or admissibility gate.",
+      "why_this_partition": "The research question names copyright in ring 1 alongside patent, trademark and geographical indication. 'trade mark', 'trademark' and 'geographical indication' have each been fired against 'covered investment'; 'copyright' occurs in ZERO of the 76 recorded query strings. This is a gap in the project's own stated ring-1 enumeration, not a widening of it.",
+      "parameters": {
+        "tool": "WebSearch",
+        "mode": "standard",
+        "query": "copyright \"covered investment\" investment treaty arbitration tribunal jurisdiction objection ratione materiae claimant expropriation",
+        "scope": "unscoped",
+        "allowed_domains": null,
+        "blocked_domains": null
+      },
+      "result": "NULL at the central negative. No returned ROW TITLE names a tribunal decision addressing copyright as a covered investment at a jurisdictional gate.",
+      "stated_at_exact_strength": "Not found in accessible sources under a COPYRIGHT formulation, at TITLE level, on ONE firing - an OBSERVATION, not a verdict. It does NOT license 'no such decision exists'. No body was read on any row.",
+      "synthesis": "REFUSED IN FULL. The engine returned prose about Republic of Korea v Elliott Associates (2024), Junefield v Ecuador, a Leiden dissertation and the content of a Stanford working paper including a section number. None of it is transcribed, relied on, or proposed as a claim.",
+      "rigid_designator": "'copyright' and 'ratione materiae'. 'covered investment' is a treaty term of art and functions as a second designator.",
+      "lead_recorded": {
+        "what_is_held": "A row TITLE and URL ONLY. Title as returned: 'TTLF WP 140 Lentner'. URL: https://law.stanford.edu/wp-content/uploads/2025/10/TTLF-WP-140-Lentner.pdf",
+        "what_is_NOT_held": "The body. Direct egress is dead at the proxy gateway and the fetch service is dead at name resolution, both probed on neutral controls at this session's open; the relay has ZERO slots this sitting. Under step 3 of the carrying-span rule this source is UNREAD and NOTHING is asserted from it - not its argument, not its section numbering, not its treatment of the jurisdictional threshold, and not the engine's characterisation of any of those. It is a locator for a human read.",
+        "bearing": "Academic secondary, prospective in character on the face of its title; it is not a tribunal decision and CANNOT falsify the central negative even if read."
+      },
+      "returned_titles_and_urls": [
+        [
+          "TTLF WP 140 Lentner",
+          "https://law.stanford.edu/wp-content/uploads/2025/10/TTLF-WP-140-Lentner.pdf"
+        ],
+        [
+          "s40319 020 01009 7",
+          "https://link.springer.com/article/10.1007/s40319-020-01009-7"
+        ],
+        [
+          "03 05b",
+          "https://www.meti.go.jp/english/report/data/2018WTO/pdf/03_05b.pdf"
+        ],
+        [
+          "s40319 020 01009 7",
+          "https://link.springer.com/10.1007/s40319-020-01009-7"
+        ],
+        [
+          "Republic of Korea v Elliott Associates, LP",
+          "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2024/2037"
+        ],
+        [
+          "edmmisc232add4 en",
+          "https://digitallibrary.un.org/record/489276/files/edmmisc232add4_en.pdf"
+        ],
+        [
+          "www.cambridge.org",
+          "https://www.cambridge.org/core/product/64E8B0DE75165168A8420D94D63B54A4"
+        ],
+        [
+          "core reader",
+          "https://www.cambridge.org/core/product/7AEAF9FBC0D7A31C2F608478F124C1C2/core-reader"
+        ],
+        [
+          "Douglas Investment Claims",
+          "https://is.muni.cz/el/law/podzim2010/MVV61K/um/20201574/Douglas-Investment_Claims.txt?lang=cs"
+        ],
+        [
+          "universiteitleiden.nl",
+          "https://scholarlypublications.universiteitleiden.nl/access/item:2982102/view"
+        ]
+      ]
+    },
+    {
+      "id": "Q3",
+      "order": 3,
+      "assignment": "FALSIFYING - RING-2 MEASURE-TYPE gap (compulsory licence), aimed at the central negative",
+      "proposition_written_before_the_call": "A State's grant of a compulsory licence or equivalent government-use order over a patent has been challenged in a named investor-State arbitration in which the patent was asserted as a covered investment and a jurisdictional or admissibility objection was litigated.",
+      "why_this_partition": "Every one of the 76 recorded queries approaches ring 2 from the judicial side - patent revocation, court judgment, denial of justice, judicial expropriation - or from the regulatory-labelling side. NONE names the compulsory licence, which is the single highest-base-rate governmental act taken directly against a foreign-held patent, and 'compulsory', 'licence', 'license', 'TRIPS', 'government use' and 'Crown use' are all zero in the corpus. This is the largest untested cell in the three-ring grid.",
+      "parameters": {
+        "tool": "WebSearch",
+        "mode": "standard",
+        "query": "compulsory licence patent investor-State arbitration notice of dispute investment treaty claim covered investment tribunal jurisdiction pharmaceutical 2026",
+        "scope": "unscoped",
+        "allowed_domains": null,
+        "blocked_domains": null
+      },
+      "result": "NULL at the central negative. No returned ROW TITLE names an investor-State arbitration brought over a compulsory licence.",
+      "stated_at_exact_strength": "Not found in accessible sources under a COMPULSORY-LICENCE formulation, at TITLE level, on ONE firing - an OBSERVATION, not a verdict. It does NOT license 'no such claim exists'. No body was read on any row.",
+      "synthesis": "REFUSED IN FULL. The engine returned prose about Eli Lilly v Canada, a dolutegravir compulsory licence, COVID-19 patent waivers and the TRIPS lawfulness test, including a date and a disposition. None of it is transcribed, relied on, or proposed as a claim. In particular the engine's statements that an Andean court 'dismissed' a challenge, that the challengers were ViiV Healthcare and Shionogi, and that the date was 27 April 2026 are NOT adopted and NOT proposed, because this session could not open that page; what IS recorded below is the row's own title string and URL and nothing else.",
+      "rigid_designator": "'compulsory licence' (a TRIPS Art. 31 term of art) and 'investor-State'. The matter-identity limb carries no rigid designator because no party or docket was known in advance to name - the verdict on that limb is WEAKER and that is written down here.",
+      "lead_recorded": {
+        "what_is_held": "A row TITLE and URL ONLY. Title as returned: 'andean court upholds colombias compulsory license hiv treatment 2026 05 04 en'. URL: https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/andean-court-upholds-colombias-compulsory-license-hiv-treatment-2026-05-04_en",
+        "what_the_title_alone_names": "an Andean court; Colombia's compulsory licence; an HIV treatment; and the date fragment 2026-05-04, which on this publisher's URL convention is a PUBLICATION date and is NOT asserted to be a decision date.",
+        "what_is_NOT_held": "The body, the court's identity beyond the word 'Andean', the parties, the decision date, the disposition, and whether any investment treaty is implicated. Both direct retrieval instruments are dead and the relay has zero slots, so under step 3 of the carrying-span rule this source is UNREAD. The word 'upholds' appears in the URL slug written by the publisher and this seat has NOT read the decision; no disposition is asserted.",
+        "bearing_on_the_research_question": "On the title alone this is a REGIONAL-COURT matter, not an investor-State arbitration, so it CANNOT falsify the central negative and is not offered as doing so. Its interest is structural and prospective: a compulsory licence over a patent is ring 1 crossed with ring 2 with NO ring 3, and the research question is defined by the presence of ring 3. It is recorded as a WATCH LEAD and escalated as a gap, not as a finding."
+      },
+      "returned_titles_and_urls": [
+        [
+          "Compulsory licensing for pharmaceuticals in investor-state arbitration",
+          "https://www.maastrichtuniversity.nl/node/36298"
+        ],
+        [
+          "6 9 13 pharmaceuticals a new frontier in investment treaty arbit",
+          "https://www.winston.com/a/web/39439/7Y26S5/6-9-13_pharmaceuticals_a_new_frontier_in_investment_treaty_arbit.pdf"
+        ],
+        [
+          "By Valentina S. Vadi*",
+          "https://jipel.law.nyu.edu/vol-5-no-1-4-vadi-2/"
+        ],
+        [
+          "By Valentina S. Vadi*",
+          "https://jipel.law.nyu.edu/?p=4432"
+        ],
+        [
+          "researchcommons.waikato.ac.nz",
+          "https://researchcommons.waikato.ac.nz/bitstreams/10830280-12ed-461b-8d45-0b55b0c957fb/download"
+        ],
+        [
+          "can pharmaceutical companies counter the waiver of their patents for covid 19 vaccines through investment treaty arbitration",
+          "https://arbitrationblog.kluwerarbitration.com/2021/05/26/can-pharmaceutical-companies-counter-the-waiver-of-their-patents-for-covid-19-vaccines-through-investment-treaty-arbitration/?output=pdf"
+        ],
+        [
+          "andean court upholds colombias compulsory license hiv treatment 2026 05 04 en",
+          "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/andean-court-upholds-colombias-compulsory-license-hiv-treatment-2026-05-04_en"
+        ],
+        [
+          "moj.go.kr",
+          "https://moj.go.kr/bbs/moj/165/494869/download.do"
+        ],
+        [
+          "NEW YORK UNIVERSITY",
+          "https://eprints.lancs.ac.uk/id/eprint/77770/1/Vadi_NYU.pdf"
+        ],
+        [
+          "core.ac.uk",
+          "https://core.ac.uk/download/322563354.pdf"
+        ]
+      ]
+    }
+  ],
+  "aggregate_reading": "THREE PARTITIONS OPENED, THREE NULLS AT TITLE LEVEL, NO VERDICT. The three nulls together are THREE OBSERVATIONS and not a series; no n was pre-registered, so STATE_OF_THE_ANSWER.md:2142 forbids reading them as a verdict and this file does not. Per analytics/insights.jsonl:234 they raise the central negative by NOTHING - they only make the set of partitions in which it has been tested at title level slightly larger, and per STATE_OF_THE_ANSWER.md:2160-2161 an unsampled corpus corroborates nothing, which applies to the bodies behind all thirty rows returned today, none of which was opened.",
+  "corrections": [
+    {
+      "id": "CORR-1216-C3",
+      "raised_by": "chairman, vetting objection 1216-C3, 2026-12-16",
+      "where": "calls[2].lead_recorded.what_the_title_alone_names, and the memo at section 3, both of which read that the date fragment is a publication date 'on this publisher's URL convention'",
+      "what_was_written": "and the date fragment 2026-05-04, which on this publisher's URL convention is a PUBLICATION date and is NOT asserted to be a decision date",
+      "why_it_is_wrong": "A convention is a regularity over a corpus and this seat holds ONE row from that host, read no page on it, and fired one query. The sentence let an inference pass as a property of a source, and it is the sentence that converts the characters '2026 05 04' into a date at all. CONCEDED IN FULL.",
+      "the_corrected_form": "The returned title string contains the characters '2026 05 04'. This seat does not know what they denote - publication, decision, filing or nothing - and asserts no date of any kind from this row. What IS held from the row, and nothing more: the title string and the URL, whose path segment is /news-events/news/, observed once.",
+      "scope_of_the_concession": "The withdrawal is confined to the date-convention sentence. It does not reach, and the chairman expressly did not challenge, the ring-1-plus-ring-2-without-ring-3 classification or the refusal to treat the lead as falsifying - both stand.",
+      "form_of_the_repair": "Recorded here and NOT by editing the original sentence away, per the 2026-12-15 next step 4, which makes a corrections block this council's standing form so a future reader can see what was written on the day."
+    },
+    {
+      "id": "CORR-1216-C4",
+      "raised_by": "chairman, vetting objection 1216-C4, 2026-12-16",
+      "where": "the memo at section 2.3, the composition of the MAX_DAILY_NOTES window",
+      "what_was_written": "the current window is already consumed by 2 1/3 sittings - 2026-12-16.md, 2026-12-15.md, 2026-12-15-analyst-vetting.md, 2026-12-15-analyst-memo.md, 2026-12-14.md, 2026-12-14-analyst-vetting.md, 2026-12-14-analyst-memo.md",
+      "why_it_is_wrong": "Measured from this meeting's WORKING TREE, which holds 2026-12-16.md. That file is not on origin/main and src/research_brief.py runs in GitHub Actions against main, so the composition published was not the one the weekly brief will see. CONCEDED.",
+      "the_corrected_form": "Measured from origin/main (198 .md files under analytics/daily-research/), the window is: 2026-12-15.md, 2026-12-15-analyst-vetting.md, 2026-12-15-analyst-memo.md, 2026-12-14.md, 2026-12-14-analyst-vetting.md, 2026-12-14-analyst-memo.md, 2026-12-13.md.",
+      "what_survives": "Both the conclusion and the flagged figure. The seventh name on main is 2026-12-13.md, which sorts above every transported name (all at or below 2026-12-12...), so no transported file can enter a seven-slot window under either composition. And the 2 1/3 sittings figure holds EXACTLY when measured on main: two complete sittings (12-15, 12-14) plus one of 12-13's three files."
+    }
+  ]
+}

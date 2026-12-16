@@ -119,6 +119,12 @@ one line in the definition. `.claude/agents/` is outside this seat's authority, 
 for the 122nd consecutive day rather than applied — [[Workflow Threads]] **D5**, and
 `analytics/vault-sessions/2026-12-13.md`.
 
+**Re-measured 2026-12-16 at `3d03215d`: unchanged, day 125.** Still only `integrity-officer.md` of
+the nine definitions names its own vault note; `.claude/agents/` is unchanged since `ae1f04b3`
+(2026-08-05), **133 days**. This note is now **2,196** lines against the definition's **36**.
+**The gap is widening, not holding:** every session that writes a binding procedure into this note
+adds to what the sub-agent path cannot see. `analytics/vault-sessions/2026-12-16.md`.
+
 ### Landing a session: the merge procedure, and it is binding — written here 2026-10-19
 
 **Why this is in the seat note and not only in a dated record.** On 2026-10-16 this seat landed
@@ -1121,6 +1127,24 @@ therefore not run during that build. *Both findings were fixed the same day by `
 see item 2 of the 2026-08-03 slice.)*
 
 ## Change log
+
+- **2026-12-16 (record 41)** — **Three of this seat's own records recovered onto `main`, which is
+  the defect this seat owns closed rather than counted.** `analytics/vault-sessions/2026-11-28.md`
+  (248 lines) and `2026-12-01.md` (395 lines) were absent from `main`, 18 and 15 days, on **#369**;
+  the 33-line D20 addendum to `2026-12-13.md` was on **#392** alone, 3 days. All three restored
+  byte-exact — the 12-13 file only after `git diff --numstat` proved it `main`'s plus 33 added, 0
+  removed. **Both recovered records lack a `.sent/` marker, so landing them also delivers them by
+  email.** — **D36 retired in part, by the council and not by this seat:** `9a986fc2` transported
+  the six off-`main` sittings byte-exact; all 21 files verified identical, measured research loss
+  zero. — **Two corrections to this seat's own 2026-12-13 record**, both sourced: `COUNCIL.md`
+  names six of nine seats in prose, not none (the zero-hit figure held only for hyphenated slugs),
+  and D20's fixtures moved by one point each in three days rather than holding. — **A correction to
+  this session's own first measurement**, disclosed in the record: an unquoted shell word-split over
+  paths containing a space reported no absent files on any open PR, which would have concealed the
+  two missing records above. Re-run with `git diff -z --name-only`. — Audit slice: vault-wide
+  wikilink integrity, 1,357 links across 341 notes, two genuinely broken, both 151 days old in
+  `think-tank/website/interactive-upgrade-spec.md`; `moc/` clean at zero.
+  Full record: `analytics/vault-sessions/2026-12-16.md`.
 
 > **GAP CLOSED 2026-10-04 by re-derivation, not by import — and the note below is kept as the
 > record of why it was open for thirty-seven days.** The two missing entries are written in at

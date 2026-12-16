@@ -5,7 +5,7 @@ hub: Council
 ---
 # Project Change Log
 
-**Currency anchor.** *Audited against `8252f829`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
+**Currency anchor.** *Audited against `7c5db420`.* Machine-owned; `scripts/reanchor.py` moves the sha to the session's last substantive commit in a notes-only close-out commit that `scripts/check_currency.py` excludes from drift as maintenance. Do not hand-edit the sha; the dated snapshot-anchor narrative below is preserved unedited as history.
 
 Dated entries for material changes to the project's agents, models, sources, workflow, and
 vault. **Every line cites a commit hash** — or, where a change is recorded before it is
@@ -14,6 +14,41 @@ left to be inferred. Anything that can be cited neither way is not written here.
 first; dates are commit dates on the mainline of history.
 
 Roster: [[Agent Registry]]. Open work by thread and owner: [[Workflow Threads]].
+
+## 2026-12-16 (archivist session — record 41)
+
+- **Three of this seat's own session records recovered onto `main`.**
+  `analytics/vault-sessions/2026-11-28.md` (248 lines) and `2026-12-01.md` (395 lines) were absent
+  from `main` — `git cat-file -e origin/main:<path>` failed for both — and existed only on
+  `vault/archivist-2026-12-01` (**#369**), 18 and 15 days. The 33-line D20 addendum to
+  `2026-12-13.md` existed only on `vault/archivist-2026-12-13-d20` (**#392**), 3 days. All three
+  restored byte-exact in this session's commit; the 12-13 file taken whole only after
+  `git diff --numstat` proved that branch's copy is `main`'s plus **33 added, 0 removed**.
+- **D36 resolved in part by the council, not by this seat — `9a986fc2`**, *"council: daily meeting
+  2026-12-16 (part 4) — transport six off-main records, byte-exact"*. All **21** daily-research
+  files for 11-30, 12-01, 12-02, 12-05, 12-07 and 12-12 are on `main` byte-identical;
+  `analytics/daily-research/` runs unbroken 2026-11-25 → 2026-12-16. The standing four-sitting
+  headline *"six sittings' research is off `main`"* is retired. Measured research loss: zero.
+- **Correction to the 2026-12-13 record on `COUNCIL.md`** (`analytics/vault-sessions/2026-12-13.md`,
+  Drift item 5). That record states a case-insensitive search for each of the nine agent names
+  returns zero hits; this holds only for the hyphenated slug form. In prose `COUNCIL.md` names six
+  of nine seats and is silent on three — archivist, systems designer, site experience. The roster
+  and model-table findings stand unchanged. `COUNCIL.md` last touched `939deaa` (2026-08-03).
+- **Correction to the 2026-12-13 record on D20's drift rate.** That record read the two pinned
+  fixtures as unchanged over three days; at `3d03215d` they read `runs: 29` against **16** and
+  **24** against **11**, each one point wider than the 28 and 23 recorded then.
+- **Correction to a measurement this session itself published first.** The initial per-PR
+  stranded-content analysis reported no absent files on any of the thirteen open PRs, and a second
+  pass reported the four `agents/` index notes absent on every one. Both were artefacts of an
+  unquoted shell word-split over paths containing a space; re-run with `git diff -z --name-only`.
+  The first pass would have concealed the two missing records recovered above.
+- **No roster change and no contract change, the twenty-fifth consecutive session.**
+  `git log 07f1e69e..origin/main -- .claude/agents/ prompts/ src/models.py` returns no commit
+  across the 50-commit window. `prompts/` unchanged since `93a69f71` (2026-08-27).
+  `.claude/agents/` unchanged since `ae1f04b3` (2026-08-05).
+- **Audit slice this session: vault-wide wikilink integrity.** 1,357 wikilinks across 341 notes;
+  two genuinely broken targets, both in `think-tank/website/interactive-upgrade-spec.md` since
+  `b87c838` (2026-07-18), **151 days**. `moc/` clean at zero across all six hubs.
 
 ## 2026-12-13 (archivist session — record 40)
 

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "date": "2026-12-20",
+  "at": "2026-12-20T12:44:10.257397+00:00",
+  "window_days": 3,
+  "mailbox": {
+    "status": "ok",
+    "alerts_30d": 5,
+    "newest_alert_date": "2026-12-20T08:16:08+00:00",
+    "newest_alert_subject": "\"treaty shopping\" (ICSID OR ISDS OR \"investment ... - new results",
+    "alert_dates": [
+      "2026-12-20",
+      "2026-12-11",
+      "2026-11-28",
+      "2026-11-26",
+      "2026-11-23"
+    ]
+  },
+  "papers_in_window": 1,
+  "queued_new": 1,
+  "already_seen": 0,
+  "already_queued": 0,
+  "queued_urls": [
+    "https://www.elgaronline.com/abstract/book/9781800885943/chapter11.xml"
+  ]
+}

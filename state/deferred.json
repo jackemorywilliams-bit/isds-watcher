@@ -1,18 +1,1 @@
-{
-  "gmail_scholar": {
-    "https://www.elgaronline.com/abstract/book/9781800885943/chapter11.xml": {
-      "attempts": 0,
-      "first_deferred": "2026-12-20T12:44:10.257397+00:00",
-      "intake": {
-        "at": "2026-12-20T12:44:10.257397+00:00",
-        "by": "scholar-intake",
-        "window_days": 3
-      },
-      "last_outcome": "intake",
-      "published": "2026-12-20T08:16:08+00:00",
-      "summary": "NE Bianchi, SG Mart\u00ednez, P Parrilla\u00a0- \u2026\u00a0Jurisdiction and Admissibility in ICSID \u2026, 2026 \u2026 to jurisdiction and admissibility in ICSID investment arbitration . It addresses abuse of process, including treaty shopping and parallel proceedings; \u2026 ; compliance with cooling-off periods; extinctive prescription; intra-EU objections; and\u00a0\u2026 Save",
-      "title": "Other jurisdictional and admissibility objections",
-      "url": "https://www.elgaronline.com/abstract/book/9781800885943/chapter11.xml"
-    }
-  }
-}
+{}

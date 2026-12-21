@@ -1,19 +1,19 @@
 # Source receptivity — analytics
 
-Across **29** archived run(s); per-source candidate counts available for **24** of them (older runs predate per-source recording).
+Across **30** archived run(s); per-source candidate counts available for **25** of them (older runs predate per-source recording).
 
 _Receptivity = surfaced ÷ fresh candidates, where per-source fresh counts exist._
 
 | Source | Fresh candidates | Surfaced | Receptivity | Note |
 |--------|------------------|----------|-------------|------|
-| bing_news | 6 | 1 | 17% |  |
+| bing_news | 7 | 1 | 14% |  |
 | gdelt | 40 | 0 | 0% |  |
-| gmail_scholar | 18 | 0 | 0% |  |
+| gmail_scholar | 20 | 0 | 0% |  |
 | google_alerts | 21 | 0 | 0% | operator RSS alerts; quiet but live. |
 | google_news_rss | 0 | 0 | n/a |  |
 | iareporter_headlines | 240 | 12 | 5% | headline-only (paywalled body) — capped at watch-list leads. |
 | icsid | 10 | 0 | 0% |  |
-| iisd_itn | 27 | 0 | 0% | only fetch-time full-text feed; intermittently empty. |
+| iisd_itn | 37 | 0 | 0% | only fetch-time full-text feed; intermittently empty. |
 | italaw | 46 | 4 | 9% |  |
 | pca_press | 29 | 0 | 0% |  |
 | unctad_isds | 5 | 0 | 0% |  |

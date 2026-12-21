@@ -49,6 +49,11 @@
         "at": "2026-10-19T18:57:18.960908+00:00",
         "outcome": "ok",
         "run": "2026-10-19"
+      },
+      "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b299958a7e14c9c8a823cdf30839126&url=https%3a%2f%2fwww.business-standard.com%2findustry%2fnews%2fwe-don-t-want-data-exclusivity-ipa-secretary-general-sudarshan-jain-126121701530_1.html&c=4117470213775397663&mkt=en-us": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
       }
     },
     "gdelt": {
@@ -639,6 +644,11 @@
         "outcome": "ok",
         "run": "2026-10-12"
       },
+      "https://academic.oup.com/grurint/advance-article/doi/10.1093/grurint/ikag113/9260697": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
+      },
       "https://academic.oup.com/jiplp/advance-article/doi/10.1093/jiplp/jpag099/9104307": {
         "at": "2026-11-24T00:33:02.557321+00:00",
         "outcome": "ok",
@@ -723,6 +733,11 @@
         "at": "2026-09-14T13:57:16.666992+00:00",
         "outcome": "ok",
         "run": "2026-09-14"
+      },
+      "https://www.elgaronline.com/abstract/book/9781800885943/chapter11.xml": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
       },
       "https://www.researchgate.net/profile/Brian-Egenriether/publication/415545831_Flight_Test_Instrumentation_and_Data_Analysis_for_Separating_Triboelectric_and_Exogenous_Charging_in_Severe_Precipitation_Static_Environments/links/6acad937b183a8437cab4d7b/Flight-Test-Instrumentation-and-Data-Analysis-for-Separating-Triboelectric-and-Exogenous-Charging-in-Severe-Precipitation-Static-Environments.pdf": {
         "at": "2026-10-19T18:57:18.960908+00:00",
@@ -2522,6 +2537,56 @@
         "at": "2026-09-14T13:57:16.666992+00:00",
         "outcome": "ok",
         "run": "2026-09-14"
+      },
+      "https://www.iisd.org/itn/2026/12/18/a-new-international-process-can-help-states-transition-away-from-isds-kyla-tienhaara/": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
+      },
+      "https://www.iisd.org/itn/2026/12/18/data-centre-lawsuit-brought-against-irish-energy-regulator/": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
+      },
+      "https://www.iisd.org/itn/2026/12/18/editorial-twenty-five-years-of-investment-treaty-news-josef-ostransky/": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
+      },
+      "https://www.iisd.org/itn/2026/12/18/five-blind-spots-in-investment-law-taylor-st-john/": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
+      },
+      "https://www.iisd.org/itn/2026/12/18/international-law-on-investment-for-sustainable-development-are-we-there-yet-martin-dietrich-brauch/": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
+      },
+      "https://www.iisd.org/itn/2026/12/18/isds-over-the-last-25-years-from-judicial-hopes-to-oligarch-casino-gus-van-harten/": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
+      },
+      "https://www.iisd.org/itn/2026/12/18/itn-issue-4-2026/": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
+      },
+      "https://www.iisd.org/itn/2026/12/18/no-second-bite-at-the-apple-icsid-tribunal-dismisses-sacyrs-panama-canal-claims-as-contractual-not-treaty-grievances-vismaya-hari/": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
+      },
+      "https://www.iisd.org/itn/2026/12/18/self-judging-security-interest-exceptions-and-the-limits-of-the-states-responsibility-deepti-panda/": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
+      },
+      "https://www.iisd.org/itn/2026/12/18/south-korea-china-fta-deal/": {
+        "at": "2026-12-21T21:25:08.066319+00:00",
+        "outcome": "ok",
+        "run": "2026-12-21"
       }
     },
     "italaw": {

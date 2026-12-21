@@ -5,6 +5,7 @@ digest (`index.html`) or browse `articles/` for one annotated entry per developm
 
 | Date | Digest | Entries |
 |------|--------|---------|
+| 2026-12-21 | [2026-12-21_ISDS-Thematic-Watch](./2026-12-21_ISDS-Thematic-Watch/) · [README](./2026-12-21_ISDS-Thematic-Watch/README.md) | 0 |
 | 2026-12-15 | [2026-12-15_ISDS-Thematic-Watch](./2026-12-15_ISDS-Thematic-Watch/) · [README](./2026-12-15_ISDS-Thematic-Watch/README.md) | 0 |
 | 2026-12-08 | [2026-12-08_ISDS-Thematic-Watch](./2026-12-08_ISDS-Thematic-Watch/) · [README](./2026-12-08_ISDS-Thematic-Watch/README.md) | 0 |
 | 2026-12-01 | [2026-12-01_ISDS-Thematic-Watch](./2026-12-01_ISDS-Thematic-Watch/) · [README](./2026-12-01_ISDS-Thematic-Watch/README.md) | 0 |

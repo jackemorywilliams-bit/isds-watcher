@@ -1,1 +1,18 @@
-{}
+{
+  "gmail_scholar": {
+    "https://www.researchgate.net/profile/Jean-Christophe-Maur/publication/419454029_The_content_of_free_trade_agreements_an_AI_pipeline_for_their_analysis/links/6b23f617eeb9bf12d0b1b6d4/The-content-of-free-trade-agreements-an-AI-pipeline-for-their-analysis.pdf": {
+      "attempts": 0,
+      "first_deferred": "2026-12-24T14:12:54.080884+00:00",
+      "intake": {
+        "at": "2026-12-24T14:12:54.080884+00:00",
+        "by": "scholar-intake",
+        "window_days": 3
+      },
+      "last_outcome": "intake",
+      "published": "2026-12-24T10:47:42+00:00",
+      "summary": "A Espitia, A Kravchenko, JC Maur, MP Rojas Reyes\u2026 - 2026 \u2026 With respect to provisions on investment, and specifically provisions defining the scope of covered investment , does the agreement include definition of INVESTMENT? \u2026 Table 9 sets out six agreements whose patent clauses use materially the same\u00a0\u2026 Save Quick read",
+      "title": "The content of free trade agreements: an AI pipeline for their analysis",
+      "url": "https://www.researchgate.net/profile/Jean-Christophe-Maur/publication/419454029_The_content_of_free_trade_agreements_an_AI_pipeline_for_their_analysis/links/6b23f617eeb9bf12d0b1b6d4/The-content-of-free-trade-agreements-an-AI-pipeline-for-their-analysis.pdf"
+    }
+  }
+}

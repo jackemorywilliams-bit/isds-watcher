@@ -744,6 +744,11 @@
         "outcome": "ok",
         "run": "2026-10-19"
       },
+      "https://www.researchgate.net/profile/Jean-Christophe-Maur/publication/419454029_The_content_of_free_trade_agreements_an_AI_pipeline_for_their_analysis/links/6b23f617eeb9bf12d0b1b6d4/The-content-of-free-trade-agreements-an-AI-pipeline-for-their-analysis.pdf": {
+        "at": "2026-12-28T23:09:56.005043+00:00",
+        "outcome": "ok",
+        "run": "2026-12-28"
+      },
       "https://www.tandfonline.com/doi/full/10.1080/10383441.2026.2732469": {
         "at": "2026-09-21T18:26:17.549906+00:00",
         "outcome": "ok",
@@ -777,6 +782,16 @@
         "outcome": "ok",
         "run": "2026-09-14"
       },
+      "https://chemindigest.com/ipa-warns-data-exclusivity-could-delay-access-to-generic-medicines/": {
+        "at": "2026-12-28T23:09:56.005043+00:00",
+        "outcome": "ok",
+        "run": "2026-12-28"
+      },
+      "https://firstwordpharma.com/story/8607064": {
+        "at": "2026-12-28T23:09:56.005043+00:00",
+        "outcome": "ok",
+        "run": "2026-12-28"
+      },
       "https://globaladvisoryexperts.com/news/regulatory-data-protection-belgium-8-2-1-exclusivity-guide": {
         "at": "2026-11-24T00:33:02.557321+00:00",
         "outcome": "ok",
@@ -799,6 +814,11 @@
         "at": "2026-08-17T23:37:18.196967+00:00",
         "outcome": "ok",
         "run": "2026-08-17"
+      },
+      "https://visionias.in/current-affairs/news-today/2026-12-27/economy/indian-pharmaceutical-alliance-opposes-clinical-trial-data-exclusivity": {
+        "at": "2026-12-28T23:09:56.005043+00:00",
+        "outcome": "ok",
+        "run": "2026-12-28"
       },
       "https://www.2oceansvibe.com/business/apple-openai-trade-secret-lawsuit-july-2026/": {
         "at": "2026-07-13T15:44:09.443682+00:00",
